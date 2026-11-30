@@ -1,0 +1,38 @@
+# ---------------------------------------------------------------------------
+# ресурсы игры и мода — публиковать нельзя (Nintendo + Second Wind)
+# ---------------------------------------------------------------------------
+input/
+build/
+release/
+translated/
+
+# архивы и бинарные контейнеры
+*.pack
+*.ssarc
+*.bnp
+*.exe
+*.7z
+
+# временные файлы пайплайна
+work/cache/
+work/tmp/
+work/build_tmp/
+work/bnp_stage/
+work/d0*.txt
+work/find_hits.txt
+work/term_hits.txt
+work/verify_report.txt
+work/vanilla_ru.txt
+work/vanilla_tmp.msbt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / ОС
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

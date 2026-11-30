@@ -1,0 +1,602 @@
+[
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Rat_A_PictureBook",
+  "contents": [
+   {
+    "text": "These creatures can be found throughout the\nland of Hyrule, scavenging for food. In past\neras, they were known to steal rupees and hold\ndangerous bombs. Although their use of bombs\nhas been lost, they still drop rupees and are\na source of protein for desperate travelers."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_101_Desc",
+  "contents": [
+   {
+    "text": "Used by hunters from an ancient tribe, this\nbow requires tremendous strenth to use and\ncan hit far away prey with ease."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_101_Name",
+  "contents": [
+   {
+    "text": "Barbarian Sky Piercer"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_101_PictureBook",
+  "contents": [
+   {
+    "text": "Used by hunters from an ancient tribe, this\nbow requires tremendous strenth to use and\ncan hit far away prey with ease."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_102_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_102_Name",
+  "contents": [
+   {
+    "text": "Fairy Slingshot"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_102_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_103_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_103_Name",
+  "contents": [
+   {
+    "text": "Sacred Bow"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_103_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_104_Desc",
+  "contents": [
+   {
+    "text": "A bow specially crafted by Rohan. It uses unique\nBlunt Arrows to strike foes with a devastating\nimpact. Unfortunately it only has 30 uses before\nit breaks."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_104_Name",
+  "contents": [
+   {
+    "text": "Goron Bow"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_104_PictureBook",
+  "contents": [
+   {
+    "text": "A bow specially crafted by Rohan. It uses unique\nBlunt Arrows to strike foes with a devastating\nimpact. Unfortunately it only has 30 uses before\nit breaks."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_106_Desc",
+  "contents": [
+   {
+    "text": "A bow strung in the image of a legendary\nweapon. It seems a Lynel made this in\nmemoriam of a certain spirit, perhaps in\nrespect of it leading him to transcend malice."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_106_Name",
+  "contents": [
+   {
+    "text": "Lunar Eulogy"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_106_PictureBook",
+  "contents": [
+   {
+    "text": "A bow strung in the image of a legendary\nweapon. It seems a Lynel made this in\nmemoriam of a certain spirit, perhaps in\nrespect of it leading him to transcend malice."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_110_Desc",
+  "contents": [
+   {
+    "text": "A bow strengthened with the sealing power. \nThis bow harmonizes with the light and \nenables the user to efficiently wield its power."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_110_Name",
+  "contents": [
+   {
+    "text": "Sealing Bow"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_110_PictureBook",
+  "contents": [
+   {
+    "text": "In the past, the king of Hyrule presented this\nbow to only the most talented archers in the\nland. Its combat capabilities are as\nimpressive as its extravagant design."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_111_Desc",
+  "contents": [
+   {
+    "text": "A bow prepared for Zelda once she was fully \nawoken to her power. Its design mimics that \nof the royal family's emblem, and it is capable \nof imbuing arrows with a sealing power"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_111_Name",
+  "contents": [
+   {
+    "text": "Sacred Bow"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_111_PictureBook",
+  "contents": [
+   {
+    "text": "In the past, the King of Hyrule presented this\nbow to only the most talented archers in the\nland. Its combat capabilities are as\nimpressive as its extravagant design."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_Lylah_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_Lylah_Name",
+  "contents": [
+   {
+    "text": "Lylah Bow"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Bow_Lylah_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Dark_Bow_Desc",
+  "contents": [
+   {
+    "text": "This bow was crafted from the shadows by\nGanon himself, to hunt the hero of legend for\nall eternity."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponBow.msbt",
+  "label": "Weapon_Dark_Bow_Name",
+  "contents": [
+   {
+    "text": "Dark Bow"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_101_Desc",
+  "contents": [
+   {
+    "text": "A wicked axe used by a barbaric tribe. Due\nits strong blade it's capable of slicing\nthrough even the toughest of materials."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_101_Name",
+  "contents": [
+   {
+    "text": "Barbarian Fang Slicer"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_101_PictureBook",
+  "contents": [
+   {
+    "text": "A wicked axe used by a barbaric tribe. Due\nits strong blade it's capable of slicing\nthrough even the toughest of materials."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_102_Desc",
+  "contents": [
+   {
+    "text": "A magical blade etched with black roses. \nIt was crafted with the power of fifteen \nfairies."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_102_Name",
+  "contents": [
+   {
+    "text": "Great Fairy's Sword"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_102_PictureBook",
+  "contents": [
+   {
+    "text": "A magical blade etched with black roses. \nIt was crafted with the power of fifteen \nfairies."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_103_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_103_Name",
+  "contents": [
+   {
+    "text": "Darknut Sword"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_103_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_104_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_104_Name",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_104_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_105_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_105_Name",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_105_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_106_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_106_Name",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_106_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_107_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_107_Name",
+  "contents": [
+   {
+    "text": "Iron Knuckle Axe"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_107_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_110_Desc",
+  "contents": [
+   {
+    "text": "This dark claymore emits a destructive \naura from the runes emblazoned upon it.\nThe Sheikah Slate should be able to read\nand reveal the secrets hidden within."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_110_Name",
+  "contents": [
+   {
+    "text": "Dusk Claymore"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_110_PictureBook",
+  "contents": [
+   {
+    "text": "This dark claymore emits a destructive \naura from the runes emblazoned upon it.\nThe Sheikah Slate should be able to read\nand reveal the secrets hidden within."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_111_Desc",
+  "contents": [
+   {
+    "text": "This claymore is strengthend by elegant\nand soothing runes that radiate with \nlight. The secrets enscribed can be \nobtained by using the Sheikah Slate."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_111_Name",
+  "contents": [
+   {
+    "text": "Dawn Claymore"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_111_PictureBook",
+  "contents": [
+   {
+    "text": "This claymore is strengthend by elegant\nand soothing runes that radiate with \nlight. The secrets enscribed can be \nobtained by using the Sheikah Slate."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_112_Desc",
+  "contents": [
+   {
+    "text": "A Goron-made pickaxe. It's made from two\ndifferent metals making it very durable.\nIt requires great strength to use well."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_112_Name",
+  "contents": [
+   {
+    "text": "Goron Mining Pick"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_112_PictureBook",
+  "contents": [
+   {
+    "text": "A Goron-made pickaxe. It's made from two\ndifferent metals making it very durable.\nIt requires great strength to use well."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_116_Desc",
+  "contents": [
+   {
+    "text": "Used exclusively by Sooga. This blade is a\nsuperior version of the Windcleaver boasting\na higher attack and durability."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_116_Name",
+  "contents": [
+   {
+    "text": "Stormcleaver"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_116_PictureBook",
+  "contents": [
+   {
+    "text": "Used exclusively by Sooga. This blade is a\nsuperior version of the Windcleaver boasting\na higher attack and durability."
+   }
+  ],
+  "status": "new"
+ }
+]

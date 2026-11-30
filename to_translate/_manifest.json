@@ -1,0 +1,18 @@
+{
+ "source": "logs/texts.json (7z)",
+ "mod_language": "USen",
+ "target_language": "EUru",
+ "chunk_size": 60,
+ "chunks": 52,
+ "records": 3103,
+ "records_by_status": {
+  "new": 1261,
+  "changed": 14,
+  "empty": 2,
+  "new_file": 1828
+ },
+ "files": {
+  "existing": 50,
+  "new_file": 75
+ }
+}

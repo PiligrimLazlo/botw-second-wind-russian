@@ -1,0 +1,1536 @@
+[
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Do you like seeds too?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Were you looking for me?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I believe I can fly!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I want to fly on the wind!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I'm just hanging around!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "You are smaller than me from up here!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I can stay up here all day and night!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Can you plant this seed for me?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I bet you can’t fly like me!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "It’s breezy up here."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA14",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "N- No! I’m not scared of the ground..."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I’m a leaf, gently blowing in the wind."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "The wind sure wakes me up!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Woah, thanks for uprooting me!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Woah, you caught me!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "How did you find me?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "That was too quick!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I was trying to grow this seed\nbut you can have it!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I'm rooting for you!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Do you like my Mask?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Don't tell Hetsu I was here!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Whaa! Was my leaf sticking out?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Oh, no! I’ve been uprooted!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I’m blooming with excitement!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "It's been 100 years..."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Aww. I thought I was hidden..."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG14",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Hey! Eyes down here pal!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Bwahh!!! Don’t eat me please!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomG16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Don’t tell Hestu I was slacking off!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "No fair! That's cheating!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Did you need help finding me?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "It's not fun if you cheat!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Where did you find that mask!?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Was my hiding spot too good?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Boo... that's not fair!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "What's the matter Mr Hero?\nCan't find us without your mask?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Mr Hero, that's cheating..."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Makar?! Oh.. it's you Mr Hero!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "You look familiar, do I know you?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Nobody could find me without that mask!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "It's a secret to everybody."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "It's not fair, but you can take this."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK14",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "OnJalla! Manjalla! CHO-WAY!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Where did you find a mask like that?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomK16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Yahaha! I'm the best at hiding, right?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Talk300",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "So you have chosen death...\n\n\njust kidding!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Talk441",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Hey Mr Hero! You've been working hard,\nhaven't you?\n\nIf you take the seed I'm holding you\ncan expand your inventory to the max!\n\nBut there are still many more Koroks\nhiding. Maybe there are too many of\nus? Keep at it and good luck!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Talk600",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "For 600 days I have been waiting..."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Talk900",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Yahaha! You found me!\n\n\nAm I the last one?\nWoah, good job!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo035_0.msbt",
+  "label": "talk17",
+  "contents": [
+   {
+    "text": "Here lies the Demon Statue. Died from \nhunger, may it rest in pieces."
+   }
+  ],
+  "status": "changed",
+  "vanilla_contents": [
+   {
+    "text": "You..."
+   }
+  ]
+ },
+ {
+  "file": "DemoMsg/Demo347_0.msbt",
+  "label": "C10-1",
+  "contents": [
+   {
+    "text": "MASTER KOHGA!!!"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 30
+    }
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo347_0.msbt",
+  "label": "C11-0",
+  "contents": [
+   {
+    "text": "Wait!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo347_0.msbt",
+  "label": "C12-0",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "one": {
+      "two": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "Who said that!?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo347_0.msbt",
+  "label": "C12-1",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "one": {
+      "two": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "Huh..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "frames": 36
+    }
+   },
+   {
+    "text": "\n"
+   },
+   {
+    "control": {
+     "kind": "raw",
+     "one": {
+      "two": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "Is that!?"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 28
+    }
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo347_0.msbt",
+  "label": "C12-2",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "one": {
+      "two": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "Sooga!!!\n\n\nBut how?!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo347_0.msbt",
+  "label": "C13-0",
+  "contents": [
+   {
+    "text": "It was the hero -"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "frames": 30
+    }
+   },
+   {
+    "text": " he freed\nme from my icy prison.\n\nBut now we will defeat him."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "frames": 45
+    }
+   },
+   {
+    "text": "\nTogether!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo347_0.msbt",
+  "label": "C13-1",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "one": {
+      "two": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "Aren't you missing a very important detail?"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 100
+    }
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo347_0.msbt",
+  "label": "C13-2",
+  "contents": [
+   {
+    "text": "Fill me in later okay!\nNow lets kick this hero's butt!"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 80
+    }
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo801_0.msbt",
+  "label": "Demo801_0_000",
+  "contents": [
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 55
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "...\n\n\n"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 60
+    }
+   },
+   {
+    "text": "Link...\n\n\n"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 80
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "text": "Link...\n\n\n"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 170
+    }
+   },
+   {
+    "text": "I have watched your triumphant victories,\nthere is no doubt that you will defeat Ganon.\n\n"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 150
+    }
+   },
+   {
+    "text": "But... something sinister has emerged\nin an ancient land above the clouds.\n\n"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 150
+    }
+   },
+   {
+    "text": "Should this threat be left alone,\nHyrule will become shrouded in darkness.\n\n"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 120
+    }
+   },
+   {
+    "text": "With my remaining power I will\ntry to keep Ganon at bay.\n\n"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 150
+    }
+   },
+   {
+    "text": "Head to the Forgotten Temple. Above its\nruins lies a path to the land above.\n\n"
+   },
+   {
+    "control": {
+     "kind": "auto_advance",
+     "frames": 175
+    }
+   },
+   {
+    "text": "Link... be on your guard... do not allow\nthe fallen to steal your second wind..."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "DemoMsg/Demo806_0.msbt",
+  "label": "Demo806_0_Text000",
+  "contents": [
+   {
+    "text": "Someone left a gift for you."
+   }
+  ],
+  "status": "new_file"
+ }
+]

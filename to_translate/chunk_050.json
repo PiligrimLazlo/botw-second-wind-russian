@@ -1,0 +1,1019 @@
+[
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0012",
+  "contents": [
+   {
+    "text": "Next Page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0013",
+  "contents": [
+   {
+    "text": "Previous Page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk00",
+  "contents": [
+   {
+    "text": "Select weapon type."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk01",
+  "contents": [
+   {
+    "text": "Choose the item you want to craft."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      11
+     ]
+    }
+   },
+   {
+    "text": "Stopping..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk03",
+  "contents": [
+   {
+    "text": "Select which category of weapon to craft. "
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      1,
+      2,
+      3,
+      11
+     ],
+     "selected_index": 0,
+     "cancel_index": 4,
+     "unknown": 4
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk04",
+  "contents": [
+   {
+    "text": "Crafting item..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk05",
+  "contents": [
+   {
+    "text": "Item crafted."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      14
+     ]
+    }
+   },
+   {
+    "text": "Not enough materials."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      14
+     ]
+    }
+   },
+   {
+    "text": "Not enough rupees."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      14
+     ]
+    }
+   },
+   {
+    "text": "No room in inventory."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      16
+     ]
+    }
+   },
+   {
+    "text": "Craft "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 11,
+     "name": "Shop_SelectItemName"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      9,
+      10
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk10",
+  "contents": [
+   {
+    "text": "Select which weapon type to craft. "
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 4
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "talk11",
+  "contents": [
+   {
+    "text": "Select which category of weapon to craft. "
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      11,
+      13,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 4
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_ZonaiAnvil.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Yes"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_ZonaiAnvil.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "No"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_ZonaiAnvil.msbt",
+  "label": "HasBook",
+  "contents": [
+   {
+    "text": "Etched into the pedestal are old recpies\nused to craft items from a distant age."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_ZonaiAnvil.msbt",
+  "label": "NoBook",
+  "contents": [
+   {
+    "text": "Inscribed on this pedestal is an ancient\nlanguage that cannot be read right now."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_ZonaiAnvil.msbt",
+  "label": "talk01",
+  "contents": [
+   {
+    "text": "Not enough materials."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_ZonaiAnvil.msbt",
+  "label": "talk02",
+  "contents": [
+   {
+    "text": "Not enough inventroy space."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_ZonaiAnvil.msbt",
+  "label": "talk03",
+  "contents": [
+   {
+    "text": "Craft this item?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      1,
+      2
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_ZonaiAnvil.msbt",
+  "label": "talk04",
+  "contents": [
+   {
+    "text": "Item has been added to your inventory."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_ZonaiAnvil.msbt",
+  "label": "talk05",
+  "contents": [
+   {
+    "text": "The power of the ancient ones rests in\nthe hands of the chosen hero."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "LayoutMsg/MainScreen_00.msbt",
+  "label": "GiantKing_00",
+  "contents": [
+   {
+    "text": "The Ancient Trials"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "LayoutMsg/MainScreen_00.msbt",
+  "label": "GiantKing_01",
+  "contents": [
+   {
+    "text": "Hinox King"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "LayoutMsg/MainScreen_00.msbt",
+  "label": "Golem_[C-4]FFFA7506_00",
+  "contents": [
+   {
+    "text": "The Ancient Trials"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "LayoutMsg/MainScreen_00.msbt",
+  "label": "Golem_[C-4]FFFA7506_01",
+  "contents": [
+   {
+    "text": "Talus Lord"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "LayoutMsg/ShopBtnList5_00.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "All Available Items"
+   }
+  ],
+  "status": "changed",
+  "vanilla_contents": [
+   {
+    "text": "All Ancient Soldier Gear"
+   }
+  ]
+ },
+ {
+  "file": "QuestMsg/QL_AncientTeachings.msbt",
+  "label": "QL_AncientTeachings_Desc",
+  "contents": [
+   {
+    "text": "Tarin told you about weapons that could be\nforged with ancient technology. You should\nask him for more information so that you can\nhelp him forge these weapons.\n\nThey could be useful in the battle against\nCalamity Ganon."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_AncientTeachings.msbt",
+  "label": "QL_AncientTeachings_Finish",
+  "contents": [
+   {
+    "text": "After showing Tarin the Ancient Tablet you\nfound near Lake Hylia and Cora Lake and the\nmost advanced Guardian weapons, he was able\nto recreate the ancient weapons of the\nlegendary Sheikah blacksmith Coccorain from\n10,000 years ago.\n\nTarin said he can forge Guardian, Guardian+,\nor Guardian++ weapons whenever you want (as\nlong as you have enough ancient materials).\n\nYou should go to Tarin's Smithy with ancient\nmaterials when you need some new weapons."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_AncientTeachings.msbt",
+  "label": "QL_AncientTeachings_Name",
+  "contents": [
+   {
+    "text": "Ancient Teachings"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_AncientTeachings.msbt",
+  "label": "QL_AncientTeachings_Step01a",
+  "contents": [
+   {
+    "text": "Apparently some of the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Ancient Shrines"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "\nthroughout the land contain miniaturized\nGuardians with strong weapons forged by\nancient Sheikah technology.\n\nTarin is sure he’d be able to recreate\nthese weapons if he could find any.\n\nYou should keep an eye out for "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Guardian\nweapons"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " and return to Tarin if you find any."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_AncientTeachings.msbt",
+  "label": "QL_AncientTeachings_Step01b",
+  "contents": [
+   {
+    "text": "There is a Sheikah legend about a blacksmith\nnamed "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Cocorain"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " who lived 10,000 years ago\nand kept notes using "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "ancient technology"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " on\nhow to create advanced Guardian weapons.\n\nYou should try to find his old home to see\nif his notes have survived. According to\nTarin, Cocorain lived in "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "the hills overlooking\na great lake and the sea "
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "and"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": " named a smaller\nlake by his home after himself"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_AncientTeachings.msbt",
+  "label": "QL_AncientTeachings_Step01c",
+  "contents": [
+   {
+    "text": "There was a legendary Sheikah blacksmith 10,000\nyears ago who lived "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "in the hills overlooking a\ngreat lake and the sea"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". According to Tarin, he\nknew how to create advanced Guardian weapons.\n\nTarin said something about the blacksmith’s\nnotes. You should ask Tarin if he knows anything\nmore about this legendary blacksmith."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_AncientTeachings.msbt",
+  "label": "QL_AncientTeachings_Step02",
+  "contents": [
+   {
+    "text": "You found a strange "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Ancient Tablet"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " in some\nruins infested by monsters north of Cora\nLake and south of Lake Hylia. The Faron Sea\nwas visible from the hills, and it was a\nwell-secluded place.\n\nThis tablet must have the notes of the\nancient blacksmith! You should bring it\nback to Tarin to see if he can use it to\nrecreate the ancient weapons used by\nminiaturized Guardians."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_AncientTeachings.msbt",
+  "label": "QL_AncientTeachings_Step03a",
+  "contents": [
+   {
+    "text": "The Ancient Tablet you found by Cora Lake\nand Lake Hylia contained the notes of the\nancient blacksmith Coccorain. Tarin was able\nto read the notes, but they did not mention\nhow to make a base to harness the pure energy.\n\nYou should try to find a Guardian weapon and\nbring it to Tarin so he can recreate it."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_AncientTeachings.msbt",
+  "label": "QL_AncientTeachings_Step03b",
+  "contents": [
+   {
+    "text": "The Ancient Tablet you found by Cora Lake\nand Lake Hylia contained the notes of the\nancient blacksmith Coccorain. Tarin was able\nto translate some of the notes, but they did\nnot mention how to make a base to harness\nthe pure energy. Fortunately, Tarin was able\nto use your Guardian Weapons to figure out\nhow to recreate his own, and you can get one\nwhenever you want.\n\nHe seemed to think he could make something\nmore advanced than what you showed him,\nhowever. You should keep an eye out for\nadvanced Guardian weapons and bring any you\nfind to Tarin."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_AncientTreasures.msbt",
+  "label": "QL_AncientTreasures_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_AncientTreasures.msbt",
+  "label": "QL_AncientTreasures_Finish",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_AncientTreasures.msbt",
+  "label": "QL_AncientTreasures_Name",
+  "contents": [
+   {
+    "text": "SW Island: Ancient Treasures"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_DevotedSheikah.msbt",
+  "label": "QL_DevotedSheikah_Desc",
+  "contents": [
+   {
+    "text": "Paya is devastated that a precious weapon\nto her has been stolen.\n\nApparently wielding it will make all\nSheikah recognise you as the next Chief.\n\nHelp Paya find the thief who stole the weapon."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_DevotedSheikah.msbt",
+  "label": "QL_DevotedSheikah_Finish",
+  "contents": [
+   {
+    "text": "Paya was overjoyed to know the Devoted\nKodachi was found. She let you keep hold\nof it as a sign of trust.\n\nIf it ever breaks return to Paya with a\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "diamond"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "five flint"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", and a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Faithful Kodachi"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_DevotedSheikah.msbt",
+  "label": "QL_DevotedSheikah_Name",
+  "contents": [
+   {
+    "text": "A Devoted Ruler"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_DevotedSheikah.msbt",
+  "label": "QL_DevotedSheikah_Step01",
+  "contents": [
+   {
+    "text": "You found a stranger on the path to\nthe Lanayru Promenade. They turned\nout to be a Yiga in disguise.\n\nAfter deafeating the Yiga who stole\nthe Devoted Kodachi you were able\nto recover the weapon.\n\nHurry back to Paya and let her know\nthe good news."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_FlowerGirl.msbt",
+  "label": "QL_FlowerGirl_Desc",
+  "contents": [
+   {
+    "text": "Linus, the guard, asked you to find his\nchildhood friend Magda. He asked you to\ndeliver a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Silent Princess"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " to her in his\nstead.\n\nFind Magda's location and give her a\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Silent Princess"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_FlowerGirl.msbt",
+  "label": "QL_FlowerGirl_Finish",
+  "contents": [
+   {
+    "text": "After finding Magda, you returned to\nOrdon Village and reported back to Linus.\n\nHe gave you a reward for your troubles."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_FlowerGirl.msbt",
+  "label": "QL_FlowerGirl_Name",
+  "contents": [
+   {
+    "text": "A Flower For Magda"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_FlowerGirl.msbt",
+  "label": "QL_FlowerGirl_Step1",
+  "contents": [
+   {
+    "text": "You found Magda on the Floret Sandbar.\nShe doesn’t seem to like Linus’ gift very\nmuch.\n\nReport back to Linus at Ordon Village."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_LaboursHero.msbt",
+  "label": "QL_LaboursHero_Desc",
+  "contents": [
+   {
+    "text": "You heard a mysterious voice that mentioned a\ngreat trial...\n\nThe voice instructed you to find a shrine near\nthe "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Gate of Champions"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nWhat could be in this shrine?"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_LaboursHero.msbt",
+  "label": "QL_LaboursHero_Finish",
+  "contents": [
+   {
+    "text": "You completed 12 heroic deeds, collected shards\nof heroic power and reforged your spirit.\n\nYou now have the powerful and unbreakable\ndefensive capabilities of the\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Legendary Hylian Shield"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_LaboursHero.msbt",
+  "label": "QL_LaboursHero_Name",
+  "contents": [
+   {
+    "text": "SW Labors of the Hero"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_LaboursHero.msbt",
+  "label": "QL_LaboursHero_Step1",
+  "contents": [
+   {
+    "text": "According to the Monk in the shrine, heroes\nfrom the past would combat great foes in a\nlegendary test of strength.\n\nYou have been challenged to complete the\nsame trial.\n\nFind the twelve foes who roam the land of\nHyrule and defeat them in combat.\n\nBosses Remaining: "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 2,
+     "name": "LaboursHero_RemainingBox"
+    }
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_LostHero.msbt",
+  "label": "QL_LostHero_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_LostHero.msbt",
+  "label": "QL_LostHero_Finish",
+  "contents": [
+   {
+    "text": "SW Island: Hero of Black Sun"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_LostHero.msbt",
+  "label": "QL_LostHero_Name",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_MiniGame_OrdonGoat.msbt",
+  "label": "QL_MiniGame_OrdonGoat_Desc",
+  "contents": [
+   {
+    "text": "desc step"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_MiniGame_OrdonGoat.msbt",
+  "label": "QL_MiniGame_OrdonGoat_Finish",
+  "contents": [
+   {
+    "text": "finish step"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_MiniGame_OrdonGoat.msbt",
+  "label": "QL_MiniGame_OrdonGoat_Name",
+  "contents": [
+   {
+    "text": "OrdonGoat"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_MiniGame_OrdonGoat.msbt",
+  "label": "QL_MiniGame_OrdonGoat_Retire",
+  "contents": [
+   {
+    "text": "Retired"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_MiniGame_OrdonGoat.msbt",
+  "label": "QL_MiniGame_OrdonGoat_Timer",
+  "contents": [
+   {
+    "text": "timer start step"
+   }
+  ],
+  "status": "new_file"
+ }
+]

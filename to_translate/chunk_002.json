@@ -1,0 +1,602 @@
+[
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_282_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask passed down from ancient times. Wearing\nit makes it harder for certain enemies to spot\nyou. A Great Fairy has increased its defense\nto its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_282_Head_Name",
+  "contents": [
+   {
+    "text": "Majora's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_283_Head_Desc",
+  "contents": [
+   {
+    "text": "A helmet much like the one Midna wore when\nshe fought alongside the Hero of Twilight. A\nGreat Fairy has increased its defense\nby one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_283_Head_Name",
+  "contents": [
+   {
+    "text": "Midna's Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_284_Head_Desc",
+  "contents": [
+   {
+    "text": "A helmet much like the one Midna wore when\nshe fought alongside the Hero of Twilight. A\nGreat Fairy has increased its defense\nby two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_284_Head_Name",
+  "contents": [
+   {
+    "text": "Midna's Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_285_Head_Desc",
+  "contents": [
+   {
+    "text": "A helmet much like the one Midna wore when\nshe fought alongside the Hero of Twilight. A\nGreat Fairy has increased its defense\nby three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_285_Head_Name",
+  "contents": [
+   {
+    "text": "Midna's Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_286_Head_Desc",
+  "contents": [
+   {
+    "text": "A helmet much like the one Midna wore when\nshe fought alongside the Hero of Twilight. A\nGreat Fairy has increased its defense\nto its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_286_Head_Name",
+  "contents": [
+   {
+    "text": "Midna's Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_287_Head_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured this\nhood. A Great Fairy has increased its defense\nby one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_287_Head_Name",
+  "contents": [
+   {
+    "text": "Tingle's Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_288_Head_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured this\nhood. A Great Fairy has increased its defense\nby two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_288_Head_Name",
+  "contents": [
+   {
+    "text": "Tingle's Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_289_Head_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured this\nhood. A Great Fairy has increased its defense\nby three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_289_Head_Name",
+  "contents": [
+   {
+    "text": "Tingle's Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_290_Head_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured this\nhood. A Great Fairy has increased its defense\nto its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_290_Head_Name",
+  "contents": [
+   {
+    "text": "Tingle's Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_291_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask inspired by those fun-loving Koroks. It\nshakes when one is hiding nearby. A Great Fairy\nhas increased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_291_Head_Name",
+  "contents": [
+   {
+    "text": "Korok Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_292_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask inspired by those fun-loving Koroks. It\nshakes when one is hiding nearby. A Great Fairy\nhas increased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_292_Head_Name",
+  "contents": [
+   {
+    "text": "Korok Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_293_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask inspired by those fun-loving Koroks. It\nshakes when one is hiding nearby. A Great Fairy\nhas increased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_293_Head_Name",
+  "contents": [
+   {
+    "text": "Korok Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_294_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask inspired by those fun-loving Koroks. It\nshakes when one is hiding nearby. A Great Fairy\nhas increased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_294_Head_Name",
+  "contents": [
+   {
+    "text": "Korok Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_299_Head_Desc",
+  "contents": [
+   {
+    "text": "The hood of a traveling merchant who had a\nbracelet that could turn the wearer into a\npainting. A Great Fairy has increased its\ndefense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_299_Head_Name",
+  "contents": [
+   {
+    "text": "Ravio's Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_300_Head_Desc",
+  "contents": [
+   {
+    "text": "The hood of a traveling merchant who had a\nbracelet that could turn the wearer into a\npainting. A Great Fairy has increased its\ndefense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_300_Head_Name",
+  "contents": [
+   {
+    "text": "Ravio's Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_301_Head_Desc",
+  "contents": [
+   {
+    "text": "The hood of a traveling merchant who had a\nbracelet that could turn the wearer into a\npainting. A Great Fairy has increased its\ndefense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_301_Head_Name",
+  "contents": [
+   {
+    "text": "Ravio's Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_302_Head_Desc",
+  "contents": [
+   {
+    "text": "The hood of a traveling merchant who had a\nbracelet that could turn the wearer into a\npainting. A Great Fairy has increased its\ndefense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_302_Head_Name",
+  "contents": [
+   {
+    "text": "Ravio's Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_303_Head_Desc",
+  "contents": [
+   {
+    "text": "The ruthless Usurper King of the Twilight\nRealm wore a helmet much like this one. A Great\nFairy has increased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_303_Head_Name",
+  "contents": [
+   {
+    "text": "Zant's Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_304_Head_Desc",
+  "contents": [
+   {
+    "text": "The ruthless Usurper King of the Twilight\nRealm wore a helmet much like this one. A Great\nFairy has increased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_304_Head_Name",
+  "contents": [
+   {
+    "text": "Zant's Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_305_Head_Desc",
+  "contents": [
+   {
+    "text": "The ruthless Usurper King of the Twilight\nRealm wore a helmet much like this one. A Great\nFairy has increased its defense by\nthree levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_305_Head_Name",
+  "contents": [
+   {
+    "text": "Zant's Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_306_Head_Desc",
+  "contents": [
+   {
+    "text": "The ruthless Usurper King of the Twilight\nRealm wore a helmet much like this one. A Great\nFairy has increased its defense to\nits maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_306_Head_Name",
+  "contents": [
+   {
+    "text": "Zant's Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_307_Head_Desc",
+  "contents": [
+   {
+    "text": "This spiffy cap is part of the uniform for\nHyrule's Royal Guard. It's lighter than\nit looks. A Great Fairy has increased its\ndefense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_307_Head_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Cap"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_308_Head_Desc",
+  "contents": [
+   {
+    "text": "This spiffy cap is part of the uniform for\nHyrule's Royal Guard. It's lighter than\nit looks. A Great Fairy has increased its\ndefense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_308_Head_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Cap"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_309_Head_Desc",
+  "contents": [
+   {
+    "text": "This spiffy cap is part of the uniform for\nHyrule's Royal Guard. It's lighter than\nit looks. A Great Fairy has increased its\ndefense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_309_Head_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Cap"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_310_Head_Desc",
+  "contents": [
+   {
+    "text": "This spiffy cap is part of the uniform for\nHyrule's Royal Guard. It's lighter than\nit looks. A Great Fairy has increased its\ndefense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_310_Head_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Cap"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_311_Head_Desc",
+  "contents": [
+   {
+    "text": "Some believe this eerie headgear is inspirited\nby a dark entity resembling the Great King\nof Evil himself. A Great Fairy has increased\nits defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_311_Head_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Skull"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_312_Head_Desc",
+  "contents": [
+   {
+    "text": "Some believe this eerie headgear is inspirited\nby a dark entity resembling the Great King\nof Evil himself. A Great Fairy has increased\nits defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_312_Head_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Skull"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_313_Head_Desc",
+  "contents": [
+   {
+    "text": "Some believe this eerie headgear is inspirited\nby a dark entity resembling the Great King\nof Evil himself. A Great Fairy has increased\nits defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_313_Head_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Skull"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_314_Head_Desc",
+  "contents": [
+   {
+    "text": "Some believe this eerie headgear is inspirited\nby a dark entity resembling the Great King\nof Evil himself. A Great Fairy has increased\nits defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_314_Head_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Skull"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_315_Head_Desc",
+  "contents": [
+   {
+    "text": "[Collaboration: Xenoblade Chronicles 2]\nEssential gear used by a boy who seeks\nsunken treasure in the Cloud Sea. A Great Fairy\nhas increased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_315_Head_Name",
+  "contents": [
+   {
+    "text": "Salvager Headwear"
+   }
+  ],
+  "status": "new"
+ }
+]

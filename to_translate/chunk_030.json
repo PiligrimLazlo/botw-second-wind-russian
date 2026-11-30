@@ -1,0 +1,1022 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther04z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "I’ve read legends of a Hylian King of\nold who lived on after death...\n\nI wonder what his relationship with\nhis daughter was like."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther05z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Before the Calamity, Zelda would talk\nto me about her interests, her friends.\nShe talked a lot about you, you know.\nShe truly cares for you, Link."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther06z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "When Zelda was born the people of the\nland came to Castle Town. Celebrations\nlasted for several weeks.\nOnce Hyrule is free again, I wonder\nif such festivites will be held in\nher honor..."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther07z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "There are times that I regret how\nharsh I was with my daughter...\n\nI know she was trying her best and\nshe knew her duty... I should have\nbeen softer with her at times.\nI have to wonder if she hates me for\nhow many times I yelled at her to\nawaken her power."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther08z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "In her youth, Zelda would allow her\ncuriosity to get the better of her.\n\nOne time she almost blew up the west\nwing of Hyrule Castle with her...\nexperiments.\nShe was so apologetic. Honestly, it was\nimpossible to remain cross with her."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther09z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "My daughter cares deeply for you. She\nspoke of you often, without seeing the\ntrue depths of her own thoughts.\nThough I was never brave enough to ask\nhow strong her affection was, I know\nthat she would do anything to help you.\nEven now, 100 years later, I know that\nto be true."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther10z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "The day my daughter was born was the\nhappiest day of my life.\n\nThough, I think that the day she is\nfreed from Calamity Ganon will be a\ncontender for that honor."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther11z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Link, I have a favor to ask of you...\n\n\nWhen Ganon is defeated, can you tell\nmy daughter that I’m proud of her?\n\nAnd... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "that I’m sorry for treating her\nunkindly in life?\n\nKnowing that she’s heard my apology\nwould allow me to depart this world\nwithout the sting of regret."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther12z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "In her early years, during a trip to\nthe snowfields of the Lanayru region\nwe lost sight of Zelda...\nFor two days we searched, with no clue\nas to her whereabouts. Just as despair\nalmost claimed our minds we found her.\nShe survived with wits one would not\nexpect from a child. I believe Hylia\nmust have been watching over her."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "What is this?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "What is it?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Huh?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "Toasty..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TerrorImpulse",
+  "contents": [
+   {
+    "text": "Whoa!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Easy there!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Sure!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "What mask?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Maybe later."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Yes"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "No"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "Shop"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "Buy tokens"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "My mask"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "0008",
+  "contents": [
+   {
+    "text": "Leave"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "Rupees?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "5500",
+  "contents": [
+   {
+    "text": "Sure."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "5501",
+  "contents": [
+   {
+    "text": "Nah."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "5502",
+  "contents": [
+   {
+    "text": "Deal!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "5503",
+  "contents": [
+   {
+    "text": "Actually, never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "5507",
+  "contents": [
+   {
+    "text": "I'll take 'em all!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutBlast",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutBremen",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutBunny",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutCoupleMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutCptHat",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutDekuMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutFDM",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "About Fierce Deity's Mask"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutFairyMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutGaro",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutGero",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutGerudoMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutGiantMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutGibdoMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutGoronMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutKafeiMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutKamaro",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutKeatonMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutMajora",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "About Majora's Mask"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutNightMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutNoMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "It seems you aren't wearing anything... However..."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutNoMaskb",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You seem lost, as if you have a burden, but aren't entirely sure what it is. What a terrible fate, to feel the urge to do something without understanding why."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutNoMaskc",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You seem confident, as if a fog has lifted. It is a wonderful thing, to understand oneself, their goals, and to have belief in their ability to accomplish them."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutPostman",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutRomaniMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutScentMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutSkullMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutSpokyMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutStoneMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutTroupeMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutTruthMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ }
+]

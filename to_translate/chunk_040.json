@@ -1,0 +1,1030 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Talk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh, well... That’s okay. I hope you\ncan find those things soon..."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Hi Link! Thank you so much for\nhelping me to not be scared at night!\nI named my new lizard after you!\nCome back and play with me and my\nfriends soon, okay? We promise to\nalways let you hide first!"
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Talk10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "When I grow up I want to be big\nand brave, just like you!"
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard001.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Just passing."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard001.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Uhh..."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard001.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Yes."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard001.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "No."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard001.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Hey stranger, welcome to Ordon!\n\n\nOh... you know what? You look like\na decently strong fellow.\n\nIf you're willing, please see "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Rakib"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "\nby the old lab ruins. He could use\nthe extra pair of hands helping him."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard001.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Hey Link, keep up the good work!"
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard001.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard001.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard001.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard001.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard001.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Just passing."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Uhh..."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Yes."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "No."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Halt! State your business!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "In that case you better keep it\nthat way. I've got my eye on you."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Don't even think about it! Cause\nany trouble and I'll come for you\nfaster than an angry Cucco!"
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "The others may take a liking to\nyou but I'll be watching. Old Mel\nstill has it you know..."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "You're not bad. I'll admit that...\n\n\nBut one slip up and you're mine.\n\n\nNow go and bother someone else, I\nstill have my guard duty."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard002.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "I'll make it!"
+   }
+  ],
+  "attributes": "Npc_OrdonGuard003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Sorry."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Yes."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "No."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I could really go for some "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Rustic\nSuperb Soup"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". I'd make it myself\nbut I'm stuck on guard duty..."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "You will? Don't kid around! If\nyou have one I'll give you "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "50\nrupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " for it.\nAll you need is some "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Fortified\nPumpkin"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Fresh Milk"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Goat Cheese"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ",\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Cocoa Powder"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", and any"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": " fish"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nCome back once you make it!"
+   }
+  ],
+  "attributes": "Npc_OrdonGuard003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Don't worry about it. Maybe once\nthese attacks stop I'll have more\ntime to cook it myself."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh... that smell. You have a\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Rustic Superb Soup"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " on you, right?\n\nCan I have it? I'll give you\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "50 rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " for it?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Thank you so much! Come back any\ntime you make more!"
+   }
+  ],
+  "attributes": "Npc_OrdonGuard003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Wha- Not even a bite?\n\n\nAt least go away so that I don't\nhave to smell it then."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard003.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard004.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "My old man used to be a guard. I\ncan't remember when it happened\nbut a Moblin got the best of him.\nI've been using his spear ever\nsince. Perhaps I'll get to strike\ndown one of those beasts..."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard004.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard004.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard004.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard004.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard004.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard005.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "There used to be a small shrine in\nthis location. Some of those flame\nkeese burned it down a while back.\nThe statue survived though, seems\neven the evil of those monsters are\nno match for blessed stone."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard005",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard005.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard005.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard005.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard005.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard005.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ }
+]

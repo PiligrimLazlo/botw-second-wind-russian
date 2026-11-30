@@ -1,0 +1,607 @@
+[
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_254_Lower_Name",
+  "contents": [
+   {
+    "text": "Gerudo Sirwal"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_267_Lower_Desc",
+  "contents": [
+   {
+    "text": "The result of Kilton's research into monsters.\nThese were created based on the image of\na monster born of darkness. A Great Fairy has\nincreased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_267_Lower_Name",
+  "contents": [
+   {
+    "text": "Dark Trousers"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_268_Lower_Desc",
+  "contents": [
+   {
+    "text": "The result of Kilton's research into monsters.\nThese were created based on the image of\na monster born of darkness. A Great Fairy has\nincreased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_268_Lower_Name",
+  "contents": [
+   {
+    "text": "Dark Trousers"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_269_Lower_Desc",
+  "contents": [
+   {
+    "text": "The result of Kilton's research into monsters.\nThese were created based on the image of\na monster born of darkness. A Great Fairy has\nincreased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_269_Lower_Name",
+  "contents": [
+   {
+    "text": "Dark Trousers"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_270_Lower_Desc",
+  "contents": [
+   {
+    "text": "The result of Kilton's research into monsters.\nThese were created based on the image of\na monster born of darkness. A Great Fairy has\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_270_Lower_Name",
+  "contents": [
+   {
+    "text": "Dark Trousers"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_275_Lower_Desc",
+  "contents": [
+   {
+    "text": "Myths abound about phantoms that terrorized\nheroes. These greaves look just like the ones\nthey supposedly wore. A Great Fairy has\nincreased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_275_Lower_Name",
+  "contents": [
+   {
+    "text": "Phantom Greaves"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_276_Lower_Desc",
+  "contents": [
+   {
+    "text": "Myths abound about phantoms that terrorized\nheroes. These greaves look just like the ones\nthey supposedly wore. A Great Fairy has\nincreased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_276_Lower_Name",
+  "contents": [
+   {
+    "text": "Phantom Greaves"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_277_Lower_Desc",
+  "contents": [
+   {
+    "text": "Myths abound about phantoms that terrorized\nheroes. These greaves look just like the ones\nthey supposedly wore. A Great Fairy has\nincreased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_277_Lower_Name",
+  "contents": [
+   {
+    "text": "Phantom Greaves"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_278_Lower_Desc",
+  "contents": [
+   {
+    "text": "Myths abound about phantoms that terrorized\nheroes. These greaves look just like the ones\nthey supposedly wore.A Great Fairy has\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_278_Lower_Name",
+  "contents": [
+   {
+    "text": "Phantom Greaves"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_287_Lower_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured these\ntights. A Great Fairy has increased its\ndefense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_287_Lower_Name",
+  "contents": [
+   {
+    "text": "Tingle's Tights"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_288_Lower_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured these\ntights. A Great Fairy has increased its\ndefense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_288_Lower_Name",
+  "contents": [
+   {
+    "text": "Tingle's Tights"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_289_Lower_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured these\ntights. A Great Fairy has increased its\ndefense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_289_Lower_Name",
+  "contents": [
+   {
+    "text": "Tingle's Tights"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_290_Lower_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured these\ntights. A Great Fairy has increased its\ndefense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_290_Lower_Name",
+  "contents": [
+   {
+    "text": "Tingle's Tights"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_307_Lower_Desc",
+  "contents": [
+   {
+    "text": "These boots are part of the uniform for\nHyrule's Royal Guard. They're a fine blend\nof style and function. A Great Fairy has\nincreased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_307_Lower_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Boots"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_308_Lower_Desc",
+  "contents": [
+   {
+    "text": "These boots are part of the uniform for\nHyrule's Royal Guard. They're a fine blend\nof style and function. A Great Fairy has\nincreased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_308_Lower_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Boots"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_309_Lower_Desc",
+  "contents": [
+   {
+    "text": "These boots are part of the uniform for\nHyrule's Royal Guard. They're a fine blend\nof style and function. A Great Fairy has\nincreased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_309_Lower_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Boots"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_310_Lower_Desc",
+  "contents": [
+   {
+    "text": "These boots are part of the uniform for\nHyrule's Royal Guard. They're a fine blend\nof style and function. A Great Fairy has\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_310_Lower_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Boots"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_311_Lower_Desc",
+  "contents": [
+   {
+    "text": "Some believe these greaves are inspirited\nby a dark entity resembling the Great King\nof Evil himself. A Great Fairy has\nincreased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_311_Lower_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Greaves"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_312_Lower_Desc",
+  "contents": [
+   {
+    "text": "Some believe these greaves are inspirited\nby a dark entity resembling the Great King\nof Evil himself. A Great Fairy has\nincreased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_312_Lower_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Greaves"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_313_Lower_Desc",
+  "contents": [
+   {
+    "text": "Some believe these greaves are inspirited\nby a dark entity resembling the Great King\nof Evil himself. A Great Fairy has\nincreased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_313_Lower_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Greaves"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_314_Lower_Desc",
+  "contents": [
+   {
+    "text": "Some believe these greaves are inspirited\nby a dark entity resembling the Great King\nof Evil himself. A Great Fairy has\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_314_Lower_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Greaves"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_725_Lower_Desc",
+  "contents": [
+   {
+    "text": "Sweatpants made from the finest goat fur.\nIf worn while resting, all fatigue will\nbe recovered. It feels more comfortable\nthan most clothing."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_725_Lower_Name",
+  "contents": [
+   {
+    "text": "Cozy Sweatpants"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_726_Lower_Desc",
+  "contents": [
+   {
+    "text": "Sweatpants made from the finest goat fur.\nIf worn while resting, all fatigue will\nbe recovered. A Great Fairy has increased\nits defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_726_Lower_Name",
+  "contents": [
+   {
+    "text": "Cozy Sweatpants"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_727_Lower_Desc",
+  "contents": [
+   {
+    "text": "Sweatpants made from the finest goat fur.\nIf worn while resting, all fatigue will\nbe recovered. A Great Fairy has increased\nits defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_727_Lower_Name",
+  "contents": [
+   {
+    "text": "Cozy Sweatpants"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_728_Lower_Desc",
+  "contents": [
+   {
+    "text": "Sweatpants made from the finest goat fur.\nIf worn while resting, all fatigue will\nbe recovered. A Great Fairy has increased\nits defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_728_Lower_Name",
+  "contents": [
+   {
+    "text": "Cozy Sweatpants"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_729_Lower_Desc",
+  "contents": [
+   {
+    "text": "Sweatpants made from the finest goat fur.\nIf worn while resting, all fatigue will\nbe recovered. A Great Fairy has increased\nits defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_729_Lower_Name",
+  "contents": [
+   {
+    "text": "Cozy Sweatpants"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_185_Upper_Desc",
+  "contents": [
+   {
+    "text": "[Collaboration: Xenoblade Chronicles 2]\nEssential gear used by a boy who seeks\nsunken treasure in the Cloud Sea. A Great Fairy\nhas increased its defense to its maximum level."
+   }
+  ],
+  "status": "changed",
+  "vanilla_contents": [
+   {
+    "text": "[Collaboration: Xenoblade Chronicles 2]\nEssential gear used by a boy who seeks\nsunken treasure in the Cloud Sea.\nIt's a rather rare find."
+   }
+  ]
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_239_Upper_Desc",
+  "contents": [
+   {
+    "text": "A thin shirt made long ago. It's coming apart\nat the seams, but it's better than nothing.\nThe sleeves are a bit on the short side."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_239_Upper_Name",
+  "contents": [
+   {
+    "text": "Old Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_240_Upper_Desc",
+  "contents": [
+   {
+    "text": "A thin shirt made long ago. It's coming apart\nat the seams, but it's better than nothing.\nThe sleeves are a bit on the short side."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_240_Upper_Name",
+  "contents": [
+   {
+    "text": "Old Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_241_Upper_Desc",
+  "contents": [
+   {
+    "text": "A thin shirt made long ago. It's coming apart\nat the seams, but it's better than nothing.\nThe sleeves are a bit on the short side."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_241_Upper_Name",
+  "contents": [
+   {
+    "text": "Old Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_242_Upper_Desc",
+  "contents": [
+   {
+    "text": "A thin shirt made long ago. It's coming apart\nat the seams, but it's better than nothing.\nThe sleeves are a bit on the short side."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_242_Upper_Name",
+  "contents": [
+   {
+    "text": "Old Shirt"
+   }
+  ],
+  "status": "new"
+ }
+]

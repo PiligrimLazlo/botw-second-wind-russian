@@ -1,0 +1,624 @@
+[
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_486_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask said to contain the spirit of a beloved\nmusician. It enables the user to swim up \nwaterfalls as effortlessly as a Zora would."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_486_Head_Name",
+  "contents": [
+   {
+    "text": "Zora Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_487_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask said to contain the spirit of a beloved\nmusician. It enables the user to swim up \nwaterfalls as effortlessly as a Zora would."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_487_Head_Name",
+  "contents": [
+   {
+    "text": "Zora Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_488_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask said to contain the spirit of a beloved\nmusician. It enables the user to swim up \nwaterfalls as effortlessly as a Zora would."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_488_Head_Name",
+  "contents": [
+   {
+    "text": "Zora Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_489_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask said to contain the spirit of a beloved\nmusician. It enables the user to swim up \nwaterfalls as effortlessly as a Zora would."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_489_Head_Name",
+  "contents": [
+   {
+    "text": "Zora Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_490_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask said to contain the spirit of a beloved\nmusician. It enables the user to swim up \nwaterfalls as effortlessly as a Zora would."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_490_Head_Name",
+  "contents": [
+   {
+    "text": "Zora Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_491_Head_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who dreamed to \nunite the world in "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "dance"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". This mask identifies /nhis successor."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_491_Head_Name",
+  "contents": [
+   {
+    "text": "Kamaro's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_496_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask that resembles a Gibdo. These \nwarm bandages are all that remain after its\nsoul was healed."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_496_Head_Name",
+  "contents": [
+   {
+    "text": "Gibdo Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_501_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask that houses a spirit unwilling to \npass on. It lends its skills in sneaking\nto anyone who wears it."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_501_Head_Name",
+  "contents": [
+   {
+    "text": "Garo's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_506_Head_Desc",
+  "contents": [
+   {
+    "text": "A skull-like hat made from bones. Said\nto have belonged to an honorable captain\nof an ancient army."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_506_Head_Name",
+  "contents": [
+   {
+    "text": "Captain's Hat"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_507_Head_Desc",
+  "contents": [
+   {
+    "text": "A skull-like hat made from bones. Said\nto have belonged to an honorable captain\nof an ancient army."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_507_Head_Name",
+  "contents": [
+   {
+    "text": "Captain's Hat"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_508_Head_Desc",
+  "contents": [
+   {
+    "text": "A skull-like hat made from bones. Said\nto have belonged to an honorable captain\nof an ancient army."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_508_Head_Name",
+  "contents": [
+   {
+    "text": "Captain's Hat"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_509_Head_Desc",
+  "contents": [
+   {
+    "text": "A skull-like hat made from bones. Said\nto have belonged to an honorable captain\nof an ancient army."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_509_Head_Name",
+  "contents": [
+   {
+    "text": "Captain's Hat"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_510_Head_Desc",
+  "contents": [
+   {
+    "text": "A skull-like hat made from bones. Said\nto have belonged to an honorable captain\nof an ancient army."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_510_Head_Name",
+  "contents": [
+   {
+    "text": "Captain's Hat"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_511_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask made entirely out of ancient, \nunfamiliar stone. It grants the wearer the \nmight of a giant."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_511_Head_Name",
+  "contents": [
+   {
+    "text": "Giant's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_516_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask that looks like a Gerudo woman. \nIt raises the wearer's heat resistance and \nis quite exotic."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_516_Head_Name",
+  "contents": [
+   {
+    "text": "Gerudo Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_521_Head_Desc",
+  "contents": [
+   {
+    "text": "It's said that ReDeads wear a woeful mask \nlike this. Carved from a coffin plank, it raises \nelectricity resistance. "
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_521_Head_Name",
+  "contents": [
+   {
+    "text": "Spooky Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_526_Head_Desc",
+  "contents": [
+   {
+    "text": "A unusual horned mask beloved by creatures\nof the forest. It grants a monstrous boost to \nattack power."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_526_Head_Name",
+  "contents": [
+   {
+    "text": "Skull Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_725_Head_Desc",
+  "contents": [
+   {
+    "text": "A cap made from high quality goat fur. If\nworn at night, the user will sleep better\nthan usual. It's made from a more durable\nmaterial than most clothing."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_725_Head_Name",
+  "contents": [
+   {
+    "text": "Cozy Nightcap"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_726_Head_Desc",
+  "contents": [
+   {
+    "text": "A cap made from high quality goat fur. If\nworn at night, the user will sleep better\nthan usual. A Great Fairy has increased\nits defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_726_Head_Name",
+  "contents": [
+   {
+    "text": "Cozy Headwear"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_727_Head_Desc",
+  "contents": [
+   {
+    "text": "A cap made from high quality goat fur. If\nworn at night, the user will sleep better\nthan usual. A Great Fairy has increased\nits defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_727_Head_Name",
+  "contents": [
+   {
+    "text": "Cozy Headwear"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_728_Head_Desc",
+  "contents": [
+   {
+    "text": "A cap made from high quality goat fur. If\nworn at night, the user will sleep better\nthan usual. A Great Fairy has increased\nits defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_728_Head_Name",
+  "contents": [
+   {
+    "text": "Cozy Headwear"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_729_Head_Desc",
+  "contents": [
+   {
+    "text": "A cap made from high quality goat fur. If\nworn at night, the user will sleep better\nthan usual. A Great Fairy has increased\nits defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_729_Head_Name",
+  "contents": [
+   {
+    "text": "Cozy Headwear"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_185_Lower_Desc",
+  "contents": [
+   {
+    "text": "[Collaboration: Xenoblade Chronicles 2]\nEssential gear used by a boy who seeks\nsunken treasure in the Cloud Sea. A Great Fairy\nhas increased its defense to its maximum level."
+   }
+  ],
+  "status": "changed",
+  "vanilla_contents": [
+   {
+    "text": "[Collaboration: Xenoblade Chronicles 2]\nEssential gear used by a boy who seeks\nsunken treasure in the Cloud Sea.\nThey're a rather rare find."
+   }
+  ]
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_239_Lower_Desc",
+  "contents": [
+   {
+    "text": "These old trousers are threadbare in spots, but\nthey're surprisingly comfortable. The legs are\na bit too short, though. A Great Fairy has\nincreased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_239_Lower_Name",
+  "contents": [
+   {
+    "text": "Well-Worn Trousers"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_240_Lower_Desc",
+  "contents": [
+   {
+    "text": "These old trousers are threadbare in spots, but\nthey're surprisingly comfortable. The legs are\na bit too short, though. A Great Fairy has\nincreased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_240_Lower_Name",
+  "contents": [
+   {
+    "text": "Well-Worn Trousers"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_241_Lower_Desc",
+  "contents": [
+   {
+    "text": "These old trousers are threadbare in spots, but\nthey're surprisingly comfortable. The legs are\na bit too short, though. A Great Fairy has\nincreased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_241_Lower_Name",
+  "contents": [
+   {
+    "text": "Well-Worn Trousers"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_242_Lower_Desc",
+  "contents": [
+   {
+    "text": "These old trousers are threadbare in spots, but\nthey're surprisingly comfortable. The legs are\na bit too short, though. A Great Fairy has\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_242_Lower_Name",
+  "contents": [
+   {
+    "text": "Well-Worn Trousers"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_251_Lower_Desc",
+  "contents": [
+   {
+    "text": "Gerudo favor this traditional sirwal. Its short\nlength allows for ease of movement, and its\ndesign is quite fashionable. A Great\nFairy has increased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_251_Lower_Name",
+  "contents": [
+   {
+    "text": "Gerudo Sirwal"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_252_Lower_Desc",
+  "contents": [
+   {
+    "text": "Gerudo favor this traditional sirwal. Its short\nlength allows for ease of movement, and its\ndesign is quite fashionable. A Great\nFairy has increased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_252_Lower_Name",
+  "contents": [
+   {
+    "text": "Gerudo Sirwal"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_253_Lower_Desc",
+  "contents": [
+   {
+    "text": "Gerudo favor this traditional sirwal. Its short\nlength allows for ease of movement, and its\ndesign is quite fashionable. A Great Fairy\nhas increased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_253_Lower_Name",
+  "contents": [
+   {
+    "text": "Gerudo Sirwal"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorLower.msbt",
+  "label": "Armor_254_Lower_Desc",
+  "contents": [
+   {
+    "text": "Gerudo favor this traditional sirwal. Its short\nlength allows for ease of movement, and its\ndesign is quite fashionable. A Great Fairy has\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ }
+]

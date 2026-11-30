@@ -1,0 +1,914 @@
+[
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "Last page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "Diary_00",
+  "contents": [
+   {
+    "text": "This book looks purposefully hidden."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5,
+      6,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "NPC_GodVoice",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "Diary_01",
+  "contents": [
+   {
+    "text": "Finally! After all my cunning plans and\nbackbreaking work, I’ve managed to capture\nfour exotic animals.\nI’ll record their locations in my journal\nso when I spread rumors about myself,\nthey’ll at least be somewhat accurate.\nIf someone finds one of my animals,\nthey’ll have to assume the others are\nreal, and I’ll look so cool!\nEven Misko’s legend will look insignificant\ncompared to mine! It’s only fair, anyway.\n\nI had to work much harder than him to\ncatch these stupid creatures."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_SWThief",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "Diary_02",
+  "contents": [
+   {
+    "text": "Ugh! The howling. The noisy beast definitely\ndeserved the tightly-sealed crate.\n\nNow you can’t even hear it.\n\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "The pathetic crying reminded me of that\nbroken-heart lake, on Ebon Mountain.\n\n"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "If his spirit ever starts to haunt the\nlake, maybe he’ll become a local ghost\nstory himself.\nHa! Won’t ever be as famous as me, though."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_SWThief",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "Diary_03",
+  "contents": [
+   {
+    "text": "I might’ve been too rough when I yanked\nthe strange rabbit out of my trap, but\nwhatever.\nThe rotten thing deserved it for how\nhard it was to catch!\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "I think the steam around Gut Check Rock\nwill keep it so well hidden that it won’t\nbe found for a long, long time."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_SWThief",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "Diary_04",
+  "contents": [
+   {
+    "text": "In hindsight, it was dumb to believe that\nthis useless bird would lay golden eggs.\n\nThe eggs it did lay were plain and\nsmelled awful!\n\nSelmie basically laughed me out of her\ncottage when I tried to gift them to her.\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Hiding it near her spot will hopefully\ndrive off aspiring shield surfers.\n\n"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "That’ll show her!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_SWThief",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "Diary_05",
+  "contents": [
+   {
+    "text": "The locals got so mad when I told them I\nwas going to poach this thing!\n\nAfter that dim-witted artist showed me\nexactly where this smelly creature lived!\n\nHee hee! It was so much easier to catch,\nbut it got my clothes all musty.\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "I think an extended stay in the East\nBarrens is a fitting punishment."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_SWThief",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "Diary_06",
+  "contents": [
+   {
+    "text": "\"SW\" is all that's written on the\nlast page. What could it mean?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_SWThief",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SWTreasure01.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Read."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SWTreasure01.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Don't read."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SWTreasure01.msbt",
+  "label": "Book00",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "one": {
+      "two": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "Traysi here! No matter where I go,\nmy love for rumors inevitably follows...\n\nDon't you make it a point to dig up\nrumors while traveling? In any case,\ntoday's topic of discussion is...\n"
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 125
+    }
+   },
+   {
+    "text": "The Dream of Teleportation!"
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "text": "\n\n\nApparently, there was once an ancient\nmedallion that could instantly teleport\nyou to wherever you placed it...\nWhat's more, this wondrous item\nmay still be somewhere out there,\njust waiting to be scooped up!\nI must say, it sounds like the perfect\nitem for travelers, adventurers,\nand rumor-lovers alike!\nI hear the treasure chest containing\nthis tool is located "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "beneath a labyrinth\nin northeast Akkala"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nIs it true, or just a beautiful dream?\nI'll let you decide that for yourself,\ndear reader.\nTraysi's Recommendation: ★★★★★"
+   }
+  ],
+  "attributes": "Obj_SWRumours_01",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SWTreasure01.msbt",
+  "label": "BookFirst",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "one": {
+      "two": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "Super Rumor Mill SW: Volume 1"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Obj_SWRumours_01",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SaveOrdon.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "text": "This door is locked."
+   }
+  ],
+  "attributes": "NPC_GodVoice",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SaveOrdon.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "text": "Return to the battlefield!"
+   }
+  ],
+  "attributes": "NPC_GodVoice",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardMailbox.msbt",
+  "label": "Talk_Gerudo_Sunazara_Ctr",
+  "contents": [
+   {
+    "text": "Please see the front desk for all inquiries\nregarding the renting of seals."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardMailbox.msbt",
+  "label": "Talk_Macuse",
+  "contents": [
+   {
+    "text": "Only a hero bearing this "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "ancient orb"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "\nshall be granted the right of "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "trial"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " on\nRist Peninsula."
+   }
+  ],
+  "attributes": "FldObj_SignboardStone_Macuse",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardMailbox.msbt",
+  "label": "Talk_Mailbox_Check",
+  "contents": [
+   {
+    "text": "Only a postman can check this..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardMailbox.msbt",
+  "label": "Talk_Mailbox_CheckHat",
+  "contents": [
+   {
+    "text": "Someone came here recently..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardMailbox.msbt",
+  "label": "Talk_Mailbox_CheckYesResultBad",
+  "contents": [
+   {
+    "text": "There's nothing here today..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardMailbox.msbt",
+  "label": "Talk_Mailbox_CheckYesResultGood",
+  "contents": [
+   {
+    "text": "They left a package inside..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardMailbox.msbt",
+  "label": "Talk_Mailbox_CheckYesResultGoodFull",
+  "contents": [
+   {
+    "text": "You don't have room for this item..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_Igos",
+  "contents": [
+   {
+    "text": "They say that the ruler of the Ikana\nKingdom can be found and challenged."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_ancientalloy",
+  "contents": [
+   {
+    "text": "They say a metal used by the Sheikah of\nold can be made with certain materials."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_blacksmith",
+  "contents": [
+   {
+    "text": "They say a good blacksmith can craft\nweapons, or even repair them."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_blightsword",
+  "contents": [
+   {
+    "text": "They say the sword that seals evil was\nreplicated by a Sheikah reasearcher in\nAkkala."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_bluntarrow",
+  "contents": [
+   {
+    "text": "This is a placeholder about Blunt Arrows and Taluses!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_bluntarrow2",
+  "contents": [
+   {
+    "text": "This is a placeholder about Blunt Arrows and Stals!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_bluntarrow3",
+  "contents": [
+   {
+    "text": "This is a placeholder about Blunt Arrows and Gorons Smiths!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_book1",
+  "contents": [
+   {
+    "text": "They say a book containing recipes for\nweapons of old can be found in the\nlibrary of Hyrule Castle."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_book2",
+  "contents": [
+   {
+    "text": "Rumor has it that someone has researched\nhow to recreate shields from a distant\nage and written of their findings."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_book3",
+  "contents": [
+   {
+    "text": "It's been said that someone was crazy\nenough to learn to forge monster\nweapons. Blueprints for these exist somewhere."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_boomerang",
+  "contents": [
+   {
+    "text": "According to a rumor, one can find rare\nyet powerful elemental boomerangs\nscattered across the land."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_calamityarmour",
+  "contents": [
+   {
+    "text": "Rumor has it that those who defeat the\nCalamity can wear its image upon\nthemselves."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_crafting",
+  "contents": [
+   {
+    "text": "I overheard talk of an \"Anne Ville\"\nbeing great at making and repairing\nweapons."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_darkamber",
+  "contents": [
+   {
+    "text": "They say that nobody knows why Dark Amber exists."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_darkness",
+  "contents": [
+   {
+    "text": "It's been said the nights have become\ndarker than they used to be.\nBeing prepared is a must."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_default",
+  "contents": [
+   {
+    "text": "Before beasts, shrines, or all new wonders\nwe gave voice to Sheikah who slumber.\n\nIf you desire the secrets we bear,\ntruth upon your face you shall wear."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_dragon",
+  "contents": [
+   {
+    "text": "This is a placeholder for Dragon Quest."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_feathers",
+  "contents": [
+   {
+    "text": "They say that those who shoot down birds\nwill obtain feathers.\n\n\nThey will also be seen as morally questionable."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_fists",
+  "contents": [
+   {
+    "text": "This is a placeholder about Fists!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_frogs",
+  "contents": [
+   {
+    "text": "I once saw the Hero eat a frog given to\nhim by the Princess. It's true!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_gerudogroup",
+  "contents": [
+   {
+    "text": "Rumor has it a group of musicians from\nthe Gerudo will play songs from a\ndistant age once the sun has set."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_ghosts",
+  "contents": [
+   {
+    "text": "They say the spirits of the dead can\nappear when you clear certain\nconditions."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_golddust",
+  "contents": [
+   {
+    "text": "They say that if you take a handful of\nGold Ore and grind it to dust, the\nresult can be used for something\nspecial."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_goron1",
+  "contents": [
+   {
+    "text": "This is a placeholder about Goron Mining!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_heropower",
+  "contents": [
+   {
+    "text": "They say that by defeating special foes\n a shard of heroic power may appear."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_heroshield",
+  "contents": [
+   {
+    "text": "It's been told the Hylian Shield can be\nrestored to its original state with\nheroic power."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_lantern",
+  "contents": [
+   {
+    "text": "I have heard that a lasting light source\ncan be purchased from the insect\nmerchant."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_linkle",
+  "contents": [
+   {
+    "text": "This is a placeholder about Linkle. What a ditz!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_lords",
+  "contents": [
+   {
+    "text": "This is a placeholder about Lords!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_masks",
+  "contents": [
+   {
+    "text": "Rumor has it that the mask you're\nwearing is part of a much larger\ncollection."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_masks2",
+  "contents": [
+   {
+    "text": "They say an ancestor of a legendary\nrancher kept a diary and some\nold belongings."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_masks3",
+  "contents": [
+   {
+    "text": "They say a grinning man from far away\nhas set up shop on a cliffside near a\nhandbuilt town."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_monsterhorn",
+  "contents": [
+   {
+    "text": "They say the horns used by Bokoblins can\nbe used as a material for an ancient,\ndivine shield."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_moon",
+  "contents": [
+   {
+    "text": "This is a placeholder about Moonslayer!."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_mudora",
+  "contents": [
+   {
+    "text": "They say the Hylians used an old book to\nresearch the crafting techniques of an\nancient society."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_pirates",
+  "contents": [
+   {
+    "text": "This is a placeholder about pirates!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_razorsword",
+  "contents": [
+   {
+    "text": "I overheard this...\n\n\nThe Razor Sword is the only weapon that\nupon breaking will drop another usable\nsword."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_rebalance",
+  "contents": [
+   {
+    "text": "Rumors say the world has changed:\nmonsters, food, and gear!\n\nKeep to courage and a hero's name:\ndon't give in to fear."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_relics",
+  "contents": [
+   {
+    "text": "They say the guardians are aggressive\nbecause of a Sheikah mad-scientist."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ }
+]

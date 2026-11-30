@@ -1,0 +1,1540 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_02d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "You're a great customer!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " If there's \nanything else you wanna sell,\njust say the word."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      17,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I see, I see."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_05",
+  "contents": [
+   {
+    "text": "I'll buy anything!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_05b",
+  "contents": [
+   {
+    "text": "Did you want me to buy something?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_05c",
+  "contents": [
+   {
+    "text": "Do you have anything you wanna sell?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_05d",
+  "contents": [
+   {
+    "text": "I'll buy anything!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " Really, I mean it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_06",
+  "contents": [
+   {
+    "text": "What do you want to buy?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Oh..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " Sorry!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " I'm all out at the moment."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      4,
+      205
+     ]
+    }
+   },
+   {
+    "text": "HUH? "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "Rupees..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " You don't seem to \nhave enough of them."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      14,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Your pouch is full."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " You'll have to sell or\ndiscard some of your stuff."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_10",
+  "contents": [
+   {
+    "text": "Excellent choice! So wanna buy it?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thank you!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_11b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_11c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thank you!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " Really!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_11d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thank you so much."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Take a good look! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "Every item is\nsuper fresh!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_13",
+  "contents": [
+   {
+    "text": "I'd love to buy that!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " How many will you\nsell me?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5508,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_14",
+  "contents": [
+   {
+    "text": "I can give you"
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " "
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nThat OK?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Oh..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " Sorry, I can't buy that!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I'm happy to buy clothes from you but...\nnot ones you're currently wearing."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_20",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "When the weather's bad, I gotta sell my\nbest goods to make up for it..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " Like this!\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Cocoa Powder "
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "is super rare!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_30",
+  "contents": [
+   {
+    "text": "So..."
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " That'll be "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_31",
+  "contents": [
+   {
+    "text": "Great choice! How many?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5507,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_33",
+  "contents": [
+   {
+    "text": "Only one?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " How about "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_34",
+  "contents": [
+   {
+    "text": "All of them?!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " Of course!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "\nSo for "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": ", that'll be\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_35",
+  "contents": [
+   {
+    "text": "You're gonna sell all of 'em?!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\nOK, so for "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": ", that'll be\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_36",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Whoa! I'm all sold out!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\nGlad you like my ingredients!"
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_37",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Oh, sorry! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "I'm actually closed for the day."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\nIf you want, I can show you the list of\ningredients I'm looking to restock."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Com_Talk_56",
+  "contents": [
+   {
+    "text": "Only one?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " That'll be "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Don't you think the goats are looking\nmighty fine today?"
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "It's a fine day for grazing..."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "The fur on this herd is fantastic."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "These fellas love to eat fruit,\nnuts and even flowers."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Isn't it great to be surrounded\nby such beauties?"
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Nothing beats a day of hard work."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Tending to my flock makes life\nworth living during these times."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "If you don't love this sort\nof work you're missing out."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Hey there traveller!"
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "It must have taken you\na while to get here."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "You came here to see me?\nWell I'll be darned, thank you!"
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Greeting12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Good tidings to ya!"
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Near02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Goats are the best..."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Near03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Goats..."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Shop01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "You can buy cheese, butter and a\nfew other items from me."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Shop02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I sell a few items produced\nat this stable."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Shop03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "When I'm not tending to these fine\ngoats I sell a few wares myself."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Shop04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "If you need some Goaty Goodness\nyou've come to the right place."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      24,
+      205
+     ]
+    }
+   },
+   {
+    "text": "So, care to see my wares?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Whatever floats your goat, man."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "..."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I need to tend to my flock."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer004.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Sorry man, I'm too tired right now."
+   }
+  ],
+  "attributes": "Npc_Farmer004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer005.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Sure."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer005.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "I want to sell."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer005.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Good-bye."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer005.msbt",
+  "label": "5500",
+  "contents": [
+   {
+    "text": "Yes."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer005.msbt",
+  "label": "5501",
+  "contents": [
+   {
+    "text": "No."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer005.msbt",
+  "label": "5502",
+  "contents": [
+   {
+    "text": "Sounds good."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer005.msbt",
+  "label": "5503",
+  "contents": [
+   {
+    "text": "Never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Farmer005.msbt",
+  "label": "5507",
+  "contents": [
+   {
+    "text": "I'll take 'em all!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ }
+]

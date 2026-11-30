@@ -1,0 +1,709 @@
+[
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_runes",
+  "contents": [
+   {
+    "text": "Rumor has it the rusted weapons of the\npast contain magic used by the Sheikah\nof old."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_secret",
+  "contents": [
+   {
+    "text": "They say I was placed here with an\nIce Spear.\n\nIt's a secret to everybody!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_servo",
+  "contents": [
+   {
+    "text": "They say that Guardian Bosses contain a\nunique material used to forge a top\nsecret item."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_shields",
+  "contents": [
+   {
+    "text": "Placeholder text about Goddess Shields."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_shrines",
+  "contents": [
+   {
+    "text": "They say shrines have changed\ndrastically over the course of 10,000\nyears."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_snowboard",
+  "contents": [
+   {
+    "text": "Rumors say a \"Long Shield\" is a great\nway to navigate mountains."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_treesandores",
+  "contents": [
+   {
+    "text": "It's been said that using swords for\nmining and forestry will leave your\narsenal bare. Bring the right tools!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardSheikah.msbt",
+  "label": "Talk_sheikahstone_wizzrobe",
+  "contents": [
+   {
+    "text": "I overheard this...\n\n\nWizzrobes who lack an element prefer to\nstay beaneath the earth."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss1",
+  "contents": [
+   {
+    "text": "Waiting within the old ruins\nsubmerged at Strock Lake."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss10",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss11",
+  "contents": [
+   {
+    "text": "Waiting by the Valley of Karusa."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss12",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss2",
+  "contents": [
+   {
+    "text": "On a mound of rock\nwatching the Exchange Ruins."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss3",
+  "contents": [
+   {
+    "text": "Atop a plateau overlooking the Scablands."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss4",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss5",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss6",
+  "contents": [
+   {
+    "text": "Frozen in ice beyond Lake Kilsie,\nat the edge of the world."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss7",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss8",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatue.msbt",
+  "label": "Talk_Boss9",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss1",
+  "contents": [
+   {
+    "text": "Lurking in the depths of a flooded\nmine, within the Rozudo Mountains."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss10",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss11",
+  "contents": [
+   {
+    "text": "Waiting by the Valley of Karusa."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss12",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss2",
+  "contents": [
+   {
+    "text": "On a mound of rock\nwatching the Exchange Ruins."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss3",
+  "contents": [
+   {
+    "text": "Atop a plateau overlooking the Scablands."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss4",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss5",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss6",
+  "contents": [
+   {
+    "text": "Frozen in ice beyond Lake Kilsie,\nat the edge of the world."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss7",
+  "contents": [
+   {
+    "text": "It watches at the flooded\nmine, within the Rozudo Mountains."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss8",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardStatueBackup.msbt",
+  "label": "Talk_Boss9",
+  "contents": [
+   {
+    "text": "This foe is not yet in this realm."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_OrdonGrave001",
+  "contents": [
+   {
+    "text": "Here lies Pola and Roid who wished\nto be buried together for eternity."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_OrdonGrave002",
+  "contents": [
+   {
+    "text": "Eine the Baker"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_OrdonGrave003",
+  "contents": [
+   {
+    "text": "Thran the Moblin Slayer"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_OrdonGrave004",
+  "contents": [
+   {
+    "text": "Mell, Knight of Hyrule"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_OrdonGrave005",
+  "contents": [
+   {
+    "text": "Lord Dampé"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_OrdonGrave006",
+  "contents": [
+   {
+    "text": "Seran the Priest"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_OrdonGrave007",
+  "contents": [
+   {
+    "text": "Lint"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_OrdonGrave008",
+  "contents": [
+   {
+    "text": "This grave is not marked."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_OrdonGrave009",
+  "contents": [
+   {
+    "text": "Dr. Rotas"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_Ordon_001",
+  "contents": [
+   {
+    "text": "Please do not disturb the goats."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_Ordon_002",
+  "contents": [
+   {
+    "control": {
+     "kind": "icon",
+     "icon": "left_arrow"
+    }
+   },
+   {
+    "text": " Pasture　　　　　　　 \n                       Rakib's House "
+   },
+   {
+    "control": {
+     "kind": "icon",
+     "icon": "right_arrow"
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_Ordon_003",
+  "contents": [
+   {
+    "text": "Under construction."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_Ordon_004",
+  "contents": [
+   {
+    "control": {
+     "kind": "icon",
+     "icon": "left_arrow"
+    }
+   },
+   {
+    "text": " Produce　　　　　　　 \n                       Grave's End "
+   },
+   {
+    "control": {
+     "kind": "icon",
+     "icon": "right_arrow"
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/SignboardWood.msbt",
+  "label": "Talk_Ordon_005",
+  "contents": [
+   {
+    "text": "Travelers Camp"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/TreasureHunt01.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Read?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/TreasureHunt01.msbt",
+  "label": "Note_00",
+  "contents": [
+   {
+    "text": "There is a note inside the chest."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 2
+    }
+   }
+  ],
+  "attributes": "NPC_GodVoice",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/TreasureHunt01.msbt",
+  "label": "Note_01",
+  "contents": [
+   {
+    "text": "To all who seek this treasure, I have\nsucceeded where you failed. With this\nmask I will curse all of Hyrule.\nA hex upon this world I will cast at\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "the mouth of the dragon"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". Try to stop\nme if you can!"
+   }
+  ],
+  "attributes": "NPC_GodVoice",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Melee."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Bows."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Shields."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Leave."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "One-handed."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "Two-handed."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "Spears."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0008",
+  "contents": [
+   {
+    "text": "Go back."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "Yes."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0010",
+  "contents": [
+   {
+    "text": "No."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/TwnObj_AncientOven_A_02.msbt",
+  "label": "0011",
+  "contents": [
+   {
+    "text": "Arrows/Misc."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ }
+]

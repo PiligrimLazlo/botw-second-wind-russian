@@ -1,0 +1,602 @@
+[
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_243_Upper_Desc",
+  "contents": [
+   {
+    "text": "A warm pullover typically worn by mountain\nfolk. Its sturdy fabric and thick gloves are\ngreat at retaining body heat. A Great Fairy\nhas increased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_243_Upper_Name",
+  "contents": [
+   {
+    "text": "Warm Doublet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_244_Upper_Desc",
+  "contents": [
+   {
+    "text": "A warm pullover typically worn by mountain\nfolk. Its sturdy fabric and thick gloves are\ngreat at retaining body heat. A Great Fairy\nhas increased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_244_Upper_Name",
+  "contents": [
+   {
+    "text": "Warm Doublet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_245_Upper_Desc",
+  "contents": [
+   {
+    "text": "A warm pullover typically worn by mountain\nfolk. Its sturdy fabric and thick gloves are\ngreat at retaining body heat. A Great Fairy\nhas increased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_245_Upper_Name",
+  "contents": [
+   {
+    "text": "Warm Doublet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_246_Upper_Desc",
+  "contents": [
+   {
+    "text": "A warm pullover typically worn by mountain\nfolk. Its sturdy fabric and thick gloves are\ngreat at retaining body heat. A Great Fairy\nhas increased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_246_Upper_Name",
+  "contents": [
+   {
+    "text": "Warm Doublet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_251_Upper_Desc",
+  "contents": [
+   {
+    "text": "Standard Gerudo garb popular for its open,\nbreathable design and for the traditional\nGerudo markings that adorn it. A Great\nFairy has increased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_251_Upper_Name",
+  "contents": [
+   {
+    "text": "Gerudo Top"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_252_Upper_Desc",
+  "contents": [
+   {
+    "text": "Standard Gerudo garb popular for its open,\nbreathable design and for the traditional\nGerudo markings that adorn it. A Great\nFairy has increased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_252_Upper_Name",
+  "contents": [
+   {
+    "text": "Gerudo Top"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_253_Upper_Desc",
+  "contents": [
+   {
+    "text": "Standard Gerudo garb popular for its open,\nbreathable design and for the traditional\nGerudo markings that adorn it. A Great Fairy\nhas increased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_253_Upper_Name",
+  "contents": [
+   {
+    "text": "Gerudo Top"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_254_Upper_Desc",
+  "contents": [
+   {
+    "text": "Standard Gerudo garb popular for its open,\nbreathable design and for the traditional\nGerudo markings that adorn it. A Great Fairy\nhas increased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_254_Upper_Name",
+  "contents": [
+   {
+    "text": "Gerudo Top"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_267_Upper_Desc",
+  "contents": [
+   {
+    "text": "Kilton developed this armor as a result of his\nmonster research. A replica of the outfit once\nworn by a legendary hero. A Great Fairy has\nincreased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_267_Upper_Name",
+  "contents": [
+   {
+    "text": "Dark Tunic"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_268_Upper_Desc",
+  "contents": [
+   {
+    "text": "Kilton developed this armor as a result of his\nmonster research. A replica of the outfit once\nworn by a legendary hero. A Great Fairy has\nincreased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_268_Upper_Name",
+  "contents": [
+   {
+    "text": "Dark Tunic"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_269_Upper_Desc",
+  "contents": [
+   {
+    "text": "Kilton developed this armor as a result of his\nmonster research. A replica of the outfit once\nworn by a legendary hero. A Great Fairy has\nincreased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_269_Upper_Name",
+  "contents": [
+   {
+    "text": "Dark Tunic"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_270_Upper_Desc",
+  "contents": [
+   {
+    "text": "Kilton developed this armor as a result of his\nmonster research. A replica of the outfit once\nworn by a legendary hero. A Great Fairy has\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_270_Upper_Name",
+  "contents": [
+   {
+    "text": "Dark Tunic"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_271_Upper_Desc",
+  "contents": [
+   {
+    "text": "A shirt with the Nintendo Switch logo on it.\nIt's a rather rare find, so wear it with pride!\nA Great Fairy has increased its defense by\none level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_271_Upper_Name",
+  "contents": [
+   {
+    "text": "Nintendo Switch Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_272_Upper_Desc",
+  "contents": [
+   {
+    "text": "A shirt with the Nintendo Switch logo on it.\nIt's a rather rare find, so wear it with pride!\nA Great Fairy has increased its defense by\ntwo level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_272_Upper_Name",
+  "contents": [
+   {
+    "text": "Nintendo Switch Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_273_Upper_Desc",
+  "contents": [
+   {
+    "text": "A shirt with the Nintendo Switch logo on it.\nIt's a rather rare find, so wear it with pride!\nA Great Fairy has increased its defense by\nthree levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_273_Upper_Name",
+  "contents": [
+   {
+    "text": "Nintendo Switch Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_274_Upper_Desc",
+  "contents": [
+   {
+    "text": "A shirt with the Nintendo Switch logo on it.\nIt's a rather rare find, so wear it with pride!\nA Great Fairy has increased its defense to\nits maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_274_Upper_Name",
+  "contents": [
+   {
+    "text": "Nintendo Switch Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_275_Upper_Desc",
+  "contents": [
+   {
+    "text": "Myths abound about phantoms that terrorized\nheroes. This piece looks just like the armor\nthey supposedly wore. A Great Fairy has\nincreased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_275_Upper_Name",
+  "contents": [
+   {
+    "text": "Phantom Armor"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_276_Upper_Desc",
+  "contents": [
+   {
+    "text": "Myths abound about phantoms that terrorized\nheroes. This piece looks just like the armor\nthey supposedly wore. A Great Fairy has\nincreased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_276_Upper_Name",
+  "contents": [
+   {
+    "text": "Phantom Armor"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_277_Upper_Desc",
+  "contents": [
+   {
+    "text": "Myths abound about phantoms that terrorized\nheroes. This piece looks just like the armor\nthey supposedly wore. A Great Fairy has\nincreased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_277_Upper_Name",
+  "contents": [
+   {
+    "text": "Phantom Armor"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_278_Upper_Desc",
+  "contents": [
+   {
+    "text": "Myths abound about phantoms that terrorized\nheroes. This piece looks just like the armor\nthey supposedly wore. A Great Fairy has\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_278_Upper_Name",
+  "contents": [
+   {
+    "text": "Phantom Armor"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_287_Upper_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured this\nshirt. A Great Fairy has increased its\ndefense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_287_Upper_Name",
+  "contents": [
+   {
+    "text": "Tingle's Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_288_Upper_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured this\nshirt. A Great Fairy has increased its\ndefense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_288_Upper_Name",
+  "contents": [
+   {
+    "text": "Tingle's Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_289_Upper_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured this\nshirt. A Great Fairy has increased its\ndefense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_289_Upper_Name",
+  "contents": [
+   {
+    "text": "Tingle's Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_290_Upper_Desc",
+  "contents": [
+   {
+    "text": "There was once a man who claimed to be the very\nreincarnation of a fairy. He treasured this\nshirt. A Great Fairy has increased its\ndefense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_290_Upper_Name",
+  "contents": [
+   {
+    "text": "Tingle's Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_295_Upper_Desc",
+  "contents": [
+   {
+    "text": "The Hero of Winds once wore this shirt on the\nquaint island he called home. They say he\nwielded the wind. A Great Fairy has increased\nits defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_295_Upper_Name",
+  "contents": [
+   {
+    "text": "Island Lobster Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_296_Upper_Desc",
+  "contents": [
+   {
+    "text": "The Hero of Winds once wore this shirt on the\nquaint island he called home. They say he\nwielded the wind. A Great Fairy has increased\nits defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_296_Upper_Name",
+  "contents": [
+   {
+    "text": "Island Lobster Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_297_Upper_Desc",
+  "contents": [
+   {
+    "text": "The Hero of Winds once wore this shirt on the\nquaint island he called home. They say he\nwielded the wind. A Great Fairy has increased\nits defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_297_Upper_Name",
+  "contents": [
+   {
+    "text": "Island Lobster Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_298_Upper_Desc",
+  "contents": [
+   {
+    "text": "The Hero of Winds once wore this shirt on the\nquaint island he called home. They say he\nwielded the wind. A Great Fairy has increased\nits defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_298_Upper_Name",
+  "contents": [
+   {
+    "text": "Island Lobster Shirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_307_Upper_Desc",
+  "contents": [
+   {
+    "text": "The dignified uniform for Hyrule's Royal Guard.\nIt is both stylish and practical. A Great Fairy\nhas increased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_307_Upper_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Uniform"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_308_Upper_Desc",
+  "contents": [
+   {
+    "text": "The dignified uniform for Hyrule's Royal Guard.\nIt is both stylish and practical. A Great Fairy\nhas increased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_308_Upper_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Uniform"
+   }
+  ],
+  "status": "new"
+ }
+]

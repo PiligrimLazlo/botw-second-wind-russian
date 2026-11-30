@@ -1,0 +1,641 @@
+[
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_QP_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Enhanced Herbal Tea"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_Q_BaseName",
+  "contents": [
+   {
+    "text": "Herbal Tea"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_Q_Desc",
+  "contents": [
+   {
+    "text": "A traditional drink that calms the\nnerves. As a result, monsters will be less\nlikely to spot you. A favorite among Kakariko\nresidents."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_Q_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Herbal Tea"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_S_BaseName",
+  "contents": [
+   {
+    "text": "Cool Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_S_Desc",
+  "contents": [
+   {
+    "text": "A common elixir that temporarily increases\nheat resistance. Popularly used by \nfieldworkers in the summer."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_S_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Cool Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/DemoNPC.msbt",
+  "label": "Obj_Diary_Ranch_Name",
+  "contents": [
+   {
+    "text": "Old Ranch Journal"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/DemoNPC.msbt",
+  "label": "Obj_Diary_SWThief_Name",
+  "contents": [
+   {
+    "text": "Pikku's Journal"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/DemoNPC.msbt",
+  "label": "Obj_SWRumours_01_Name",
+  "contents": [
+   {
+    "text": "SW Rumor Mill V1"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Armos_Name",
+  "contents": [
+   {
+    "text": "Armos"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Armos_PictureBook",
+  "contents": [
+   {
+    "text": "Designed as a counterpart to the Guardian\nScouts, these machines are designed to act\nas simple intrusion mechanisms to chase\naway small pests. Although quite weak,\nin numbers they can difficult to deal with."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Assassin_Middle_QuestSW_Name",
+  "contents": [
+   {
+    "text": "Sooga"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Assassin_Middle_QuestSW_PictureBook",
+  "contents": [
+   {
+    "text": "The most elite of all blademasters with the\nYiga Clan. Usually seen as the right hand of\nhis master it is unclear why he was trapped\nin ice. Despite being stuck for an unknown\namount of time his skills in battle have not\ndimished and his mastery of the Stormcleaver\nonly serves as proof of his abilities."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Darknut_Boss_Name",
+  "contents": [
+   {
+    "text": "Darknut Captain"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Darknut_Boss_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Darknut_Name",
+  "contents": [
+   {
+    "text": "Darknut"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Darknut_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_IronKnuckle_Boss_Name",
+  "contents": [
+   {
+    "text": "Gold Iron Knuckle"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_IronKnuckle_Boss_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_IronKnuckle_Name",
+  "contents": [
+   {
+    "text": "Iron Knuckle"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_IronKnuckle_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Kargarok_Name",
+  "contents": [
+   {
+    "text": "Kargarok"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Kargarok_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Lynel_Labours_Name",
+  "contents": [
+   {
+    "text": "Lunar Lynel"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Lynel_Labours_PictureBook",
+  "contents": [
+   {
+    "text": "Thought to only have appeared in fading\nlegends, this lynel was one of two twins\nthat were enlightened by an ancient hero.\nEven other monsters now fear these brothers,\nwith one being entrusted with guarding an\nancient ritual site, and the other tasked\nwith testing the mettle of the hero worthy\nof succeeding their old master."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Octarock_Boss_Name",
+  "contents": [
+   {
+    "text": "Big Octo"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Octarock_Boss_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Scorpion_A_Name",
+  "contents": [
+   {
+    "text": "Scorpion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Scorpion_A_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Skull_A_Name",
+  "contents": [
+   {
+    "text": "Skulltula"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Skull_A_PictureBook",
+  "contents": [
+   {
+    "text": "A species of spider that is often found\nwithin the deepest areas of forests. It\nuses the remains of Stal Bokoblins as a\nway of protecting its soft abdomen. The\nBokoblin head still shows signs of life\nand upon death may reanimate attacking\nthose it sees nearby."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Wizzrobe_Boss_Name",
+  "contents": [
+   {
+    "text": "Grand Minister Wizzrobe"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Wizzrobe_Boss_PictureBook",
+  "contents": [
+   {
+    "text": "This spell-caster is a different breed compared\nto its cousins found all over Hyrule. It uses\nan elemental rod to cast all sorts of magics,\ncan summon a variety of creatures and will change\nthe climate as it pleases. Only defeating it will\nreturn things to a natural state."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Wizzrobe_Name",
+  "contents": [
+   {
+    "text": "Death Wizzrobe"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Wizzrobe_PictureBook",
+  "contents": [
+   {
+    "text": "Among all the Wizzrobes, this dark variant is\nfound only in a few locations. It uses dark\nmagic to summon undead beings and casts a death\nstorm that will only subside when the Wizzrobe\nis defeated."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Wizzrobe_Wind_Name",
+  "contents": [
+   {
+    "text": "Wind Wizzrobe"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Wizzrobe_Wind_PictureBook",
+  "contents": [
+   {
+    "text": "These spell-casting monsters can be found\nall over Hyrule. They use their wind rods to\ncreate mini tornados or to summon air-borne\nmonsters and have been known to change the\nclimate into a dangerous gale. The weather\nwill normalize once the Wizzrobe is defeated."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Wizzrobe_Wind_Senior_Name",
+  "contents": [
+   {
+    "text": "Storm Wizzrobe"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Enemy.msbt",
+  "label": "Enemy_Wizzrobe_Wind_Senior_PictureBook",
+  "contents": [
+   {
+    "text": "These spell-casting monsters can be found\nall over Hyrule. They use their storm rods to\ncreate violent tornados or to summon air-borne\nmonsters and have been known to change the\nclimate into dangerous storms. The weather\nwill normalize once the Wizzrobe is defeated."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/GelEnemy.msbt",
+  "label": "Enemy_Chuchu_Boss_Name",
+  "contents": [
+   {
+    "text": "Mother Chuchu"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/GelEnemy.msbt",
+  "label": "Enemy_Chuchu_Boss_PictureBook",
+  "contents": [
+   {
+    "text": "This strange variant of Chuchu seems to be\nthe only one of its kind. Rumours say that\nit is the source of all Chuchu in Hyrule\nbut nobody has seen proof of this claim.\nIts body is immune to all elements and due\nto the strange changes in its body it is\nbarely affected by Arrows."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/GiantEnemy.msbt",
+  "label": "Enemy_Giant_Boss_Name",
+  "contents": [
+   {
+    "text": "Hinox King"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/GiantEnemy.msbt",
+  "label": "Enemy_Giant_Boss_PictureBook",
+  "contents": [
+   {
+    "text": "A monster feared by others of its kind. The\nHinox King can only be found in its lair, a\nremote location that only veteran Hinox hunters\ncan find. Despite having a blind eye, years of\nexperience have allowed the king to act even\nswifter than the average Hinox. It's commonly\nseen with a retinue of Bokoblin that tend to its\nneeds. The person who is capable of defeating\nthis foe will be known as the King Slayer."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/GiantEnemy.msbt",
+  "label": "Enemy_Golem_Boss_Name",
+  "contents": [
+   {
+    "text": "Stone Talus Lord"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/GiantEnemy.msbt",
+  "label": "Enemy_Golem_Boss_PictureBook",
+  "contents": [
+   {
+    "text": "It's unknown how a monster of this size\nhad gone unnoticed for so long. After\nabsorbing both rupee and mineral ores it\nhas taken on unique properties. Capable\nof harnessing the power of fire and ice\nthis unique Talus is even capable of\nattracting lightning. Great care must be\ntaken when combatting it."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Bow_028_Broken_Desc",
+  "contents": [
+   {
+    "text": "Revali's Great Eagle Bow, broken due\nto overuse. You can repair it at an Anvil."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Bow_028_Broken_Name",
+  "contents": [
+   {
+    "text": "Broken Great Eagle Bow"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_60_Desc",
+  "contents": [
+   {
+    "text": "A special screw matching Terrako's specifications. \nHighly refined energy is actually stored within the part, \nand it is capable of improving Terrako's performance as a result."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_60_Name",
+  "contents": [
+   {
+    "text": "Blessed Screw"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_61_Desc",
+  "contents": [
+   {
+    "text": "A screw that has been contaminated by Malice. \nOn top of its innate strength, \nit is capable of repairing itself if broken, \npossibly as a result of Calamity Ganon's influence."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_61_Name",
+  "contents": [
+   {
+    "text": "Cursed Bone Shard"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_62_Desc",
+  "contents": [
+   {
+    "text": "A particular spring that can be fitted to Terrako. \nIt amplifies Terrako's internal energy, \ngreatly increasing output."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_62_Name",
+  "contents": [
+   {
+    "text": "Benevolent Spring"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_63_Desc",
+  "contents": [
+   {
+    "text": "A sinister spring afflicted by Malice. \nThe heightened level of Malice has also \nincreasd the spring's output. It appears\nincompatible with regular guardians."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_63_Name",
+  "contents": [
+   {
+    "text": "Malevolent Spine"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_64_Desc",
+  "contents": [
+   {
+    "text": "A gear that can be incorporated into Terrako's workings. \nNo detailed information is available, \nbut is is clear that the part contains immeasurable energy."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_64_Name",
+  "contents": [
+   {
+    "text": "Gear of the Protector"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_65_Desc",
+  "contents": [
+   {
+    "text": "A dangerous gear that has been filled \nwith Malice. There almost seems to be \na low groan coming from the part, \ncursing the land of Hyrule."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Enemy_65_Name",
+  "contents": [
+   {
+    "text": "Heart of Annihilation"
+   }
+  ],
+  "status": "new"
+ }
+]

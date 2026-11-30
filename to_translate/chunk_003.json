@@ -1,0 +1,619 @@
+[
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_316_Head_Desc",
+  "contents": [
+   {
+    "text": "[Collaboration: Xenoblade Chronicles 2]\nEssential gear used by a boy who seeks\nsunken treasure in the Cloud Sea. A Great Fairy\nhas increased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_316_Head_Name",
+  "contents": [
+   {
+    "text": "Salvager Headwear"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_317_Head_Desc",
+  "contents": [
+   {
+    "text": "[Collaboration: Xenoblade Chronicles 2]\nEssential gear used by a boy who seeks\nsunken treasure in the Cloud Sea. A Great Fairy\nhas increased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_317_Head_Name",
+  "contents": [
+   {
+    "text": "Salvager Headwear"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_318_Head_Desc",
+  "contents": [
+   {
+    "text": "[Collaboration: Xenoblade Chronicles 2]\nEssential gear used by a boy who seeks\nsunken treasure in the Cloud Sea. A Great Fairy\nhas increased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_318_Head_Name",
+  "contents": [
+   {
+    "text": "Salvager Headwear"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_401_Head_Desc",
+  "contents": [
+   {
+    "text": "Part of a mailworker's uniform. Set your own \nschedule as you wear this and interact with \npostboxes."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_401_Head_Name",
+  "contents": [
+   {
+    "text": "Postman's Hat"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_406_Head_Desc",
+  "contents": [
+   {
+    "text": "A cage-like mask with tortured eyes. This\nheadgear is rumored to cause restlessness\nall night, every night. Why would anyone \nwear this...?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_406_Head_Name",
+  "contents": [
+   {
+    "text": "All-Night Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_411_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask tightly sealed with old gunpowder. \nThe various catalysts inside keep the head \nwell insulated."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_411_Head_Name",
+  "contents": [
+   {
+    "text": "Blast Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_412_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask tightly sealed with old gunpowder. \nThe various catalysts inside keep the head \nwell insulated. A Great Fairy\nhas increased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_412_Head_Name",
+  "contents": [
+   {
+    "text": "Blast Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_413_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask tightly sealed with old gunpowder. \nThe various catalysts inside keep the head \nwell insulated. A Great Fairy\nhas increased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_413_Head_Name",
+  "contents": [
+   {
+    "text": "Blast Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_414_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask tightly sealed with old gunpowder. \nThe various catalysts inside keep the head \nwell insulated. A Great Fairy\nhas increased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_414_Head_Name",
+  "contents": [
+   {
+    "text": "Blast Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_415_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask tightly sealed with old gunpowder. \nThe various catalysts inside keep the head \nwell insulated. A Great Fairy\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_415_Head_Name",
+  "contents": [
+   {
+    "text": "Blast Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_416_Head_Desc",
+  "contents": [
+   {
+    "text": "An inconspicuous mask. Wearing it makes \nit harder for certain enemies to spot you."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_416_Head_Name",
+  "contents": [
+   {
+    "text": "Stone Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_417_Head_Desc",
+  "contents": [
+   {
+    "text": "An inconspicuous mask. Wearing it makes \nit harder for certain enemies to spot you.\nA Great Fairy has increased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_417_Head_Name",
+  "contents": [
+   {
+    "text": "Stone Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_418_Head_Desc",
+  "contents": [
+   {
+    "text": "An inconspicuous mask. Wearing it makes \nit harder for certain enemies to spot you.\nA Great Fairy has increased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_418_Head_Name",
+  "contents": [
+   {
+    "text": "Stone Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_419_Head_Desc",
+  "contents": [
+   {
+    "text": "An inconspicuous mask. Wearing it makes \nit harder for certain enemies to spot you.\nA Great Fairy has increased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_419_Head_Name",
+  "contents": [
+   {
+    "text": "Stone Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_420_Head_Desc",
+  "contents": [
+   {
+    "text": "An inconspicuous mask. Wearing it makes \nit harder for certain enemies to spot you.\nA Great Fairy increased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_420_Head_Name",
+  "contents": [
+   {
+    "text": "Stone Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_421_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask resembling the Great Fairies of \nlong ago. A soft magic barrier prevents\nsome damage."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_421_Head_Name",
+  "contents": [
+   {
+    "text": "Great Fairy Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_422_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask resembling the Great Fairies of \nlong ago. Fire magic within helps defend\nagainst fire-based attacks."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_422_Head_Name",
+  "contents": [
+   {
+    "text": "Blazing Fairy Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_423_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask resembling the Great Fairies of \nlong ago. It's blessed by the Goddesses\nwith frost resistance."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_423_Head_Name",
+  "contents": [
+   {
+    "text": "Frigid Fairy Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_424_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask resembling the Great Fairies of \nlong ago. It has been enhanced with\nelectrical resistance."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_424_Head_Name",
+  "contents": [
+   {
+    "text": "Charged Fairy Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_425_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask resembling the Great Fairies of \nlong ago. A soft magic barrier prevents\nsome damage."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_425_Head_Name",
+  "contents": [
+   {
+    "text": "Great Fairy Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_426_Head_Desc",
+  "contents": [
+   {
+    "text": "According to legend, the spirit of a young \nDeku Scrub is held within this mask. It's made \nof wood, and raises electricity resistance."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_426_Head_Name",
+  "contents": [
+   {
+    "text": "Deku Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_427_Head_Desc",
+  "contents": [
+   {
+    "text": "A wooden mask containing the spirit of a Deku\nScrub. A Great Fairy has increased \nits defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_427_Head_Name",
+  "contents": [
+   {
+    "text": "Deku Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_428_Head_Desc",
+  "contents": [
+   {
+    "text": "A wooden mask containing the spirit of a Deku\nScrub. A Great Fairy has increased \nits defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_428_Head_Name",
+  "contents": [
+   {
+    "text": "Deku Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_429_Head_Desc",
+  "contents": [
+   {
+    "text": "A wooden mask containing the spirit of a Deku\nScrub. A Great Fairy has increased \nits defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_429_Head_Name",
+  "contents": [
+   {
+    "text": "Deku Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_430_Head_Desc",
+  "contents": [
+   {
+    "text": "A wooden mask containing the spirit of a Deku\nScrub. A Great Fairy has increased \nits defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_430_Head_Name",
+  "contents": [
+   {
+    "text": "Deku Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_431_Head_Desc",
+  "contents": [
+   {
+    "text": "A nostalgic mask popular among children\nlong ago. Keatons are said to reward good\nchildren with gifts after taking a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "test"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "..."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_431_Head_Name",
+  "contents": [
+   {
+    "text": "Keaton Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_436_Head_Desc",
+  "contents": [
+   {
+    "text": "It's said this mask once belonged to the leader \nof an animal troupe. The feathers help insulate \nagainst the cold. "
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_436_Head_Name",
+  "contents": [
+   {
+    "text": "Bremen Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_437_Head_Desc",
+  "contents": [
+   {
+    "text": "It's said this mask once belonged to the leader \nof an animal troupe. The feathers help insulate \nagainst the cold. "
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_437_Head_Name",
+  "contents": [
+   {
+    "text": "Bremen Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_438_Head_Desc",
+  "contents": [
+   {
+    "text": "It's said this mask once belonged to the leader \nof an animal troupe. The feathers help insulate \nagainst the cold. "
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_438_Head_Name",
+  "contents": [
+   {
+    "text": "Bremen Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_439_Head_Desc",
+  "contents": [
+   {
+    "text": "It's said this mask once belonged to the leader \nof an animal troupe. The feathers help insulate \nagainst the cold. "
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_439_Head_Name",
+  "contents": [
+   {
+    "text": "Bremen Mask"
+   }
+  ],
+  "status": "new"
+ }
+]

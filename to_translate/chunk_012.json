@@ -1,0 +1,602 @@
+[
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_Weapon_Sword_161_Name",
+  "contents": [
+   {
+    "text": "Devoted Kodachi"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/MapDynamicPassive.msbt",
+  "label": "Obj_Mineral_A_01_DeathMountain_Name",
+  "contents": [
+   {
+    "text": "Mountain Ore Deposit"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/MapDynamicPassive.msbt",
+  "label": "Obj_Mineral_A_01_DeathMountain_PictureBook",
+  "contents": [
+   {
+    "text": "Found only in Death Mountain. This deposit\ncontains a good deal of ore. Breaking the\nrock will yield a variety of materials that\nfetch varying prices."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/MapDynamicPassive.msbt",
+  "label": "Obj_Mineral_B_01_DeathMountain_Name",
+  "contents": [
+   {
+    "text": "Rare Mountain Ore Deposit"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/MapDynamicPassive.msbt",
+  "label": "Obj_Mineral_B_01_DeathMountain_PictureBook",
+  "contents": [
+   {
+    "text": "Found only in Death Mountain. This deposit\ncontains all sorts of minerals from common\nto extremely rare ores. Break it open and\nclaim the content within!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/MapDynamicPassive.msbt",
+  "label": "Obj_Mineral_C_01_SheikahStone_Name",
+  "contents": [
+   {
+    "text": "Gossip Stone"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/MapDynamicPassive.msbt",
+  "label": "Obj_Mineral_C_01_SheikahStone_PictureBook",
+  "contents": [
+   {
+    "text": "Designed to watch their surroudings, these\nancient stones can be found all over Hyrule\nand will share their secrets with anyone who\ncan understand them. Members of the Sheikah\nTribe were once trained in this art."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Blacksmith012_Name",
+  "contents": [
+   {
+    "text": "Ria"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Farmer001_Name",
+  "contents": [
+   {
+    "text": "Wally"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Farmer002_Name",
+  "contents": [
+   {
+    "text": "Shaun"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Farmer003_Name",
+  "contents": [
+   {
+    "text": "Grom"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Farmer004_Name",
+  "contents": [
+   {
+    "text": "Tim"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Farmer005_Name",
+  "contents": [
+   {
+    "text": "Phil"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_HatenoVillage034_Name",
+  "contents": [
+   {
+    "text": "Macen"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Kakariko017_Name",
+  "contents": [
+   {
+    "text": "Tarin"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Mask_Name",
+  "contents": [
+   {
+    "text": "Happy Mask Salesman"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Ordon001_Name",
+  "contents": [
+   {
+    "text": "Rakib"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Ordon002_Name",
+  "contents": [
+   {
+    "text": "Carolee"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Ordon003_Name",
+  "contents": [
+   {
+    "text": "Tara"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Ordon004_Name",
+  "contents": [
+   {
+    "text": "Beza"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Ordon005_Name",
+  "contents": [
+   {
+    "text": "Ture"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Ordon006_Name",
+  "contents": [
+   {
+    "text": "Yumbo"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Ordon007_Name",
+  "contents": [
+   {
+    "text": "Risho"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Ordon008_Name",
+  "contents": [
+   {
+    "text": "Beth"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_OrdonChild001_Name",
+  "contents": [
+   {
+    "text": "Orrin"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_OrdonGuard001_Name",
+  "contents": [
+   {
+    "text": "Helt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_OrdonGuard002_Name",
+  "contents": [
+   {
+    "text": "Mel"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_OrdonGuard003_Name",
+  "contents": [
+   {
+    "text": "Gree"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_OrdonGuard004_Name",
+  "contents": [
+   {
+    "text": "Fult"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_OrdonGuard005_Name",
+  "contents": [
+   {
+    "text": "Scab"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_OrdonGuard006_Name",
+  "contents": [
+   {
+    "text": "Linus"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_OrdonGuard007_Name",
+  "contents": [
+   {
+    "text": "Tib"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_OrdonGuard008_Name",
+  "contents": [
+   {
+    "text": "Ibis"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_PotionMaster_Name",
+  "contents": [
+   {
+    "text": "Doctor Lin"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Rune001_Name",
+  "contents": [
+   {
+    "text": "Naduu"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_SecretPotionMaster_Name",
+  "contents": [
+   {
+    "text": "Mystery Man"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_SouthernVillage017_Name",
+  "contents": [
+   {
+    "text": "Pema"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "Npc_Witch_Name",
+  "contents": [
+   {
+    "text": "Nancy"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/NPC.msbt",
+  "label": "TwnObj_Anvil_Name",
+  "contents": [
+   {
+    "text": "Anvil"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Bear_C_Name",
+  "contents": [
+   {
+    "text": "Artic Bear"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Bear_C_PictureBook",
+  "contents": [
+   {
+    "text": "A rare breed of grizzlemaw that can only be\nfound within the Hebra region. It blends\nwithin its envrionment with its white fur.\nMany do not survive an encounter with one\nof these beasts and it is highly advised\nthat any who do come across one flee before\nit notices your prescence."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Boar_Big_Name",
+  "contents": [
+   {
+    "text": "Giant Boar"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Boar_Big_PictureBook",
+  "contents": [
+   {
+    "text": "It is unclear how a boar managed to reach\nthis size but it has grown a second pair\nof tusks. An agressive beast, this animal\nwill not leave those who wander into its\nterritory alone. It is rumoured that the\nmeat from this beast is incomparable to\nany other."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Boar_D_Name",
+  "contents": [
+   {
+    "text": "White Boar"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Boar_D_PictureBook",
+  "contents": [
+   {
+    "text": "Not much is known about these boars, other\nthan the fact that they started appearing\njust over 100 years ago. They posses more\nstrength than even the red-tusked boars."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Cassowary_B_Name",
+  "contents": [
+   {
+    "text": "Desert Ostrich"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Cassowary_B_PictureBook",
+  "contents": [
+   {
+    "text": "The smaller cousin to the Eldin based bird. It\ncan only be found in the Gerudo region. Often\nhunted by wolves this variant of ostrich has\nevolved to run faster than most animals making\nit a hard prey to catch."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Dodongo_A_Name",
+  "contents": [
+   {
+    "text": "Dodongo"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Dodongo_A_PictureBook",
+  "contents": [
+   {
+    "text": "This reptillian creature has a tough body capable\nof enduring multiple attacks. It is said that a\nlong time ago the Gorons would hunt Dodongos\nfor their hide in order to create heat resistant\narmour."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Goat_C_Name",
+  "contents": [
+   {
+    "text": "Ordon Goat"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Goat_C_PictureBook",
+  "contents": [
+   {
+    "text": "A particularly rare breed of Goat only found in\nOrdon Village. It's unknown where they originate\nfrom however researchers have concluded that the\ncheese produced with their milk is of a much \nhigher quality than other goats. They are docile\naround people they trust."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Mammoth_A_Name",
+  "contents": [
+   {
+    "text": "Wooly Mammoth"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Mammoth_A_PictureBook",
+  "contents": [
+   {
+    "text": "Adapting to the harsh cold climates of Hyrule\nthe Wooly Mammoth has survived longer than most\nwith its great wooly coat. Much like the other\ncreatures of the wild if approached it will try\nto attack in self-defense."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Owl_A_Name",
+  "contents": [
+   {
+    "text": "Barn Owl"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Owl_A_PictureBook",
+  "contents": [
+   {
+    "text": "Found all over Hyrule, this creature spends\nmost of its time hunting for food in the\nskies above its territory. Travellers look\nto this bird as a sign of life when lost.\nIt's one of the few birds to be found during\nthe day and night."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Panda_Name",
+  "contents": [
+   {
+    "text": "Panda Fox"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Panda_PictureBook",
+  "contents": [
+   {
+    "text": "A rare breed of animal that has distinctive\nred fur. It's commonly seen feasting on a\nvariety of fruits and nuts. Despite its size,\nthe panda fox has managed to thrive in the\nsurrounding areas of Kakariko Village."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Rabbit_A_Name",
+  "contents": [
+   {
+    "text": "Wild Rabbit"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Rabbit_A_PictureBook",
+  "contents": [
+   {
+    "text": "This creature is known as one of the most\npeaceful herbivores found in Hyrule. They\nare incredibly shy and will run away at the\nslightest presence of any movement. Predators,\nsuch as Wolves, often prey on them and hunters\nused to collect their fur in the past."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Prey.msbt",
+  "label": "Animal_Rat_A_Name",
+  "contents": [
+   {
+    "text": "Scavenger Rat"
+   }
+  ],
+  "status": "new"
+ }
+]

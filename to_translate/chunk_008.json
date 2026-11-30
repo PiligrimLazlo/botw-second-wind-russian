@@ -1,0 +1,807 @@
+[
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_309_Upper_Desc",
+  "contents": [
+   {
+    "text": "The dignified uniform for Hyrule's Royal Guard.\nIt is both stylish and practical. A Great Fairy\nhas increased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_309_Upper_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Uniform"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_310_Upper_Desc",
+  "contents": [
+   {
+    "text": "The dignified uniform for Hyrule's Royal Guard.\nIt is both stylish and practical. A Great Fairy\nhas increased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_310_Upper_Name",
+  "contents": [
+   {
+    "text": "Royal Guard Uniform"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_311_Upper_Desc",
+  "contents": [
+   {
+    "text": "Some believe this armor is inspirited by\na dark entity resembling the Great King\nof Evil himself. A Great Fairy has increased\nits defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_311_Upper_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Armor"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_312_Upper_Desc",
+  "contents": [
+   {
+    "text": "Some believe this armor is inspirited by\na dark entity resembling the Great King\nof Evil himself. A Great Fairy has increased\nits defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_312_Upper_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Armor"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_313_Upper_Desc",
+  "contents": [
+   {
+    "text": "Some believe this armor is inspirited by\na dark entity resembling the Great King\nof Evil himself. A Great Fairy has increased\nits defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_313_Upper_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Armor"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_314_Upper_Desc",
+  "contents": [
+   {
+    "text": "Some believe this armor is inspirited by\na dark entity resembling the Great King\nof Evil himself. A Great Fairy has increased\nits defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_314_Upper_Name",
+  "contents": [
+   {
+    "text": "Phantom Ganon Armor"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_725_Upper_Desc",
+  "contents": [
+   {
+    "text": "A nightshirt made with the best goat fur.\nIt allows its wearer to sleep better at\nnight. During the summer its surprisingly\ncool to wear."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_725_Upper_Name",
+  "contents": [
+   {
+    "text": "Cozy Nightshirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_726_Upper_Desc",
+  "contents": [
+   {
+    "text": "A nightshirt made with the best goat fur.\nIt allows its wearer to sleep better at\nnight. A Great Fairy has increased its\ndefense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_726_Upper_Name",
+  "contents": [
+   {
+    "text": "Cozy Nightshirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_727_Upper_Desc",
+  "contents": [
+   {
+    "text": "A nightshirt made with the best goat fur.\nIt allows its wearer to sleep better at\nnight. A Great Fairy has increased its\ndefense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_727_Upper_Name",
+  "contents": [
+   {
+    "text": "Cozy Nightshirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_728_Upper_Desc",
+  "contents": [
+   {
+    "text": "A nightshirt made with the best goat fur.\nIt allows its wearer to sleep better at\nnight. A Great Fairy has increased its\ndefense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_728_Upper_Name",
+  "contents": [
+   {
+    "text": "Cozy Nightshirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_729_Upper_Desc",
+  "contents": [
+   {
+    "text": "A nightshirt made with the best goat fur.\nIt allows its wearer to sleep better at\nnight. A Great Fairy has increased its\ndefense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorUpper.msbt",
+  "label": "Armor_729_Upper_Name",
+  "contents": [
+   {
+    "text": "Cozy Nightshirt"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Bullet.msbt",
+  "label": "BluntArrow_Desc",
+  "contents": [
+   {
+    "text": "A blunt arrow. It is capable of striking\nfoes with a large impact."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Bullet.msbt",
+  "label": "BluntArrow_Name",
+  "contents": [
+   {
+    "text": "Blunt Arrow"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Bullet.msbt",
+  "label": "BluntArrow_PictureBook",
+  "contents": [
+   {
+    "text": "A blunt arrow. It is capable of striking\nfoes with a large impact."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Bullet.msbt",
+  "label": "BluntArrow_Spec",
+  "contents": [
+   {
+    "text": "Hits with a large impact."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Bullet.msbt",
+  "label": "SacredArrow_Name",
+  "contents": [
+   {
+    "text": "Sacred Arrows"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Bullet.msbt",
+  "label": "SealingArrow_Name",
+  "contents": [
+   {
+    "text": "Sealing Arrows"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_01_BaseName",
+  "contents": [
+   {
+    "text": "Deya Hot Pot"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_01_Desc",
+  "contents": [
+   {
+    "text": "A hot-pot dish made from thoroughly stewed\nlocal fish. A favorite of those who used to\nvisit Deya Village."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_01_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Deya Hot Pot"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_02_BaseName",
+  "contents": [
+   {
+    "text": "Akkala Buns"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_02_Desc",
+  "contents": [
+   {
+    "text": "Crunchy outside, soft inside. A specialty of\nEast Akkala Stable, these buns won't keep long."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_02_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Akkala Buns"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_03_BaseName",
+  "contents": [
+   {
+    "text": "Tabantha Bake"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_03_Desc",
+  "contents": [
+   {
+    "text": "A warming dish originating from a village in\nthe Tabantha region, made by wrapping mushrooms\nin bread dough, then baking."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_03_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Tabantha Bake"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_04_BaseName",
+  "contents": [
+   {
+    "text": "Noble Pursuit"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_04_Desc",
+  "contents": [
+   {
+    "text": "The Noble Canteen's most famous drink... or an\niced tropical-juice mixture that does it justice."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_04_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Noble Pursuit"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_05_BaseName",
+  "contents": [
+   {
+    "text": "Ceremonial Platter"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_05_Desc",
+  "contents": [
+   {
+    "text": "A dish served at the Champions' inauguration\nceremony with ingredients everyone can enjoy."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_05_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Ceremonial Platter"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_06_BaseName",
+  "contents": [
+   {
+    "text": "Mabe Soufflé"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_06_Desc",
+  "contents": [
+   {
+    "text": "A soufflé made with farm-fresh milk, eggs, cheese\nand butter. This recipe came from Mabe Village\nand can be garnished with any herb."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_AOC_06_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Mabe Soufflé"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_F_05_BaseName",
+  "contents": [
+   {
+    "text": "Rustic Superb Soup"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_F_05_Desc",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       8,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "It is rumoured this soup was created by an\nancient creature from the Hebra region. It\nhas a cheesy taste."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_F_05_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Rustic Superb Soup"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_I_18_BaseName",
+  "contents": [
+   {
+    "text": "Ice Cream"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_I_18_Desc",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       8,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Made by mixing sugar and milk together. Its\nsoftness can tame the toughest hearts."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_I_18_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Ice Cream"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_K_10_BaseName",
+  "contents": [
+   {
+    "text": "Hot Chocolate"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_K_10_Desc",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       8,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Made by mixing Milk with Cocoa Powder and\nheating it. The drink is considered a rare\ntreat that all enjoy."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_K_10_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Chocolate Milk"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_01_BaseName",
+  "contents": [
+   {
+    "text": "Fudge Cake"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_01_Desc",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       8,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "A cake filled with chocolatey goodness, it\nis best to go on a long run after eating\nthis treat."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_01_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Fudge Cake"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_02_00_BaseName",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Fairy Sundae"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_02_00_Desc",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       8,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "status": "new"
+ }
+]

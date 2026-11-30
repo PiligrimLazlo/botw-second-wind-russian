@@ -1,0 +1,602 @@
+[
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Feather_Desc",
+  "contents": [
+   {
+    "text": "An unruffled, pristine feather, taken\nfrom a bird. Commonly used for arrow\nfletching."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Feather_Name",
+  "contents": [
+   {
+    "text": "Feather"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Health_Potion_L_Desc",
+  "contents": [
+   {
+    "text": "This healing elixir is a concoction of Red\nChu Jelly and other unknown substances.\nThe recipe was believed to be lost to time,\nbut someone must still know how to make it."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Health_Potion_L_Name",
+  "contents": [
+   {
+    "text": "Red Potion (Large)"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Health_Potion_M_Desc",
+  "contents": [
+   {
+    "text": "This healing elixir is a concoction of Red\nChu Jelly and other unknown substances.\nThe recipe was believed to be lost to time,\nbut someone must still know how to make it."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Health_Potion_M_Name",
+  "contents": [
+   {
+    "text": "Red Potion (Medium)"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Health_Potion_S_Desc",
+  "contents": [
+   {
+    "text": "This healing elixir is a concoction of Red\nChu Jelly and other unknown substances.\nThe recipe was believed to be lost to time,\nbut someone must still know how to make it."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Health_Potion_S_Name",
+  "contents": [
+   {
+    "text": "Red Potion (Small)"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Lsword_054_Broken_Desc",
+  "contents": [
+   {
+    "text": "Daruk's Boulder Breaker, broken due\nto overuse. You can repair it at an Anvil."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Lsword_054_Broken_Name",
+  "contents": [
+   {
+    "text": "Broken Boulder Breaker"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Material_09_Desc",
+  "contents": [
+   {
+    "text": "A rare powder from a foreign land. Although\nit has a bitter taste, when mixed with the\nright ingredients creates a sweet taste."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Material_09_Name",
+  "contents": [
+   {
+    "text": "Cocoa Powder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Material_13_Desc",
+  "contents": [
+   {
+    "text": "Made from Goat Milk, this cheese is a\npopular product sold at ranches. It has\na nostalgic smell."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Material_13_Name",
+  "contents": [
+   {
+    "text": "Goat Cheese"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Material_14_Desc",
+  "contents": [
+   {
+    "text": "The boiled remnants of a Chuchu. It has\na gelatinous texture which makes it a\npopular choice when creating culinary\ntreats."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Material_14_Name",
+  "contents": [
+   {
+    "text": "Boiled Chuchu Jelly"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Ancient_Desc",
+  "contents": [
+   {
+    "text": "An alloy reclaimed from melted down\nGuardian remains. Current technology is\nunable to reproduce its qualities.\nPrimarily used in Sheikah weaponsmithing."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Ancient_Name",
+  "contents": [
+   {
+    "text": "Ancient Alloy"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Coal_Desc",
+  "contents": [
+   {
+    "text": "A common fuel source found in the earth.\nNotably, it can be combined with iron ore\nto produce steel, a strong alloy used\nas the basis for many weapons."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Coal_Name",
+  "contents": [
+   {
+    "text": "Coal"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Eldin_Desc",
+  "contents": [
+   {
+    "text": "A highly durable, heavy ore found in the\nEldin region. It is coveted by Lynels for\nits strength, and is considered incredibly\ndifficult to work with."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Eldin_Name",
+  "contents": [
+   {
+    "text": "Eldin Ore"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Gold_Desc",
+  "contents": [
+   {
+    "text": "A precious metal known for its beauty and\nmalleability. The Gerudo heavily favor it\nfor ornamention and jewelry. It fetches\na high price when sold."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Gold_Name",
+  "contents": [
+   {
+    "text": "Gold"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Ice_Desc",
+  "contents": [
+   {
+    "text": "A rare ore found only from the\nremains of a Frost Pebblit. It\nseems this core is responsible\nfor its frost abilities."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Ice_Name",
+  "contents": [
+   {
+    "text": "Ice Fragment"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Iron_Desc",
+  "contents": [
+   {
+    "text": "A very common metal found all throughout\nHyrule. It is used for many purposes, and\ncan also be combined with coal to produce\nsteel."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Iron_Name",
+  "contents": [
+   {
+    "text": "Iron"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_M_Desc",
+  "contents": [
+   {
+    "text": "A crystallized chunk of pure malice. If held it\nappears to radiate extreme hatred and can tempt\nunsuspecting people into commiting evil acts."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_M_Name",
+  "contents": [
+   {
+    "text": "Evil Crystal"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Silver_Desc",
+  "contents": [
+   {
+    "text": "A lustrous, pale metal. The Zora have\nlong made use of it in their crafts,\ndue to not only its beauty, but its\nnatural resistance to rust."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Silver_Name",
+  "contents": [
+   {
+    "text": "Silver"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Steel_Desc",
+  "contents": [
+   {
+    "text": "An alloy produced from iron ore and coal.\nIts sturdiness and ability to hold an edge\nmake it a valuable material for weapon-\nsmithing and construction."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Ore_Steel_Name",
+  "contents": [
+   {
+    "text": "Steel"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Shield_037_Broken_Desc",
+  "contents": [
+   {
+    "text": "Urbosa's Daybreaker, broken due\nto overuse. You can repair it at an Anvil."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Shield_037_Broken_Name",
+  "contents": [
+   {
+    "text": "Broken Daybreaker"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Spear_050_Broken_Desc",
+  "contents": [
+   {
+    "text": "Mipha's Lightscale Trident, broken due\nto overuse. You can repair it at an Anvil."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Spear_050_Broken_Name",
+  "contents": [
+   {
+    "text": "Broken Lightscale Trident"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Sword_052_Broken_Desc",
+  "contents": [
+   {
+    "text": "Urbosa's Scimitar of the Seven, broken due\nto overuse. You can repair it at an Anvil."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_Sword_052_Broken_Name",
+  "contents": [
+   {
+    "text": "Broken Scimitar of the Seven"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_WitchMaterial_A_Desc",
+  "contents": [
+   {
+    "text": "Highly valued as a medicinal plant, this\ncarrot contains large amounts of nourishing\nenergy. When cooked into a dish, it boosts\nyour stamina beyond its maximum limit."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_WitchMaterial_A_Name",
+  "contents": [
+   {
+    "text": "Witch Material A"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Item_WitchMaterial_A_PictureBook",
+  "contents": [
+   {
+    "text": "Highly valued as a medicinal plant, this\ncarrot contains large amounts of nourishing\nenergy. When cooked into a dish, it boosts\nyour stamina beyond its maximum limit."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_AncientTablet_Desc",
+  "contents": [
+   {
+    "text": "A small device with unknown purposes. It\nseems to hold information of some kind within\nits memory banks."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_AncientTablet_Name",
+  "contents": [
+   {
+    "text": "Ancient Memory Part"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_BluntArrow_A_02_Desc",
+  "contents": [
+   {
+    "text": "A bundle of five blunt arrows.\nBlunt Arrows strike with a firece impact\nand leave foes shaking to recover."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_BluntArrow_A_02_Name",
+  "contents": [
+   {
+    "text": "Blunt Arrow x5"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_BluntArrow_A_02_PictureBook",
+  "contents": [
+   {
+    "text": "A bundle of five blunt arrows.\nBlunt Arrows strike with a firece impact\nand leave foes shaking to recover."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_BluntArrow_A_03_Desc",
+  "contents": [
+   {
+    "text": "A bundle of 10 blunt arrows.\nBlunt Arrows strike with a firece impact\nand leave foes shaking to recover."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_BluntArrow_A_03_Name",
+  "contents": [
+   {
+    "text": "Blunt Arrow x10"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_BluntArrow_A_03_PictureBook",
+  "contents": [
+   {
+    "text": "A bundle of 10 blunt arrows.\nBlunt Arrows strike with a firece impact\nand leave foes shaking to recover."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_BookMudora_Desc",
+  "contents": [
+   {
+    "text": "A collection of Hylian legends and lore,\ncapable of translating the ancient language\nof the Zonai."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_BookMudora_Name",
+  "contents": [
+   {
+    "text": "Book of Mudora"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_MaskToken_Desc",
+  "contents": [
+   {
+    "text": "A token from the Happy Mask Salesman. It\ncan be traded for all sorts of masks."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_MaskToken_Name",
+  "contents": [
+   {
+    "text": "Mask Token"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_PowerShard_Desc",
+  "contents": [
+   {
+    "text": "A crystallised manifestation of heroic \npower. Collect these in great numbers \nand something special might happen."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_PowerShard_Name",
+  "contents": [
+   {
+    "text": "Shard of Heroic Power"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_TruthKey_Desc",
+  "contents": [
+   {
+    "text": "An encoded key designed to be used with \nthe Sheikah Slate. It will allow you to\nunlock a special teleportation device."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_TruthKey_Name",
+  "contents": [
+   {
+    "text": "Key of Truth"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/Item.msbt",
+  "label": "Obj_Weapon_Sword_161_Desc",
+  "contents": [
+   {
+    "text": "A short sword passed down within the head\nfamily of the Sheikah tribe. The chiefs of\nthe tribe have served for generations, and\nthis sword is a symbol of their loyalty."
+   }
+  ],
+  "status": "new"
+ }
+]

@@ -1,0 +1,1322 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant005.msbt",
+  "label": "Fairy01",
+  "contents": [
+   {
+    "text": "Remember to come back when you\nrun short on fairies.\n\nIt's dangerous to go venturing\nby yourself, after all."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant005.msbt",
+  "label": "Fairy02",
+  "contents": [
+   {
+    "text": "Before you go... I know this place to\nbe treacherous, even to a spry\nyoung man like yourself.\nHere, take this fairy with you.\nI hope it keeps you safe."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant006.msbt",
+  "label": "Fairy01",
+  "contents": [
+   {
+    "text": "Remember to come back when you\nrun short on fairies.\n\nIt's dangerous to go venturing\nby yourself, after all."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant006.msbt",
+  "label": "Fairy02",
+  "contents": [
+   {
+    "text": "Before you go... I know this place to\nbe treacherous, even to a spry\nyoung man like yourself.\nHere, take this fairy with you.\nI hope it keeps you safe."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Yes."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "No."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "How?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Really?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "That's impressive."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "Make me something!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "Crafting?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "Ganon?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0008",
+  "contents": [
+   {
+    "text": "A Question."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "Nothing."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0010",
+  "contents": [
+   {
+    "text": "Hyrule."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "0011",
+  "contents": [
+   {
+    "text": "The Princess."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "1002",
+  "contents": [
+   {
+    "text": "Help me out here."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "1003",
+  "contents": [
+   {
+    "text": "Bye."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "1004",
+  "contents": [
+   {
+    "text": "Yes!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Fairy01",
+  "contents": [
+   {
+    "text": "Remember to come back when you\nrun short on fairies.\n\nIt's dangerous to go venturing\nby yourself, after all."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Fairy02",
+  "contents": [
+   {
+    "text": "Before you go... I know this place to\nbe treacherous, even to a spry\nyoung man like yourself.\nHere, take this fairy with you.\nI hope it keeps you safe."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "NakedPlayer",
+  "contents": [
+   {
+    "text": "Aren't you...a bit chilly?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Near00",
+  "contents": [
+   {
+    "control": {
+     "kind": "animation",
+     "name": "CustomLaugh"
+    }
+   },
+   {
+    "text": "Oho ho!"
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Near01",
+  "contents": [
+   {
+    "control": {
+     "kind": "animation",
+     "name": "CustomLaugh"
+    }
+   },
+   {
+    "text": "My boy!"
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Surprised to see me?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      12
+     ]
+    }
+   },
+   {
+    "text": "Oho ho!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "\nWell I still have a few tricks\nup my sleeves."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      12
+     ]
+    }
+   },
+   {
+    "text": "Hmm, is that so?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " I suppose you\ndo have the eyes of someone who\nhas seen many things."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I've decided to stick around. This\ncabin and its surroundings has proven\nto be quite relaxing.\nAnd in light of that, perhaps I can be\nof assistance as you continue to complete\nthe task I set out for you."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Do not let your knowledge of who I am lead\nyou astray. I may have once ruled this land\nbut before that I too had my own interests."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "In my youth I dabbled in the art of forging\nand found myself to be quite the blacksmith.\n\nI can craft all manner of royal weapons and\nthe elusive royal guard gear, though I do ask\nthat you still provide the necessary materials."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      4,
+      5
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Yes, I suppose it is. Thank you."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "CustomLaugh"
+    }
+   },
+   {
+    "text": "Haha, yes of course in due time."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Talk08a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Now, is there anything I can do for you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Talk08b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "What can I do for you today?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "Talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Is there anything else I can do for you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkCrafting00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "What do you need my boy?"
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkCrafting01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Ahh, a "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 11,
+     "name": "Shop_SelectItemName"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkCrafting02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Splendid, I'll do that for you now."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkCrafting03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "A fine weapon fits a fine warrior, wield\nit proudly in battle."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkCrafting04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Is there anything else you need?"
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkCrafting05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "I'm afraid you are missing the materials\nto forge this."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkCrafting06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "You must make space to carry this weapon."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkCrafting07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Is that so, very well then."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkGanon00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "You wish to hear about the Calamity once\nmore? Very well, listen carefully."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkGanon01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "And that is why it is important that you\ngo to Hyrule Castle and defeat the calamity.\nWe will do what we can to support you."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Oh? What is it that you wish to know?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      10,
+      11,
+      9
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Ahh you wish to know more of Hyrule as\nit used to be? Very well..."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther01a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "If you visit "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Lake Hylia"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " you may still find\nthe remains of a research facility.\n\nIt was run by those who wished to use the\nevil power of the calamity against itself.\n\nWhether they were successful or not I cannot\ntell you. Evidence of their experiments may\nstill linger to this day."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther01b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "A detestable fellow once built a fort\nover an abandoned mine in the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Rozudo\nMountains"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nHis deplority knew no bounds yet I could\nnot spare the time nor manpower to deal\nwith him."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther01c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "In my younger years I would often visit the\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Sheikah village"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nOn the opposite of "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Telta Lake"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " one could find\na blacksmith that knew how to create all\nmanner of weapons.\nEven to this day I believe one can still find\na suitable weapon there for the right price."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther01d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Ordon"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " is a peculiar town with a name older\nthan most records. We know not its meaning\nyet the name stuck.\nThere is a royal tomb on the outskirts of\nthis town, Zelda's mother rests there\npeacefully."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther01e",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "As a child I was oft told stories of the\npowerful warriors within "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Akkala Citadel\n"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "clad in neigh inpenetrable armour.\nIt was thought that to this day "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Phantom\nKnights"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " would roam the hallways in the\nmidst of night.\nWho knows if those stories held any\ntruth to them..."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther01f",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "During my reign as King an expedition of\n10 went into the wilderness of the Hebra\nregion.\nThey sought a rumoured tower filled with\ngreat riches.\n\nOnly one returned describing powerful\nmonsters who wielded magic with ease.\n\nNone dare approach the tower to this day."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther01g",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "The castle I once called home had once been\nattacked by a group of monsterous knights\nwielding powerful weapons.\nThey were repelled at the time but it is\npossible that they have returned during the\ncalamity and now control "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Hyrule Castle"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther01h",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "I once heard rumours about the family who\nused to live at "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Lon Lon Ranch"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". It seems\ntheir bloodline stems from a past hero.\nThose claims were never confirmed but I do\nsuppose more details could be found if you\nsearched for further clues."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther01z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "You know, I’m very proud of Zelda. To\nsacrifice as much as she’s had to...\n\nI know that history will appreciate\nher dedication to our people."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "You wish to know more about Princess\nZelda? "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "Should I be worried? "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "CustomLaugh"
+    }
+   },
+   {
+    "text": "Haha, I\njest. Listen carefully..."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther02z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "In life, I was astounded at how\nsimilar Zelda and her mother looked.\n\nAnd in time, I was astounded again that\nthey were so similar in personality, so\nfiery and devoted.\nI know my wife is proud of our Zelda."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Is there anything else you wish to know?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      10,
+      11,
+      9
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant008.msbt",
+  "label": "TalkOther03z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "I see so much of myself in Zelda. The\nheadstrong attitude. The difficulty in\npursuing a life different from what\nour parents envisioned, and the anger\nthat it creates.\n\nIt took me too long to forgive my own\nfather. I hope Zelda can forgive me for\nmy mistakes."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant008",
+  "status": "new_file"
+ }
+]

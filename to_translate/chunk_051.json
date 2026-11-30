@@ -1,0 +1,976 @@
+[
+ {
+  "file": "QuestMsg/QL_MudoraBook.msbt",
+  "label": "QL_MudoraBook_Desc",
+  "contents": [
+   {
+    "text": "I need to find a way to translate the texts \nwritten on an anicent pedestal found within \nthe great labyrinths of Hyrule."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_MudoraBook.msbt",
+  "label": "QL_MudoraBook_Finish",
+  "contents": [
+   {
+    "text": "The ancient pedestal was an old anvil used to \ncreate powerful equipment in ancient times. \nWith the Book of Mudora, the techniques to \ncraft these weapons was revealed and I can\nfinally wield the power of the ancients."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_MudoraBook.msbt",
+  "label": "QL_MudoraBook_Name",
+  "contents": [
+   {
+    "text": "SW Island: The Barbarians"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_MudoraBook.msbt",
+  "label": "QL_MudoraBook_Step1",
+  "contents": [
+   {
+    "text": "According to the Gossip Stones a book exists \nwhich is able to translate the ancient texts. \nI need to find this book."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_MudoraBook.msbt",
+  "label": "QL_MudoraBook_Step2",
+  "contents": [
+   {
+    "text": "I found the Book of Mudora. It contains stories \nof old times. With this book I can finally \ntranslate the text written on the anicent \npedestals."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonBlacksmith.msbt",
+  "label": "QL_OrdonBlacksmith_Desc",
+  "contents": [
+   {
+    "text": "You met a child named Orrin in Ordon\nVillage who seems to be having trouble\nsleeping.\nHe mentioned his father and\nwants to help him.\n\nSpeak to Orrin's father."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonBlacksmith.msbt",
+  "label": "QL_OrdonBlacksmith_Finish",
+  "contents": [
+   {
+    "text": "With all three items Orrin is finally able\nto sleep well at night. As thanks Beza has\noffered to give you a discount from his\nsmithing shop."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonBlacksmith.msbt",
+  "label": "QL_OrdonBlacksmith_Name",
+  "contents": [
+   {
+    "text": "No Rest for the Weary"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonBlacksmith.msbt",
+  "label": "QL_OrdonBlacksmith_Step1",
+  "contents": [
+   {
+    "text": "Beza told you that his son, Orrin, was so\nscared by the monster attack that he can’t\nsleep anymore. In turn, Beza can’t sleep\nbecause he’s taking care of Orrin during\nthe night.\n\nHe said that Orrin used to drink a glass\nof "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Chocolate Milk"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " before going to bed.\nBring Beza some Chocolate Milk."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonBlacksmith.msbt",
+  "label": "QL_OrdonBlacksmith_Step2",
+  "contents": [
+   {
+    "text": "The Chocolate Milk helped Orrin sleep for\na while but he's still having some trouble\nat night. Beza also mentioned Orrin lost his\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Hightail Lizard"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nFind a Hightail Lizard and bring it to Beza."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonBlacksmith.msbt",
+  "label": "QL_OrdonBlacksmith_Step3",
+  "contents": [
+   {
+    "text": "Thanks to the Hightail Lizard Orrin was\nalmost able to sleep properly. The last\nitem Beza mentioned was a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Luminous Stone"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nFind a Luminous Stone and bring it to Beza."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonGoat.msbt",
+  "label": "QL_OrdonGoat_Desc",
+  "contents": [
+   {
+    "text": "Carolee, a farmer from Ordon Village, is\nstruggling to find her youngest, most\nmischievous goat. She could use your help\nbringing him home.\n\nFind Yuu and return him to Carolee."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonGoat.msbt",
+  "label": "QL_OrdonGoat_Finish",
+  "contents": [
+   {
+    "text": "You found Yuu by the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Ordon Tech Lab Ruins"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "\nand returned him to Carolee.\n\nShe rewarded you and told you to return\nif you wanted a challenge."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonGoat.msbt",
+  "label": "QL_OrdonGoat_Name",
+  "contents": [
+   {
+    "text": "A Furry Fiend"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonMartial.msbt",
+  "label": "QL_OrdonMartial_Desc",
+  "contents": [
+   {
+    "text": "Master Risho requires a special Herbal\nTea that can only be bought from a potion\nseller in Hateno Village. Without this tea\nhe is unwilling to teach any students.\n\nBring Risho a Herbal Tea."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonMartial.msbt",
+  "label": "QL_OrdonMartial_Finish",
+  "contents": [
+   {
+    "text": "Master Risho took the Tea you offered and\ntaught you the first lesson he teaches\nall martial artists."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonMartial.msbt",
+  "label": "QL_OrdonMartial_Name",
+  "contents": [
+   {
+    "text": "The Master's Tea"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonPumpkin.msbt",
+  "label": "QL_OrdonPumpkin_Desc",
+  "contents": [
+   {
+    "text": "Tara, a local pumpkin farmer, seems to be\nhaving trouble with the resident rodent\npopulation. She needs 2 Hinox Teeth to\nrepair her broken scarecrow.\n\nObtain the materials and return to Tara."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonPumpkin.msbt",
+  "label": "QL_OrdonPumpkin_Finish",
+  "contents": [
+   {
+    "text": "After bringing the Hinox Teeth to Tara\nshe was able to repair her scarecrow and\nchase away all the Rats."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_OrdonPumpkin.msbt",
+  "label": "QL_OrdonPumpkin_Name",
+  "contents": [
+   {
+    "text": "The Tiny Terrors"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RelicsGuardians.msbt",
+  "label": "QL_RelicsGuardians_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RelicsGuardians.msbt",
+  "label": "QL_RelicsGuardians_Finish",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RelicsGuardians.msbt",
+  "label": "QL_RelicsGuardians_Name",
+  "contents": [
+   {
+    "text": "SW Island: Relics of the Past"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RelicsGuardians.msbt",
+  "label": "QL_RelicsGuardians_Step01",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RelicsGuardians.msbt",
+  "label": "QL_RelicsGuardians_Step02",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RelicsGuardians.msbt",
+  "label": "QL_RelicsGuardians_Step03",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RelicsGuardians.msbt",
+  "label": "QL_RelicsGuardians_Step04",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RelicsGuardians.msbt",
+  "label": "QL_RelicsGuardians_Step05",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RuneWeapon.msbt",
+  "label": "QL_RuneWeapon_Desc",
+  "contents": [
+   {
+    "text": "Help Naduu discover the history behind\nthe sheikah weapons that use an old\ntechnique lost to time."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RuneWeapon.msbt",
+  "label": "QL_RuneWeapon_Finish",
+  "contents": [
+   {
+    "text": "Place Holder for Finished Quest Text"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RuneWeapon.msbt",
+  "label": "QL_RuneWeapon_Name",
+  "contents": [
+   {
+    "text": "SW Shadows Runes"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RuneWeapon.msbt",
+  "label": "QL_RuneWeapon_Step1",
+  "contents": [
+   {
+    "text": "Place Holder for Step 1"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RuneWeapon.msbt",
+  "label": "QL_RuneWeapon_Step2",
+  "contents": [
+   {
+    "text": "Place Holder for Step 2"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RuneWeapon.msbt",
+  "label": "QL_RuneWeapon_Step3",
+  "contents": [
+   {
+    "text": "Place Holder for Step 3"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RuneWeapon.msbt",
+  "label": "QL_RuneWeapon_Step4",
+  "contents": [
+   {
+    "text": "Place Holder for Step 4"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_RuneWeapon.msbt",
+  "label": "QL_RuneWeapon_Step5",
+  "contents": [
+   {
+    "text": "Place Holder for Step 5"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal01.msbt",
+  "label": "QL_SWAnimal01_Desc",
+  "contents": [
+   {
+    "text": "Ture's brother "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Pikku"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "  left to find rare\ncreature's for Ture's painting efforts\nbut she has not seen him since he left.\n\nCoincidentally, there's a rumour that a\nsuspicous figure was recently in Pikku's\nold spot "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "within the Silo opposite their\nhome"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nSearch Pikku's old spot for clues."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal01.msbt",
+  "label": "QL_SWAnimal01_Finish",
+  "contents": [
+   {
+    "text": "Following the trail left by Pikku, you\nrescued the Twilight Dog near the\nbroken-heart lake on Ebon Mountain!"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal01.msbt",
+  "label": "QL_SWAnimal01_Name",
+  "contents": [
+   {
+    "text": "SW Rescue: Twilight Retriever"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal01.msbt",
+  "label": "QL_SWAnimal01_Step1",
+  "contents": [
+   {
+    "text": "You entered Pikku's spot and found his\nsecret journal. After reading it you’ve\nlearned that this callous man has hidden\nan exotic cannine "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "somewhere near the\nbroken-heart lake on Eban Mountain"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nFind the lost dog and rescue it."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal02.msbt",
+  "label": "QL_SWAnimal02_Desc",
+  "contents": [
+   {
+    "text": "Ture's brother "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Pikku"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "  left to find rare\ncreature's for Ture's painting efforts\nbut she has not seen him since he left.\n\nCoincidentally, there's a rumour that a\nsuspicous figure was recently in Pikku's\nold spot "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "within the Silo opposite their\nhome"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nSearch Pikku's old spot for clues."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal02.msbt",
+  "label": "QL_SWAnimal02_Finish",
+  "contents": [
+   {
+    "text": "Following the trail left by Pikku, you\nrescued the Dark World Rabbit near Gut\nCheck Rock!"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal02.msbt",
+  "label": "QL_SWAnimal02_Name",
+  "contents": [
+   {
+    "text": "SW Rescue: Dark World Rabbit"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal02.msbt",
+  "label": "QL_SWAnimal02_Step1",
+  "contents": [
+   {
+    "text": "You entered Pikku's spot and found his\nsecret journal. After reading it you’ve\nlearned that this arrogant man has hid\nan exotic bunny somewhere near "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "the Gut\nCheck Rock"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nFind the rabbit and rescue it."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal03.msbt",
+  "label": "QL_SWAnimal03_Desc",
+  "contents": [
+   {
+    "text": "Ture's brother "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Pikku"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "  left to find rare\ncreature's for Ture's painting efforts\nbut she has not seen him since he left.\n\nCoincidentally, there's a rumour that a\nsuspicous figure was recently in Pikku's\nold spot "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "within the Silo opposite their\nhome"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nSearch Pikku's old spot for clues."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal03.msbt",
+  "label": "QL_SWAnimal03_Finish",
+  "contents": [
+   {
+    "text": "Following the trail left by Pikku, you\nrescued the Golden Cucco near Selmie’s\nSpot!"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal03.msbt",
+  "label": "QL_SWAnimal03_Name",
+  "contents": [
+   {
+    "text": "SW Rescue: Golden Cucco"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal03.msbt",
+  "label": "QL_SWAnimal03_Step1",
+  "contents": [
+   {
+    "text": "You entered Pikku's spot and found his\nsecret journal. After reading it you’ve\nlearned that this greedy man has hidden\nan exotic bird somewhere near "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Selmie’s\nSpot"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nFind the hidden bird and rescue it."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal04.msbt",
+  "label": "QL_SWAnimal04_Desc",
+  "contents": [
+   {
+    "text": "Ture's brother "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Pikku"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "  left to find rare\ncreature's for Ture's painting efforts\nbut she has not seen him since he left.\n\nCoincidentally, there's a rumour that a\nsuspicous figure was recently in Pikku's\nold spot "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "within the Silo opposite their\nhome"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nSearch Pikku's old spot for clues."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal04.msbt",
+  "label": "QL_SWAnimal04_Finish",
+  "contents": [
+   {
+    "text": "Following the trail left by Pikku, you\nrescued the Ironhide Buck near the East\nBarrens!"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal04.msbt",
+  "label": "QL_SWAnimal04_Name",
+  "contents": [
+   {
+    "text": "SW Rescue: Ironhide Buck"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWAnimal04.msbt",
+  "label": "QL_SWAnimal04_Step1",
+  "contents": [
+   {
+    "text": "You entered Pikku's spot and found his\nsecret journal. After reading it you’ve\nlearned that this vicious man has hid\nan exotic stag somewhere near the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "East\nBarrens"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nFind the Buck and rescue it."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskDeku.msbt",
+  "label": "QL_SWMaskDeku_Desc",
+  "contents": [
+   {
+    "text": "An ancient hero once collected strange masks in a\nland beyond that of Hyrule. These masks allowed\nthe hero to transform into other races and use\ntheir abilities.\n\nOne mask bears the appearance of a strange\nforest creature.\n\nSomewhere within the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Ranch Ruins"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", there's rumored\nto be a journal hinting to its location..."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskDeku.msbt",
+  "label": "QL_SWMaskDeku_Finish",
+  "contents": [
+   {
+    "text": "\"In the middle of a maze-like forest.\nOverlooking the world.\"\n\nYou found the treasure that was hidden on\ntop of the Deku Tree and collected the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Deku Mask"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskDeku.msbt",
+  "label": "QL_SWMaskDeku_Name",
+  "contents": [
+   {
+    "text": "SW Treasure: Deku's Sadness"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskDeku.msbt",
+  "label": "QL_SWMaskDeku_Step1",
+  "contents": [
+   {
+    "text": "\"In the middle of a maze-like forest.\nOverlooking the world.\"\n\nThe Ranch Journal notes where the hidden\nmask is hidden... but where could this\nmysterious "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "forest"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " be?"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskGoron.msbt",
+  "label": "QL_SWMaskGoron_Desc",
+  "contents": [
+   {
+    "text": "An ancient hero once collected strange masks in a\nland beyond that of Hyrule. These masks allowed\nthe hero to transform into other races and use\ntheir abilities.\n\nOne mask bears the appearance of a mighty\nGoron.\n\nSomewhere within the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Ranch Ruins"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", there's rumored\nto be a journal hinting to its location..."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskGoron.msbt",
+  "label": "QL_SWMaskGoron_Finish",
+  "contents": [
+   {
+    "text": "\"Buried behind rocks atop an important-looking house.\"\n\nYou found the treasure that was buried on top of\nBludo's house and collected the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Goron Mask"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskGoron.msbt",
+  "label": "QL_SWMaskGoron_Name",
+  "contents": [
+   {
+    "text": "SW Treasure: Goron's Despair"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskGoron.msbt",
+  "label": "QL_SWMaskGoron_Step1",
+  "contents": [
+   {
+    "text": "\"Buried behind rocks atop an important-looking\nhouse.\"\n\nThe Ranch Journal notes where the hidden\nmask is buried... but where could this\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "important-looking house"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " be?"
+   }
+  ],
+  "status": "new_file"
+ }
+]

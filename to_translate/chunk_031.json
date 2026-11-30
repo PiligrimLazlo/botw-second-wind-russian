@@ -1,0 +1,1489 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "AboutZoraMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_00",
+  "contents": [
+   {
+    "text": "OK! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "Let me see!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      19
+     ]
+    }
+   },
+   {
+    "text": "Hrm...how many "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " can I offer?\nI think..."
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "! Deal?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thank you!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_02b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Yeah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_02c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      7,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Good!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_02d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      7,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Great!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_04",
+  "contents": [
+   {
+    "text": "Understood!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_05",
+  "contents": [
+   {
+    "text": "I'll buy anything!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_05b",
+  "contents": [
+   {
+    "text": "Please show me!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_05c",
+  "contents": [
+   {
+    "text": "How about in your pouch?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_05d",
+  "contents": [
+   {
+    "text": "Don't make a mistake when choosing!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_06",
+  "contents": [
+   {
+    "text": "So what'll it be?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Sorry... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "I'm all sold out of that at the\nmoment..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      16
+     ]
+    }
+   },
+   {
+    "text": "Oh..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "\nLooks like you're out of rupees."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      16
+     ]
+    }
+   },
+   {
+    "text": "Hrm. Your inventory is full..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\nMake some room in your inventory, and\nthen come back and see me!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "You're interested in that, then?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Well done!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_11b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I'm sure you'll do well!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_11c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I'll be so happy if you like it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_11d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thank you! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "You have a discerning eye!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_12",
+  "contents": [
+   {
+    "text": "Here ya go!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "How many will you sell me?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5508,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_14",
+  "contents": [
+   {
+    "text": "That's worth a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "rupee"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " or two.\nLet's say..."
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      12
+     ]
+    }
+   },
+   {
+    "text": "Ah. I'm sorry. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "I can't buy that from you."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      20
+     ]
+    }
+   },
+   {
+    "text": "Nooo! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "Take off the clothing that \nyou are wearing!"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_30",
+  "contents": [
+   {
+    "text": "If you buy "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": ", that'll come to a total\nof "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". Buy 'em right up!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_31",
+  "contents": [
+   {
+    "text": "Take as many as you want!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5507,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_33",
+  "contents": [
+   {
+    "text": "Just one, then?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " In that case,\nI think "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees "
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "is a fair price!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_34",
+  "contents": [
+   {
+    "text": "All of them? Well, if you insist. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "So\nthen... "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": " comes to about "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": "rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". Do we\nhave a deal?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_35",
+  "contents": [
+   {
+    "text": "I'll buy all of that for "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_36",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      10
+     ]
+    }
+   },
+   {
+    "text": "Yeah! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "All sold out!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " I'm always so happy\nwhen I sell everything!"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Com_Talk_37",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      12
+     ]
+    }
+   },
+   {
+    "text": "Sorry... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "I've got nothing left to sell today."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\nI can show you what I'll have soon, if\nyou like..."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "GameClear",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "... But this isn't the first time you've met with your destiny, is it? Anyway..."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "GameNotClear",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "... Don't you have something important you should be doing? Anyway..."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "MaskCheck00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Let me get a good look at\\nyour mask..."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "MaskWearEarly00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hello there. I am sorry,\nbut I cannot be bothered at the moment.\nYou see, I am quite busy searching\nfor... something..."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "MaskWearEarly01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "What are you doing wearing that mask?!\nGive that to me immediately!"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "MaskWearEarly02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh... Ho, ho , ho! Of course... A fake.\nI am both relieved and disappointed. You\nthere. I apologise for my outburst."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "MaskWearEarly03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I am in the business of happiness. I am\nthe Happy Mask Salesman, you see. The\nmask you wear is very similar to an\nexceptionally rare piece that I am\nattempting to locate."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "MaskWearEarly04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Please accept these Happiness Tokens as\na gift. It will be our little secret\nfrom everyone, yes?"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Near00",
+  "contents": [
+   {
+    "text": "Is that..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Near01",
+  "contents": [
+   {
+    "text": "You found it! But..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Near02",
+  "contents": [
+   {
+    "text": "It looks so similar..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Near03",
+  "contents": [
+   {
+    "text": "Such a scary mask..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Near04",
+  "contents": [
+   {
+    "text": "I can still see you..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "NearFirst",
+  "contents": [
+   {
+    "text": "I wonder where..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "NearNormal",
+  "contents": [
+   {
+    "text": "Come and buy tokens!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Normal00",
+  "contents": [
+   {
+    "text": "What can I do for you\ntoday?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "NotReady",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "This... service isn't ready yet. I\nsuggest coming back when I've updated\nmy shop."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Shop00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "What will it be?"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Shop01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      3,
+      4
+     ]
+    }
+   },
+   {
+    "text": "You want the "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 11,
+     "name": "Shop_SelectItemName"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Shop02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You don't have enough tokens. I'd\nsuggest buying more..."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Shop03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "It seems like you don't have space for\nanother mask. You're quite different\nfrom a Hero I once knew..."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Shop04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Very well..."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Shop05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I hope this mask brings you happiness!"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Shop06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Is there anything else I can get you?"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hmm? "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "You want me to look at your mask?"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hello there."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " I am sorry, but I cannot be\nbothered at the moment. You see, I am\nquite busy searching for something. Yes,\nsomething very important."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I am the Happy Mask Salesman. I travel\nhere and there, in search of rare and\ninteresting masks, which I then sell in\nmy shop."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ }
+]

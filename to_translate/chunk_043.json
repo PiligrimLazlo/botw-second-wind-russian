@@ -1,0 +1,1479 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Rune001.msbt",
+  "label": "talk04",
+  "contents": [
+   {
+    "text": "I've been searching for some time\nnow and I believe I've found it!"
+   }
+  ],
+  "attributes": "NPC_Rune001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Rune001.msbt",
+  "label": "talk05",
+  "contents": [
+   {
+    "text": "What am I talking about? Well,\nRune Weapons of course!"
+   }
+  ],
+  "attributes": "NPC_Rune001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Rune001.msbt",
+  "label": "talk06",
+  "contents": [
+   {
+    "text": "Weapons developed by my great\ngrandfather before the Calamity."
+   }
+  ],
+  "attributes": "NPC_Rune001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Rune001.msbt",
+  "label": "talk07",
+  "contents": [
+   {
+    "text": "Just that there's one small problem..."
+   }
+  ],
+  "attributes": "NPC_Rune001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Rune001.msbt",
+  "label": "talk08",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "attributes": "NPC_Rune001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "What have you got?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Look what I've got."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Good-bye."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "5500",
+  "contents": [
+   {
+    "text": "OK."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "5501",
+  "contents": [
+   {
+    "text": "Never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "5502",
+  "contents": [
+   {
+    "text": "I'll buy."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "5503",
+  "contents": [
+   {
+    "text": "Never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "5507",
+  "contents": [
+   {
+    "text": "I'll take 'em all!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "5508",
+  "contents": [
+   {
+    "text": "All of them."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "What have you got for me?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_01",
+  "contents": [
+   {
+    "text": "I'd pay "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " for that."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks! Was that all, or is there more?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_02b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks a bundle!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_02c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      7,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_02d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      8,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Make sure to keep this hush-hush, kid."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "What a shame!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_05",
+  "contents": [
+   {
+    "text": "Herbs make for excellent ingredients."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_05b",
+  "contents": [
+   {
+    "text": "If you have stuff to unload, go ahead and\nshow me!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_05c",
+  "contents": [
+   {
+    "text": "Gonna sell me something?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_05d",
+  "contents": [
+   {
+    "text": "I'm interested in seeing what you've got\nfor sale."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_06",
+  "contents": [
+   {
+    "text": "Which one did you want?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Sorry, pal. Fresh out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "No rupees, no sale!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " I'm here to sell\nmy wares, not to fool around!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Your pouch looks full."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " There must be a\nfew things in there you don't need,\nright? "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "Go ahead, clear them out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_10",
+  "contents": [
+   {
+    "text": "You all set with that?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      8,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks a bundle!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_11b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      8,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks a bundle!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_11c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks a heap!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_11d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks a heap!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Here's what I've got cooked up."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_13",
+  "contents": [
+   {
+    "text": "And how many of those are you looking\nto unload?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5508,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_14",
+  "contents": [
+   {
+    "text": "The whole shebang will be..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". How's that grab you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Aw, I wouldn't part you with that!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      14,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I'm not gonna buy the clothes off your\nback!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " What do you take me for?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_20",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Tell you what, "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "You must really be itching for the\ngood stuff. Don't worry, I got you covered."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_30",
+  "contents": [
+   {
+    "text": "The whole shebang will be..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". How's that grab you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_31",
+  "contents": [
+   {
+    "text": "Oh, yeah? How many?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5507,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_33",
+  "contents": [
+   {
+    "text": "Just one, huh? "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "How about\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_34",
+  "contents": [
+   {
+    "text": "All of them? Really? In that case...\nHow about "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_35",
+  "contents": [
+   {
+    "text": "So "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": "? In that case... How about\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_36",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "That's all of it. Thanks for the business!"
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_37",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I'm all cleaned out!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " Thanks for all your\nbusiness. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "Do you...want to look at what\nI'll be stocking up on soon?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Com_Talk_56",
+  "contents": [
+   {
+    "text": "Just one, huh? "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "That'll run you\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Near00",
+  "contents": [
+   {
+    "text": "Sweet Herbs..."
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      205
+     ]
+    }
+   },
+   {
+    "text": "You want the good stuff, right?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1,
+      2
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hey there, friend..."
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Wait till I'm ready..."
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "..."
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Come back tomorrow..."
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I appreciate your business!"
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I'll be seeing you soon..."
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I don't think I've seen you around\nbut you must have heard of me to\ncome all the way up here, right?\nI assume you got your first taste\nof... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "thrills from the kind doctor\ndown there in the village.\nAnd now you just don't get that\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "kick"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " anymore from those boring\nold potions, am I right? "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "Heh heh."
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Talk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Fear not. You see, I too yearn\nto reach the true "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "potential"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " of such\nconcoctions, in pursuit of greater...\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "...heights."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "\n\n\nSounds good, right? You may ask,\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "\"Why doesn't the doctor provide\nthese goods?\""
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " Why indeed...\n...\n\n\nOh. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "Sorry. I lost myself for a\nmoment there."
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Ahem, you see, the substances I\nuse to make these "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "enhanced"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " potions\nare ones that some may find...\n"
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SecretPotionMaster.msbt",
+  "label": "Talk09b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      205
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "...unethical."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   }
+  ],
+  "attributes": "Npc_SecretPotionMaster",
+  "status": "new_file"
+ }
+]

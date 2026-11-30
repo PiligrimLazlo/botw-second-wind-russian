@@ -1,0 +1,1800 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "Nothing."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "5500",
+  "contents": [
+   {
+    "text": "OK."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "5501",
+  "contents": [
+   {
+    "text": "Never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "5502",
+  "contents": [
+   {
+    "text": "I'll buy."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "5503",
+  "contents": [
+   {
+    "text": "Never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "5507",
+  "contents": [
+   {
+    "text": "I'll take 'em all!"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "5508",
+  "contents": [
+   {
+    "text": "All of them."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Lemme take a gander here..."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Ah, so you want to sell that?\nThat'll net ya..."
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Deals done."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " Is there anything else\nyou wanna sell?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_02b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      11
+     ]
+    }
+   },
+   {
+    "text": "Alright, I bought your stuff."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "\nAnything else you wanna sell?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_02c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Okay. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "Did ya wanna sell\nanything else?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_02d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      11
+     ]
+    }
+   },
+   {
+    "text": "Yeah, sure."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " Anything else?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      9,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Ah, I see. That's too bad."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "I'll take just about anything\noff your hands."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_05b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Go ahead and show me what\nyou're offerin'."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_05c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "All right, go ahead and pick somethin'!"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_05d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "All right! Better have something good."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      3,
+      16
+     ]
+    }
+   },
+   {
+    "text": "Your pouch is full!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " Come back after\nyou've freed up some space."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      11
+     ]
+    }
+   },
+   {
+    "text": "Not bad."
+   }
+  ],
+  "attributes": "Npc_goron002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_11b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Thanks."
+   }
+  ],
+  "attributes": "Npc_goron002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_11c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      11
+     ]
+    }
+   },
+   {
+    "text": "Are you done sellin'?"
+   }
+  ],
+  "attributes": "Npc_goron002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_11d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Thanks."
+   }
+  ],
+  "attributes": "Npc_goron002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_13",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "So you wanna sell that?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\nHow many are ya lookin' to sell?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5508,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_14",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "I'll pay "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nDo we have a deal?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      16
+     ]
+    }
+   },
+   {
+    "text": "Yeah, we don't buy those here."
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      16
+     ]
+    }
+   },
+   {
+    "text": "Ya know, it'd help a lot if you weren't\nwearin' the clothes you wanna sell..."
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_33",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "Just one?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " That'll net ya "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!\nDeal?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_34",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "All of 'em?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " That'll be "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nDeal?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_35",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "All of 'em?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " I can offer ya "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!\nDeal?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_50",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "For that, how about "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?\nGood deal, yeah?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_51",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "How many?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5507,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_52",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "If ya want "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": " of 'em, that'll cost ya\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". Sound good?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_53",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      9,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh. Well, that's too bad."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_54",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      11,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You don't have enough rupees!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\nGo earn some and come back!"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_55",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      9,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Your pouch is full!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " You should make\nsome room and come back."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "Com_Talk_56",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "Just one, eh?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " How about "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "talk33",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "So what will it be today?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      7,
+      8,
+      9
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Goron016",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "talk34A",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You haven't got the right stuff."
+   }
+  ],
+  "attributes": "Npc_Goron016",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "talk34B",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You need more Rupees for that."
+   }
+  ],
+  "attributes": "Npc_Goron016",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "talk35",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You don't have space for that."
+   }
+  ],
+  "attributes": "Npc_Goron016",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "talk36",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "If that's it then clear off..."
+   }
+  ],
+  "attributes": "Npc_Goron016",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "talk37",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "There ya go!"
+   }
+  ],
+  "attributes": "Npc_Goron016",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "talk38",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You want me to make something?"
+   }
+  ],
+  "attributes": "Npc_Goron016",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "talk39",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Don't waste my time..."
+   }
+  ],
+  "attributes": "Npc_Goron016",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "talk40",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Maybe later..."
+   }
+  ],
+  "attributes": "Npc_Goron016",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Goron016.msbt",
+  "label": "talk41",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You want this?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      4,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Goron016",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage032.msbt",
+  "label": "talk150",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Seriously?! "
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You're really gonna give me\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "50,000 rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " The whole shebang?\nYou aren't just posturing?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      35,
+      34
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_HatenoVillage032",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage032.msbt",
+  "label": "talk151",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "For someone of your... ability\nI have a special offer to make.\n\n"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "If you agree now, I'll furnish this\nplace with everything we have for a\none-time fee."
+   }
+  ],
+  "attributes": "Npc_HatenoVillage032",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage032.msbt",
+  "label": "talk152",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      11
+     ]
+    }
+   },
+   {
+    "text": "For just "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "1000 rupees "
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "I'll turn this\nhouse into a home. What do you say?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      32,
+      34
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_HatenoVillage030",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage032.msbt",
+  "label": "talk153",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      11
+     ]
+    }
+   },
+   {
+    "text": "Amazing! I knew I could count on you to\ntake charge."
+   }
+  ],
+  "attributes": "Npc_HatenoVillage030",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage032.msbt",
+  "label": "talk154",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "That's... dissapointing. Very well, I\nwon't ask you about that anymore..."
+   }
+  ],
+  "attributes": "Npc_HatenoVillage030",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage032.msbt",
+  "label": "talk155",
+  "contents": [
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 125
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      22
+     ]
+    }
+   },
+   {
+    "text": "YOU! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "LEGEND!"
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "text": "\n\n\nEverything?! In one go too...\n\n\n"
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Ah, such is the way of youth...\n"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "Driven! Even reckless, some might say.\n\nWell, since you bought everything,"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "\nI threw in some free "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "furniture"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "! Yeah!\nLeast I could do!"
+   }
+  ],
+  "attributes": "Npc_HatenoVillage032",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Craft."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Buy."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Sell."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Nothing."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Eggs?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "She gave me one."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "Good luck."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ }
+]

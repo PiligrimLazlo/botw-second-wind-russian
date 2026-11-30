@@ -1,0 +1,1671 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "Near00",
+  "contents": [
+   {
+    "text": "I'm not paid enough..."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "Near01",
+  "contents": [
+   {
+    "text": "Welcome!"
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      4,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Sir, "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "that "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "blue flame "
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "you are carrying"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "\ncould disturb our other guests. "
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Please\ndispose of that before coming in."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Welcome to "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Bulb Lin Inn"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Come back again soon."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "I'll take your payment now... \n\n\n"
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      11,
+      17
+     ]
+    }
+   },
+   {
+    "text": "Ah, I'm sorry...but it looks like you don't\nhave enough rupees.\n\n"
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Come back again anytime."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Very good."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " One regular bed. One guest.\n"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "When would you like to be woken up?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      10
+     ]
+    }
+   },
+   {
+    "text": "Very good. So that'll be one extra-soft\ndowny bed for one. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "And when would\nyou like to be woken up?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Please enjoy your stay."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Good mornin'."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Did you sleep well?"
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "You look very well rested."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      10
+     ]
+    }
+   },
+   {
+    "text": "Come back again soon."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      4,
+      43
+     ]
+    }
+   },
+   {
+    "text": "Sir, "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "your behavior could disturb our other\nguests. I must ask that you stop that."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk12",
+  "contents": [
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      1
+     ]
+    }
+   },
+   {
+    "text": "What is this guy's problem..."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Sir..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "did you need something from me?"
+   },
+   {
+    "control": {
+     "kind": "raw",
+     "one": {
+      "eight": {
+       "unknown_1": [],
+       "field_1": [
+        12,
+        52,
+        72,
+        97,
+        116,
+        101,
+        110,
+        111,
+        78,
+        80,
+        67,
+        48,
+        49,
+        52,
+        95,
+        82,
+        105,
+        100,
+        101,
+        95,
+        70,
+        97,
+        118,
+        111,
+        114,
+        105,
+        116,
+        101,
+        11,
+        42,
+        72,
+        97,
+        116,
+        101,
+        110,
+        111,
+        78,
+        80,
+        67,
+        48,
+        49,
+        52,
+        95,
+        70,
+        97,
+        118,
+        111,
+        114,
+        105,
+        116,
+        101,
+        9,
+        0,
+        10
+       ],
+       "field_2": [
+        0,
+        0,
+        0,
+        3
+       ]
+      }
+     }
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk14",
+  "contents": [
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Do the lunatics only come in during my shift?"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Sounds good."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Oh, thank you for being so kind!"
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk17",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "text": "If you would like a room, we can work\nthat out..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "if you could just step to the\nother side of the counter."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk18",
+  "contents": [
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      4,
+      0
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "text": "Why is he asking?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " Whatever, I'll just say \nsomething random..."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk19",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      16
+     ]
+    }
+   },
+   {
+    "text": "I'll tell you something that I really like..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Crickets"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\n\nIt's my dream to have my very own\ncollection of "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "100 restless crickets"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk20",
+  "contents": [
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "text": "As if..."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk21",
+  "contents": [
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "text": "What's the deal here? "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "Why so persistent?"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk22",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      5,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Well definitely not Manny anyway..."
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk23",
+  "contents": [
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      5,
+      0
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "text": "I need to get rid of this guy..."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk24",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "If I had to choose, maybe Medda..."
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk25",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "A regular bed is "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "20 rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " "
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "Or, if you're\nlooking for a more relaxing and\nrestorative mind and body experience...\nYou can have one of our extra-soft\ndowny beds for "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "40 rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1,
+      2
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk26",
+  "contents": [
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "text": "What is this all about..."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk27",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      25
+     ]
+    }
+   },
+   {
+    "text": "Maybe someone who's very...patient,\nI guess?"
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk28",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      25
+     ]
+    }
+   },
+   {
+    "text": "Maybe someone who's kind, perhaps?"
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk29",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      25
+     ]
+    }
+   },
+   {
+    "text": "Well...someone who likes kids, maybe?"
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk30",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      25
+     ]
+    }
+   },
+   {
+    "text": "Someone who is a hard worker?"
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk31",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Good morning."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk32",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Hullo!"
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk33",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Good evening."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "talk34",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Thanks for coming here in the rain."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Not yet."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "I'm Link."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Yeah."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "I think so."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "I did."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "Not yet."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "Are you alright?"
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "Can I help?"
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0008",
+  "contents": [
+   {
+    "text": "That sounds rough."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "Consider it done!"
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0010",
+  "contents": [
+   {
+    "text": "I need them."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0011",
+  "contents": [
+   {
+    "text": "Not so good."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0012",
+  "contents": [
+   {
+    "text": "Got ‘em."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "0013",
+  "contents": [
+   {
+    "text": "Can't, sorry."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Near00",
+  "contents": [
+   {
+    "text": "So tired..."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "H-hi. I’m Orrin. Who are you?"
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 1
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh... Nice to meet you Mr Link.\n\n\nUmm... Have you ever fought monsters\naround here? "
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I don’t think you did... I still hear them\nat night... I can’t sleep well anymore..."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 4
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "My dad stays up all night with me, and\nhe’s so tired that he can’t work in the \nmorning...\nI want to help him, but I’m so scared at\nnight... I don’t know what to do..."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 5
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Okay..."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Did you talk to my Dad yet?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 0
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "H-hi, Link. My dad said you were\nlooking for items for me? Did you\nbring a-anything?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      4,
+      5
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonChild001.msbt",
+  "label": "Talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh, okay. My dad said he wanted to\ncheck the things you brought... You\nshould go talk to him, I guess..."
+   }
+  ],
+  "attributes": "Npc_OrdonChild001",
+  "status": "new_file"
+ }
+]

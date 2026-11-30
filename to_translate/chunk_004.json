@@ -1,0 +1,619 @@
+[
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_440_Head_Desc",
+  "contents": [
+   {
+    "text": "It's said this mask once belonged to the leader \nof an animal troupe. The feathers help insulate \nagainst the cold. "
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_440_Head_Name",
+  "contents": [
+   {
+    "text": "Bremen Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_441_Head_Desc",
+  "contents": [
+   {
+    "text": "It's said this hood once belonged to the \nfootrace champion of Hyrule. Complete with \ncute and fuzzy ears, it gives remarkable gains \nin your climbing ability."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_441_Head_Name",
+  "contents": [
+   {
+    "text": "Bunny Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_442_Head_Desc",
+  "contents": [
+   {
+    "text": "It's said this hood once belonged to the \nfootrace champion of Hyrule. Complete with \ncute and fuzzy ears, it gives remarkable gains \nin your climbing ability."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_442_Head_Name",
+  "contents": [
+   {
+    "text": "Bunny Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_443_Head_Desc",
+  "contents": [
+   {
+    "text": "It's said this hood once belonged to the \nfootrace champion of Hyrule. Complete with \ncute and fuzzy ears, it gives remarkable gains \nin your climbing ability."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_443_Head_Name",
+  "contents": [
+   {
+    "text": "Bunny Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_444_Head_Desc",
+  "contents": [
+   {
+    "text": "It's said this hood once belonged to the \nfootrace champion of Hyrule. Complete with \ncute and fuzzy ears, it gives remarkable gains \nin your climbing ability."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_444_Head_Name",
+  "contents": [
+   {
+    "text": "Bunny Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_445_Head_Desc",
+  "contents": [
+   {
+    "text": "It's said this hood once belonged to the \nfootrace champion of Hyrule. Complete with \ncute and fuzzy ears, it gives remarkable gains \nin your climbing ability."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_445_Head_Name",
+  "contents": [
+   {
+    "text": "Bunny Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_446_Head_Desc",
+  "contents": [
+   {
+    "text": "Who was the conductor known as Don Gero? \nIt's unclear whether he merely led frogs, \nor was one, but you'll certainly swim like a \ncroaker when you wear this... mask?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_446_Head_Name",
+  "contents": [
+   {
+    "text": "Don Gero's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_447_Head_Desc",
+  "contents": [
+   {
+    "text": "Who was the conductor known as Don Gero? \nIt's unclear whether he merely led frogs, \nor was one, but you'll certainly swim like a \ncroaker when you wear this... mask?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_447_Head_Name",
+  "contents": [
+   {
+    "text": "Don Gero's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_448_Head_Desc",
+  "contents": [
+   {
+    "text": "Who was the conductor known as Don Gero? \nIt's unclear whether he merely led frogs, \nor was one, but you'll certainly swim like a \ncroaker when you wear this... mask?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_448_Head_Name",
+  "contents": [
+   {
+    "text": "Don Gero's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_449_Head_Desc",
+  "contents": [
+   {
+    "text": "Who was the conductor known as Don Gero? \nIt's unclear whether he merely led frogs, \nor was one, but you'll certainly swim like a \ncroaker when you wear this... mask?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_449_Head_Name",
+  "contents": [
+   {
+    "text": "Don Gero's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_450_Head_Desc",
+  "contents": [
+   {
+    "text": "Who was the conductor known as Don Gero? \nIt's unclear whether he merely led frogs, \nor was one, but you'll certainly swim like a \ncroaker when you wear this... mask?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_450_Head_Name",
+  "contents": [
+   {
+    "text": "Don Gero's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_451_Head_Desc",
+  "contents": [
+   {
+    "text": "Emits an odor helping the wearer to blend in \nwith their surroundings. Bokoblins don't\nseem to mind the smell, either."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_451_Head_Name",
+  "contents": [
+   {
+    "text": "Mask of Scents"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_456_Head_Desc",
+  "contents": [
+   {
+    "text": "Legends say the spirit of an renowned \nGoron warrior is held within this mask. It \nallows the user to resist volcanic environments."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_456_Head_Name",
+  "contents": [
+   {
+    "text": "Goron Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_457_Head_Desc",
+  "contents": [
+   {
+    "text": "Legends say the spirit of an renowned \nGoron warrior is held within this mask. It \nallows the user to resist volcanic environments."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_457_Head_Name",
+  "contents": [
+   {
+    "text": "Goron Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_458_Head_Desc",
+  "contents": [
+   {
+    "text": "Legends say the spirit of an renowned \nGoron warrior is held within this mask. It \nallows the user to resist volcanic environments."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_458_Head_Name",
+  "contents": [
+   {
+    "text": "Goron Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_459_Head_Desc",
+  "contents": [
+   {
+    "text": "Legends say the spirit of an renowned \nGoron warrior is held within this mask. It \nallows the user to resist volcanic environments."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_459_Head_Name",
+  "contents": [
+   {
+    "text": "Goron Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_460_Head_Desc",
+  "contents": [
+   {
+    "text": "Legends say the spirit of an renowned \nGoron warrior is held within this mask. It \nallows the user to resist volcanic environments."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_460_Head_Name",
+  "contents": [
+   {
+    "text": "Goron Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_461_Head_Desc",
+  "contents": [
+   {
+    "text": "Mature patrons of a certain milk bar are said \nto all own this mask. It's "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "recognized by many"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", \neven after the Calamity.\n "
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_461_Head_Name",
+  "contents": [
+   {
+    "text": "Romani's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_466_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask that excels at tugging the heart-\nstrings of those who see it. Great for\ngetting sympathy... or pity."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_466_Head_Name",
+  "contents": [
+   {
+    "text": "Troupe Leader's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_471_Head_Desc",
+  "contents": [
+   {
+    "text": "A handmade mask that resembles a \nonce-missing young man. It seems to have \nbeen made with a lot of care."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_471_Head_Name",
+  "contents": [
+   {
+    "text": "Kafei's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_476_Head_Desc",
+  "contents": [
+   {
+    "text": "A ceremonial wedding mask from another \nland. The smooth surface reflects light, \nreducing damage from ancient enemies."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_476_Head_Name",
+  "contents": [
+   {
+    "text": "Couple's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_477_Head_Desc",
+  "contents": [
+   {
+    "text": "A ceremonial wedding mask from another \nland. The smooth surface reflects light, \nreducing damage from ancient enemies."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_477_Head_Name",
+  "contents": [
+   {
+    "text": "Couple's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_478_Head_Desc",
+  "contents": [
+   {
+    "text": "A ceremonial wedding mask from another \nland. The smooth surface reflects light, \nreducing damage from ancient enemies."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_478_Head_Name",
+  "contents": [
+   {
+    "text": "Couple's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_479_Head_Desc",
+  "contents": [
+   {
+    "text": "A ceremonial wedding mask from another \nland. The smooth surface reflects light, \nreducing damage from ancient enemies."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_479_Head_Name",
+  "contents": [
+   {
+    "text": "Couple's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_480_Head_Desc",
+  "contents": [
+   {
+    "text": "A ceremonial wedding mask from another \nland. The smooth surface reflects light, \nreducing damage from ancient enemies."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_480_Head_Name",
+  "contents": [
+   {
+    "text": "Couple's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_481_Head_Desc",
+  "contents": [
+   {
+    "text": "A Sheikah mask that is said to reveal\ntruths to the wearer. It allows the wearer\nto get hints from Gossip Stones."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_481_Head_Name",
+  "contents": [
+   {
+    "text": "Mask of Truth"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_482_Head_Desc",
+  "contents": [
+   {
+    "text": "A Sheikah mask that is said to reveal\ntruths to the wearer. It allows the wearer\nto get hints from Gossip Stones."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_482_Head_Name",
+  "contents": [
+   {
+    "text": "Mask of Truth"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_483_Head_Desc",
+  "contents": [
+   {
+    "text": "A Sheikah mask that is said to reveal\ntruths to the wearer. It allows the wearer\nto get hints from Gossip Stones."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_483_Head_Name",
+  "contents": [
+   {
+    "text": "Mask of Truth"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_484_Head_Desc",
+  "contents": [
+   {
+    "text": "A Sheikah mask that is said to reveal\ntruths to the wearer. It allows the wearer\nto get hints from Gossip Stones."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_484_Head_Name",
+  "contents": [
+   {
+    "text": "Mask of Truth"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_485_Head_Desc",
+  "contents": [
+   {
+    "text": "A Sheikah mask that is said to reveal\ntruths to the wearer. It allows the wearer\nto get hints from Gossip Stones."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_485_Head_Name",
+  "contents": [
+   {
+    "text": "Mask of Truth"
+   }
+  ],
+  "status": "new"
+ }
+]

@@ -1,0 +1,817 @@
+[
+ {
+  "file": "QuestMsg/QL_SWMaskSheikah.msbt",
+  "label": "QL_SWMaskSheikah_Desc",
+  "contents": [
+   {
+    "text": "An ancient hero once collected strange masks in a\nland beyond that of Hyrule. These masks allowed\nthe hero to transform into other races and use\ntheir abilities.\n\nOne mask bears the symbol of the Sheikah\ntribe.\n\nSomewhere within the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Ranch Ruins"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", there's rumored\nto be a journal hinting to its location..."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskSheikah.msbt",
+  "label": "QL_SWMaskSheikah_Finish",
+  "contents": [
+   {
+    "text": "\"Above the path to the graveyard.\"\n\nYou found the treasure that was kept in\nKakariko Village and collected the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Mask of Truth"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskSheikah.msbt",
+  "label": "QL_SWMaskSheikah_Name",
+  "contents": [
+   {
+    "text": "SW Treasure: Hidden Truth"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskSheikah.msbt",
+  "label": "QL_SWMaskSheikah_Step1",
+  "contents": [
+   {
+    "text": "\"Above the path to the graveyard.\"\n\nThe Ranch Journal notes where the hidden\nmask was left... but where could this\nmysterious "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "graveyard"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " be?"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskZora.msbt",
+  "label": "QL_SWMaskZora_Desc",
+  "contents": [
+   {
+    "text": "An ancient hero once collected strange masks in a\nland beyond that of Hyrule. These masks allowed\nthe hero to transform into other races and use\ntheir abilities.\n\nOne mask bears the appearance of an ancient\nZora.\n\nSomewhere within the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Ranch Ruins"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", there's rumored\nto be a journal hinting to its location..."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskZora.msbt",
+  "label": "QL_SWMaskZora_Finish",
+  "contents": [
+   {
+    "text": "\"Submerged in a lake named after a\nlegendary musician.\"\n\nYou found the treasure that was hidden at\nMikau Lake and collected the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Sea Zora Mask"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskZora.msbt",
+  "label": "QL_SWMaskZora_Name",
+  "contents": [
+   {
+    "text": "SW Treasure: Zora's Regret"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SWMaskZora.msbt",
+  "label": "QL_SWMaskZora_Step1",
+  "contents": [
+   {
+    "text": "\"Submerged in a lake named after a\nlegendary musician.\"\n\nThe Ranch Journal notes where the hidden\nmask was left behind... but where could this\nmysterious "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "lake"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " be?"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SaveOrdon.msbt",
+  "label": "QL_SaveOrdon_Desc",
+  "contents": [
+   {
+    "text": "Impa spoke of a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "knight"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " from a fallen line\nthat requires your help.\n\nShe instructed you to find this "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "knight"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " at\nthe Ordon Ancient Tech Lab Ruins in order\nto help him protect an important town.\n\nUse the map to find the location of the\nOrdon Ancient Tech Lab Ruins and help aid\nthe "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "knight"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " with his mission."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SaveOrdon.msbt",
+  "label": "QL_SaveOrdon_Finish",
+  "contents": [
+   {
+    "text": "Rakib thanked you for helping to defend Ordon\nfrom the waves of attacking monsters.\n\nWith peace restored, Rakib has returned to\nhis spot at the Ordon Ancient Tech Lab Ruins."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SaveOrdon.msbt",
+  "label": "QL_SaveOrdon_Name",
+  "contents": [
+   {
+    "text": "Knight of Ordon"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SaveOrdon.msbt",
+  "label": "QL_SaveOrdon_Step1",
+  "contents": [
+   {
+    "text": "Rakib, the knight at the Ordon Ancient Tech\nLab Ruins, has recruited you into his small\nresistance group. As a means of testing you\nhe has asked you to light the furnace of the\nruins with a blue flame.\n\nCarry the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "blue flame"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " from the ancient furnace\nnear the Meritta Exchange Ruins to the tech\nlab ruins, and use it to light the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "furnace"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SaveOrdon.msbt",
+  "label": "QL_SaveOrdon_Step2",
+  "contents": [
+   {
+    "text": "Rakib, impressed with your ability has asked\nyou to check on "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Beza"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", the town's blacksmith.\n\nHe asked you to help resolve any issues the\nblacksmith is facing before returning.\n\nFind "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Beza"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " and assist him wherever possible."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SaveOrdon.msbt",
+  "label": "QL_SaveOrdon_Step3",
+  "contents": [
+   {
+    "text": "After helping Beza with his son Orrin, Rakib\nasked you to find "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Risho"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", the local martial\nartist. He has asked you to learn what you\ncan from him.\n\nFind "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Risho"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " and learn from this master."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SaveOrdon.msbt",
+  "label": "QL_SaveOrdon_Step4",
+  "contents": [
+   {
+    "text": "Having learnt a painful lesson from Risho and\nreturned to Rakib, the ground shook violently\nsignalling the start of a monster attack.\n\nRakib asked you to assist him when you are\nready to help defend Ordon.\n\nFind Rakib and assist him in battle."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SaveOrdon.msbt",
+  "label": "QL_SaveOrdon_Step5",
+  "contents": [
+   {
+    "text": "The battle has begun!\n\nDefend Ordon from the waves of monsters with\nRakib."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SecondWind.msbt",
+  "label": "QL_SecondWind_Desc",
+  "contents": [
+   {
+    "text": "Zelda's voice spoke to you...\n\nShe warned of a new threat that comes\nfrom the land above the clouds.\n\nHead to the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Forgotten Temple"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " and find the\nsecret path above its ruins.\n\nCurrently Unplayable in this Build"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SecondWind.msbt",
+  "label": "QL_SecondWind_Finish",
+  "contents": [
+   {
+    "text": "There's no reason to see this text right now."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SecondWind.msbt",
+  "label": "QL_SecondWind_Name",
+  "contents": [
+   {
+    "text": "SW The Ancient Island"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SecondWind.msbt",
+  "label": "QL_SecondWind_Step01",
+  "contents": [
+   {
+    "text": "After reaching the Forgotten Temple you found\na Terminal that could not be used. In order to\ngain access to the Terminal you must collect\nfive "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Keys of Truth"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nYou were instructed to seek five people who\nseek to learn from the past.\n\nA warrior who clings onto lingering regrets.\nA researcher who adopted the ways of the desert.\nA blacksmith learning from his bloodline.\nA pirate who brazenly sails the open seas.\nA shadow agent who descends from an exiled monk.\n\nGo to the areas marked on the map.\nKeys of Truth remaining: "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 14,
+     "name": "SecondWind_KeysClearCount"
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_SecondWind.msbt",
+  "label": "QL_SecondWind_Step02",
+  "contents": [
+   {
+    "text": "You met with five individuals who sought to\nuse the teachings of the past for good. Each\nencounter led to a fight against a Yiga Scout\nbearing strange masks.\n\nYou now have the necessary keys to proceed.\n\nReturn to the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Forgotten Temple"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " and use the\nKeys of Truth on the terminal."
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_ShadowRunes.msbt",
+  "label": "QL_ShadowRunes_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_ShadowRunes.msbt",
+  "label": "QL_ShadowRunes_Finish",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_ShadowRunes.msbt",
+  "label": "QL_ShadowRunes_Name",
+  "contents": [
+   {
+    "text": "SW Island: Shadow Weapons"
+   }
+  ],
+  "status": "new_file"
+ },
+ {
+  "file": "QuestMsg/QL_TreasureHunt_touzoku01.msbt",
+  "label": "QL_TreasureHunt_touzoku01_Finish",
+  "contents": [
+   {
+    "text": "The ancient mask was said to be found at\nat the ruins where soldiers gathered. But\nyou found a strange note instead.\n\n\"A hex upon this world I will cast at the\nmouth of the dragon.\"\n\nYou found "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Majora's Mask"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " floating eerily at\nthe Spring of Courage. After defeating it\nyou were able to claim it for yourself.\n\nThere is no sign of the person who left\nthat strange note..."
+   }
+  ],
+  "status": "changed",
+  "vanilla_contents": [
+   {
+    "text": "\"The ancient mask lies at the ruins where\nsoldiers gathered. From there, the waters\nof Lake Kolomo are visible.\"\n\nYou found the treasure that was hidden\nat Kolomo Garrison Ruins and obtained\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Majora's Mask"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   }
+  ]
+ },
+ {
+  "file": "QuestMsg/QL_TreasureHunt_touzoku01.msbt",
+  "label": "QL_TreasureHunt_touzoku01_Step02",
+  "contents": [
+   {
+    "text": "You discovered a chest at the ruins where\nsoldiers gathered but upon opening it you\ndiscovered the contents had already been\ntaken. You found a note inside.\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "\"A hex upon this world I will cast at the\nmouth of the dragon.\""
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "\n\nWhere is this dragon the note mentions?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/Dungeon.msbt",
+  "label": "Dungeon039_sub",
+  "contents": [
+   {
+    "text": "Myahm Agana Depths"
+   }
+  ],
+  "status": "changed",
+  "vanilla_contents": [
+   {
+    "text": "Myahm Agana Apparatus"
+   }
+  ]
+ },
+ {
+  "file": "StaticMsg/Dungeon.msbt",
+  "label": "Dungeon200",
+  "contents": [
+   {
+    "text": "Ruya Nala Shrine"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/Dungeon.msbt",
+  "label": "Dungeon200_master",
+  "contents": [
+   {
+    "text": "Ruya Nala"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/Dungeon.msbt",
+  "label": "Dungeon200_sub",
+  "contents": [
+   {
+    "text": "The Ancient Trials"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/Dungeon.msbt",
+  "label": "Dungeon201_master",
+  "contents": [
+   {
+    "text": "Rozudo Mine"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/Dungeon.msbt",
+  "label": "Dungeon201_sub",
+  "contents": [
+   {
+    "text": "Rozudo Mine"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/LocationMarker.msbt",
+  "label": "AncientLaboRuins",
+  "contents": [
+   {
+    "text": "Ordon Ancient Tech Lab Ruins"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/LocationMarker.msbt",
+  "label": "Dungeon200",
+  "contents": [
+   {
+    "text": "Ruya Nala Shrine"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/LocationMarker.msbt",
+  "label": "Dungeon201",
+  "contents": [
+   {
+    "text": "???"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/LocationMarker.msbt",
+  "label": "HatenoFortRuins",
+  "contents": [
+   {
+    "text": "Rozudo Keep"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/LocationMarker.msbt",
+  "label": "HinoxCave",
+  "contents": [
+   {
+    "text": "Hinox King's Lair"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/LocationMarker.msbt",
+  "label": "LakeHyliaFort",
+  "contents": [
+   {
+    "text": "Fort Mizumi"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/LocationMarker.msbt",
+  "label": "MapArea_Ordon",
+  "contents": [
+   {
+    "text": "Ordon Village"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/LocationMarker.msbt",
+  "label": "Ordon",
+  "contents": [
+   {
+    "text": "Ordon Village"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/LocationMarker.msbt",
+  "label": "SheikahBlacksmith",
+  "contents": [
+   {
+    "text": "Tarin's Smithy"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/LocationMarker.msbt",
+  "label": "WitchHut",
+  "contents": [
+   {
+    "text": "Witch's Hut"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "StaticMsg/Reference.msbt",
+  "label": "Crypt",
+  "contents": [
+   {
+    "text": "Hyrule Royal Family Crypt"
+   }
+  ],
+  "status": "new"
+ }
+]

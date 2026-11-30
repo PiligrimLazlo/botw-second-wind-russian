@@ -1,0 +1,1486 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Let’s see... Oh yeah, I think he’s\ngonna love this!\n\nOrrin used to love this part of his\nbedtime ritual. I’m sure he’ll feel\nmuch better with it.\nWe’ll try it out tonight. Come back\nin the morning, and you and I can talk."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "He was actually able to sleep for a\nlittle bit longer! And I was able to\nget some shuteye too.\nI found another piece of the set and\nleft it inside the house. Please take\nit as thanks.\nNow you hurry on back with that last item\nhe needs! We’re close, I can feel it!"
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk14",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Link! It’s good to see you! If you\nhave that last item, I think\ntonight’s the night!"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 13
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh, thank the Goddess for sending\nyou! Orrin’s going to be so happy.\n\nI’ll get this to him tonight, and\nI’m sure we’ll get a full night’s\nrest...\nDon't forget to come back here first\nthing in the morning!"
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk16a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Link... I can’t thank you enough,\nmy friend. Orrin slept soundly last\nnight."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk16b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I teared up seeing my son so peaceful\nagain. It’s been too long since he’s\nlooked like that... *sniff*"
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk16c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Aww shucks, look at me. Getting all\nmisty-eyed again in front of you.\n\nWell, my forge is yours, and you’ve\nmore than earned that discount.\n\nCome by anytime and I’ll get your gear\nin tiptop condition.\n\nOh, by the way, the last piece of the\nset can be found in the house. You more\nthan deserve it.\nYou’ve given me my son back, Link.\nThank you."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk17",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "We can never forget what you did\nfor us. Stop by any time you need\nsomething, I mean it.\n"
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk17b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "We can never forget what you did\nfor us. Stop by any time you need\nsomething, I mean it.\nThough this weather comes at a poor time\nI can still use my forge."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk18",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "So my friend, how can I help you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      14,
+      15,
+      16,
+      17
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk19",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I'm glad you asked. Orrin has been\ndoing really well lately. He's such\na well behaved child.\nThe other day he even asked if he\ncould learn how to handle a hammer.\n\nThe boy certainly makes his pa proud.\n\n\nOh... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "look at me rambling, sorry."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk20",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Come back any time!"
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk21",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "So is there anything else you need?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      14,
+      15,
+      16,
+      17
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Talk22",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "So, how can I help you today?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      14,
+      15,
+      16,
+      17
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "I came to buy."
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "I have things to sell."
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Missing items?"
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Good-bye."
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Specialities?"
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "5500",
+  "contents": [
+   {
+    "text": "Yes."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "5501",
+  "contents": [
+   {
+    "text": "No."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "5502",
+  "contents": [
+   {
+    "text": "I'm buying."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "5503",
+  "contents": [
+   {
+    "text": "Never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "5507",
+  "contents": [
+   {
+    "text": "I'll take 'em all!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "5508",
+  "contents": [
+   {
+    "text": "All of them."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "After_PumpkinQuest",
+  "contents": [
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1,
+      4,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 6
+    }
+   },
+   {
+    "text": "Hey Link! What do you need?"
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Before_PumpkinQuest",
+  "contents": [
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1,
+      4,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 6
+    }
+   },
+   {
+    "text": "Welcome, how can I help you?"
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "CameToBuy",
+  "contents": [
+   {
+    "text": "Look around and buy something."
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Do you want to sell something?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_01",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "I'll give you "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " for that, OK?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks! Is there anything else you want\nto sell?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_02b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      7,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Link, I want to buy things from you. Will\nyou sell me more?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_02c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I'll take good care of the things I bought\nfrom you, Mr. Hero!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_02d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Come on. Sell me some stuff!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Oh, you changed your mind?\nThat's OK."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_05",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "It doesn't have to be a mushroom, you\nknow. I'll buy anything."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_05b",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "I'll buy anything of yours!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_05c",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "Oooh! Whatcha got? Whatcha got?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_05d",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "Hope you're having a good day!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_13",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "How many will you sell me?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5508,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_14",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "I'll buy "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": " of them for "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nIs that OK?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I can't buy that from you."
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      14,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Would you mind unequipping that first?"
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_33",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "I can offer "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". Is that OK?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_34",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "All of them? OK!\nIt'll be "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees "
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "for "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": " of them."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_35",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "OK. I'll buy "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": " of them for\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_50",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      6
+     ]
+    }
+   },
+   {
+    "text": "That'll be "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". Is that OK?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_51",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      6
+     ]
+    }
+   },
+   {
+    "text": "How many do you want?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5507,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_52",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "It'll be "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " for "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": " of those.\nDoes that work?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_53",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh, you changed your mind?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_54",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You don't have enough rupees!\nI can't just give them away for free,\nyou know..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_55",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      9,
+      6
+     ]
+    }
+   },
+   {
+    "text": "It looks like your pouch is full to\nbursting...\n\nIf you can't carry them on your head or\ngrow them on your back, you'll just have\nto make space in your inventory."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Com_Talk_56",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "That'll be "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", please!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "MissingItems_Before_PumpkinQuest",
+  "contents": [
+   {
+    "text": "I'm sorry, usually we have a stock of\nfresh Pumpkins but recently my sister\nhas been having some pest issues.\nYou can find her behind this shop.\n\n\nHowever, if it's not Pumpkins you're\nlooking for we do have Cocoa and our\nwell known Goat Cheese. "
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Near00",
+  "contents": [
+   {
+    "text": "Welcome to my shop!"
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ }
+]

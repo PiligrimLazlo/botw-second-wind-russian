@@ -1,0 +1,1088 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "A mask of..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "  particular quality has led\nme to this place. Perhaps you can be of\nassistance? I will pay you handsomely,\nho, ho, ho!"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You look skeptical. I am very\ntrustworthy."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " My masks bring nothing but\nhappiness to people, I promise. You want\nto be happy too, right?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "Excellent. The mask you are searching\nfor has distinctive markings and glowing\neyes. Most are frightened by it... Even\nsome monsters will hesitate in its\nprescence. Bring it back to me, I will\ngive you something nice."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Wait... You say you already have it?!\nLet me see it now!"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Ah... A fake. A very convincing replica,\nbut a fake nonetheless. It seems that\nmy search continues."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I can understand how a novice such as\nyourself would make this mistake. As a\nshow of good faith, I will still reward\nyou for your efforts. Here, take these."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk08b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "These are Happiness Tokens. You can\nexchange them for masks in my shop.\nPlease spend them how you see fit."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      9,
+      8
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk08c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Rupees? Ho, ho, ho, yes of course! I\nalso accept rupees as payment for more\ntokens, do not worry."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Would you like to view my items now?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      2
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Welcome back! You have my mask, then?\nOf course, why else would you return if\nyou did not! Quickly, show me the mask!"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "Talk11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Don't tell me... you haven't found it\nyet? Why are you still here?! Do not\ndelay! There are lives at stake!"
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Mask.msbt",
+  "label": "TalkClose",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Very well. Until we meet again."
+   }
+  ],
+  "attributes": "Npc_Mask",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OasisMilk_E.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Sure."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OasisMilk_E.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "Maybe later."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OasisMilk_E.msbt",
+  "label": "Drink00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      25
+     ]
+    }
+   },
+   {
+    "text": "Actually... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "considering all you've done\nfor us, perhaps I could sell you one of\nmy drinks.\nDon't tell anyone though, Teake would\nhave my behind if she thought I sold a\ndrink to a little Hylian vai..."
+   }
+  ],
+  "attributes": "Npc_OasisMilk_E",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OasisMilk_E.msbt",
+  "label": "Drink00-1",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      25
+     ]
+    }
+   },
+   {
+    "text": "So, want a taste? It's only 30 rupees?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      4,
+      5
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OasisMilk_E",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OasisMilk_E.msbt",
+  "label": "Drink01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      25
+     ]
+    }
+   },
+   {
+    "text": "Vasaaq, little Hylian vai. Come to buy\na drink, it's only 30 rupees for you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      4,
+      5
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OasisMilk_E",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OasisMilk_E.msbt",
+  "label": "Drink02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Slow down there, vai. Don't you think\nthat's enough for today? I'll still\nbe here tomorrow if you're thirsty."
+   }
+  ],
+  "attributes": "Npc_OasisMilk_E",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OasisMilk_E.msbt",
+  "label": "Drink03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Haha no worries, come back any time\nwhen you're ready."
+   }
+  ],
+  "attributes": "Npc_OasisMilk_E",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OasisMilk_E.msbt",
+  "label": "Drink04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "I may be selling you one of my drinks\nbut I don't run a charity. Come back\nwhen you have enough rupees."
+   }
+  ],
+  "attributes": "Npc_OasisMilk_E",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OasisMilk_E.msbt",
+  "label": "Drink05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "It looks like you don't have enough\nspace there. Maybe don't try holding\non to so many meals?\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "Why does she have so many...?"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_OasisMilk_E",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "What?"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Bye."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Knight?"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Great grandfather?"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Count me in?"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "Sorry, but I’m not."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "I'm on it."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "No way."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0008",
+  "contents": [
+   {
+    "text": "I'm in."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "No."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0010",
+  "contents": [
+   {
+    "text": "I am."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0011",
+  "contents": [
+   {
+    "text": "I'm not."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0012",
+  "contents": [
+   {
+    "text": "Yep."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0013",
+  "contents": [
+   {
+    "text": "Can you tell me again?"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0014",
+  "contents": [
+   {
+    "text": "On it."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0015",
+  "contents": [
+   {
+    "text": "Resistance?"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0016",
+  "contents": [
+   {
+    "text": "Count me in."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0017",
+  "contents": [
+   {
+    "text": "I've met him."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0018",
+  "contents": [
+   {
+    "text": "He's almost ready."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0019",
+  "contents": [
+   {
+    "text": "Yep. He’s ready."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0020",
+  "contents": [
+   {
+    "text": "Helping others."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0021",
+  "contents": [
+   {
+    "text": "Protecting Hyrule."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0022",
+  "contents": [
+   {
+    "text": "I’m very bored."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0023",
+  "contents": [
+   {
+    "text": "What?"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0024",
+  "contents": [
+   {
+    "text": "Risho... taught me."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0025",
+  "contents": [
+   {
+    "text": "Not yet."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0026",
+  "contents": [
+   {
+    "text": "Let's do this."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0027",
+  "contents": [
+   {
+    "text": "Give me a minute."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0028",
+  "contents": [
+   {
+    "text": "We're a team."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "0029",
+  "contents": [
+   {
+    "text": "So, what's next?"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Near00",
+  "contents": [
+   {
+    "text": "I need more recruits..."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Near01",
+  "contents": [
+   {
+    "text": "This will be tough..."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh! Are you here to join the\nresistance?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "It’s probably a good thing that\nyou don’t know about it.\n\nI’ve heard what people say...\n\n\n\"Rakib needs to buy goats, not\nswords!\"\n\n\"Rakib has a pile of rubble, not\na fortress.\" Pah!\n\nMy great grandfather had a\nfortress, but it didn’t make\nhim a better knight than me."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk02a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "My name is Rakib. If you’ve been\ndown to "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Lurelin Village"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", you may\nhave met my mother, Pema.\nI lead the Hylian resistance\nagainst the Calamity. It’s not much\nof a resistance, to be honest.\nMorale is low. No one believes in\nthis cause but me.\n\nThis is a long shot, but are you\ninterested in joining the resistance?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      4,
+      5
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk02b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "That’s a story for another time."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Honestly, I’d like to take you\nby your word, but these are\ndangerous times.\nI think I have a way for you\nto prove yourself to me.\n\nHave you seen that furnace?\n\n\nThe source of its blue fire is\nover at the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Maritta Exchange\nRuins"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nNo one has bothered to light\nit in decades.\n\nThe task of lighting it is\ndifficult, but it will prove\nwhat you’re made of.\nAre you up for the task?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      7
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Great, let me know when you've\nlit the furnace!"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "That’s disappointing."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ }
+]

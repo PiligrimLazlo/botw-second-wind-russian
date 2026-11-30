@@ -1,0 +1,1684 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "TalkAfterSpawn_Buy_3rd_4_Open",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "text": "Do I smell... Moblin Guts?\nOh, it's you. What do you want?"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "0014",
+  "contents": [
+   {
+    "text": "Craft"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "0015",
+  "contents": [
+   {
+    "text": "Silver?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "0016",
+  "contents": [
+   {
+    "text": "Sell"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "0017",
+  "contents": [
+   {
+    "text": "No, that's it."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "0018",
+  "contents": [
+   {
+    "text": "Something else."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "5500",
+  "contents": [
+   {
+    "text": "OK."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "5501",
+  "contents": [
+   {
+    "text": "Never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "5502",
+  "contents": [
+   {
+    "text": "Buy."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "5503",
+  "contents": [
+   {
+    "text": "Never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "5507",
+  "contents": [
+   {
+    "text": "I'll take 'em all!"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "5508",
+  "contents": [
+   {
+    "text": "All of them."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Certainly."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " What would you like to sell?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_01",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "How about "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "? Is that OK?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Thank you."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " Do you have anything else\nto sell?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_02b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Understood."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " Would you like me to take\nanything else off your hands?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_02c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Thanks!"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_02d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      11
+     ]
+    }
+   },
+   {
+    "text": "Yes, OK then..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " Is there anything else\nyou would like to sell?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      12
+     ]
+    }
+   },
+   {
+    "text": "Oh, really? That's too bad."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "text": "I'll buy anything you want to sell."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_05b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "text": "What do you have for me?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_05c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Take your time."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_05d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "text": "What would you like to sell?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "text": "What would you like to buy?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      12
+     ]
+    }
+   },
+   {
+    "text": "I'm sorry..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " We're all sold out of that."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      16
+     ]
+    }
+   },
+   {
+    "text": "Oh..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " I'm sorry. It would seem you don't\nhave enough rupees..."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      16
+     ]
+    }
+   },
+   {
+    "text": "Oh..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " It looks like your inventory is full.\n\n\nYou can sell whatever you don't need,\nor you can throw some stuff away."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "\nPlease come back when you're ready."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_10",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "You want to buy this, then?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      11
+     ]
+    }
+   },
+   {
+    "text": "Thank you for your business!"
+   }
+  ],
+  "attributes": "Npc_Zora002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_11b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Please come again!"
+   }
+  ],
+  "attributes": "Npc_Zora002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_11c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Thank you very much!"
+   }
+  ],
+  "attributes": "Npc_Zora002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_11d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Thanks for your business!"
+   }
+  ],
+  "attributes": "Npc_Zora002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      4
+     ]
+    }
+   },
+   {
+    "text": "We have a fine selection of items here,\nso please take your time looking around."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_13",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "You want to sell this, right? How many\ndo you want to sell?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5508,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_14",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "I'd say "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": " amounts to"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "..."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      16
+     ]
+    }
+   },
+   {
+    "text": "My sincerest apologies..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\nI cannot buy that from you."
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      16
+     ]
+    }
+   },
+   {
+    "text": "I'm so sorry..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "but could you possibly\nremove that article of clothing before\nyou try to sell it to me?"
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_31",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "How many?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5507,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_33",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "Just one, right?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "\nHow about "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_34",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "All of them? That will be "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_35",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "text": "All of them?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " That will be "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_50",
+  "contents": [
+   {
+    "text": "That comes to "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". Is that\nacceptable?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_51",
+  "contents": [
+   {
+    "text": "How many do you need?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5507,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_52",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I think "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": " will come to "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_53",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Oh, did you change your mind?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_54",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      16
+     ]
+    }
+   },
+   {
+    "text": "I'm so sorry..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " I must inform you that\nyou don't have enough rupees."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_55",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      16
+     ]
+    }
+   },
+   {
+    "text": "Your pouch is full..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " If there's anything\nyou don't need, I'd be happy to take it\noff your hands."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "Com_Talk_56",
+  "contents": [
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "raw",
+     "four": {
+      "three": {
+       "field_1": 0
+      }
+     }
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "Just one, right?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " If so, that will\nbe "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk24",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      5,
+      16
+     ]
+    }
+   },
+   {
+    "text": "You are here...\n\n\nWhat do you need?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      8,
+      9,
+      18,
+      10
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "changed",
+  "vanilla_contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      5,
+      16
+     ]
+    }
+   },
+   {
+    "text": "You are here...\n\n\nWhat do you need?"
+   },
+   {
+    "control": {
+     "kind": "raw",
+     "one": {
+      "eight": {
+       "unknown_1": [],
+       "field_1": [
+        8,
+        40,
+        78,
+        112,
+        99,
+        95,
+        90,
+        111,
+        114,
+        97,
+        48,
+        51,
+        51,
+        95,
+        83,
+        112,
+        101,
+        97,
+        114,
+        48,
+        53,
+        48,
+        9,
+        40,
+        78,
+        112,
+        99,
+        95,
+        90,
+        111,
+        114,
+        97,
+        48,
+        51,
+        51,
+        95,
+        83,
+        112,
+        101,
+        97,
+        114,
+        48,
+        52,
+        57,
+        65535,
+        0,
+        10
+       ],
+       "field_2": [
+        0,
+        0,
+        0,
+        3
+       ]
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk34",
+  "contents": [
+   {
+    "text": "Is there anything else you need from\nme today?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      14,
+      16,
+      15,
+      17
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk35",
+  "contents": [
+   {
+    "text": "What do you need?"
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk36",
+  "contents": [
+   {
+    "text": "If you wish to know why the weapons\nI craft are so finely crafted yet\ndurable then "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Silver"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " is your answer.\nWe Zora specialise in the use of\nSilversmithing. We've been doing it\nfor thousands of years.\nBut... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " back in the ages of old, when\none of our own was marked a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Sage"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". We\nguarded a divine gem marked with Gold.\nI suppose that's why it's called\nthe Golden Age.\n\nAnyway, enough about old tales from\nthe past. Is there anything I can\nhelp you with?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      14,
+      16,
+      17
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk37",
+  "contents": [
+   {
+    "text": "Right. I'll return to my work."
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk38",
+  "contents": [
+   {
+    "text": "Are you sure you want this?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      7
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk39",
+  "contents": [
+   {
+    "text": "Very well, anything else?"
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk40",
+  "contents": [
+   {
+    "text": "Wise choice. May it serve you well."
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk41",
+  "contents": [
+   {
+    "text": "You lack the required materials."
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk42",
+  "contents": [
+   {
+    "text": "You haven't got enough funds."
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk43",
+  "contents": [
+   {
+    "text": "You have no space for this item."
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk44",
+  "contents": [
+   {
+    "text": "To help you with your journey I will\nextend my blacksmithing services to you.\n\nDo keep in mind I cannot help\nyou without the correct materials or\nrupees. Smithing is expensive."
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ }
+]

@@ -1,0 +1,1235 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Zora033.msbt",
+  "label": "talk45",
+  "contents": [
+   {
+    "text": "Ahh, you want me to craft\nsomething for you."
+   }
+  ],
+  "attributes": "Npc_Zora033",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "label": "0010",
+  "contents": [
+   {
+    "text": "Crafting?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "label": "Talk_01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "A lot happened, but... We are truly\nindebted to you.\n\nThe "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Champion's arms"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " are treasures of\nthe Gerudo, much like the Thunder Helm.\n\nIf anything happens to them, you must\nlet me know immediately."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      10,
+      7
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_oasis007",
+  "status": "changed",
+  "vanilla_contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "A lot happened, but... We are truly\nindebted to you.\n\nThe "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Champion's arms"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " are treasures of\nthe Gerudo, much like the Thunder Helm.\n\nIf anything happens to them, you must\nlet me know immediately."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      7
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ]
+ },
+ {
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "label": "Talk_51",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      7
+     ]
+    }
+   },
+   {
+    "text": "Ahh, it is my skills as a blacksmith\nthat you require. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "But even if you are\na hero you'll still need to pay..."
+   }
+  ],
+  "attributes": "Npc_oasis007",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "label": "Talk_52",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      7
+     ]
+    }
+   },
+   {
+    "text": "So, what do you need?"
+   }
+  ],
+  "attributes": "Npc_oasis007",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "label": "Talk_53",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      7
+     ]
+    }
+   },
+   {
+    "text": "Do you need anything else?"
+   }
+  ],
+  "attributes": "Npc_oasis007",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "label": "Talk_54",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      7
+     ]
+    }
+   },
+   {
+    "text": "Ahh, you want a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 11,
+     "name": "Shop_SelectItemName"
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   }
+  ],
+  "attributes": "Npc_oasis007",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "label": "Talk_55",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      7
+     ]
+    }
+   },
+   {
+    "text": "You don't have the necessary materials\nto make this. If you can't provide the\nproper materials I cannot help you."
+   }
+  ],
+  "attributes": "Npc_oasis007",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "label": "Talk_56",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      11,
+      0
+     ]
+    }
+   },
+   {
+    "text": "That costs more than you have. We may\nbe indebted to you but these things\ncost money you know?"
+   }
+  ],
+  "attributes": "Npc_oasis007",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "label": "Talk_57",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      7
+     ]
+    }
+   },
+   {
+    "text": "You're done? Fine."
+   }
+  ],
+  "attributes": "Npc_oasis007",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "label": "Talk_58",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      11,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hey now, even if I make this for you\nthere's nothing I can do if you don't\nhave any space for it..."
+   }
+  ],
+  "attributes": "Npc_oasis007",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_oasis007.msbt",
+  "label": "Talk_59",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      7
+     ]
+    }
+   },
+   {
+    "text": "You better wield this "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 11,
+     "name": "Shop_SelectItemName"
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "\nlike a proud voe."
+   }
+  ],
+  "attributes": "Npc_oasis007",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Don't read."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Next page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Previous page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Stop reading."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "First page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "Last page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "Diary_00",
+  "contents": [
+   {
+    "text": "Was this book always here?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5,
+      6,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "NPC_GodVoice",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "Diary_01",
+  "contents": [
+   {
+    "text": "\"If you are reading this I must have\nmet with a terrible fate!\n\nWell... I probably just bit the dust.\n\n\nAs I get on in years, I find I'm\nfeeling the need to share a few\nsecrets from my adventuring days.\nSome time ago, I found four masks\nburied behind the old windmill.\n\nThe stories of one of our ancestors\nbeing a hero seem to have been true.\n\nFinding those masks sparked\na grand desire to see the world.\n\nI had to visit the places populated\nby those portrayed by the masks.\n\nI left the masks on my journey as a\nreminder to one day revisit those locations.\n\nBut that day never came."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Ranch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "Diary_02",
+  "contents": [
+   {
+    "text": "The first, made in the form of a strange\nwooden creature, "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "was left in the middle of\na maze-like forest overlooking the world"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Ranch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "Diary_03",
+  "contents": [
+   {
+    "text": "The second was a Goron, "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "buried behind rocks\natop an important-looking house"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Ranch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "Diary_04",
+  "contents": [
+   {
+    "text": "The third was a funny-looking Zora Mask.\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "It was submerged in a lake named after a\nlegendary musician"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Ranch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "Diary_05",
+  "contents": [
+   {
+    "text": "The final mask bore a strange Sheikah\nsymbol. "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "It sits above the path to the\ngraveyard watching with a keen eye"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Ranch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Ranch.msbt",
+  "label": "Diary_06",
+  "contents": [
+   {
+    "text": "\"SW\" is all that's written on the\nlast page. What could it mean?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Ranch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Don't read."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Next page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Previous page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Stop reading."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "First page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "Last page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "Read"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "Diary_00",
+  "contents": [
+   {
+    "text": "This book does not look well maintained..."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      7,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "NPC_GodVoice",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "Diary_01",
+  "contents": [
+   {
+    "text": "I wasn’t granted a fort, no territory\nto call my own. I hadn’t been granted\nthe same as those nobles.\nBut that would not stop me.\n\n\nI built my own, despite the cries of\nignorance from the Hateno peasants.\n\nWithin the Rozudo mountains, my Keep\nstands tall yet.\n\nHere I could train my own knights and\nprotect the mine I found.\n\nNobody can tell me otherwise not even\nthe King of Hyrule himself!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_01",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "Diary_02",
+  "contents": [
+   {
+    "text": "In the mid of night my wife has left.\n\n\nShe has taken our child and ran \naway, I will not let this betrayal\ngo unpunished!\nProblems have however arisen, I have no\nidea of what her destination is.\n\nAnd I have received a summons from the\nking which leaves me unable to pursue\nher at this moment.\nMy attention must focus on the matter\nat hand.\n\nThe old King must have finally recognized\nmy value, and is preparing to make me,\nnobility at last."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_01",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "Diary_03",
+  "contents": [
+   {
+    "text": "The King admonished me!? How dare that\nfoolish oaf of a man do something so\npreposterous! What does he know anyway?\nA man that cannot save his wife from\nassassins is not fit to be called a\nman let alone a king!\nHe said that the next time I acted in\na way that didn't befit nobility he'd\nstrip me of my title.\nI'd spit on his throne if I could!\n\n\nThe only good thing to come of that visit\nwas seeing the anguish on his face when\nquestioned about his daughter."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_01",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "Diary_04",
+  "contents": [
+   {
+    "text": "Once more I have been summoned to Hyrule\nCastle.\n\nIn the morning I am to take my troops and\nmarch in preparation for a battle against\nthe Calamity.\nHonestly, is the Calamity even that\ndangerous?\n\nI have bigger issues right now, my mine\nhas flooded, and there have been\nsightings of Octoroks around my Keep.\nI've also learned that my wife fled to a\ncoastal village, that foolish traitor...\nHer attempt to hide from me has failed.\nIt is only a shame, that I must attend to\nthis silly nonsense before that.  "
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_01",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_01.msbt",
+  "label": "Diary_05",
+  "contents": [
+   {
+    "text": "I survived...\n\n\nUnlike the royal family, whom I suspect\nhave perished.\n\nI took my able knights, those who’ve\nforever remained in my retinue and fled,\nback to my Keep, Rozudo Keep.\nI am not ashamed of what I’ve done.\n\n\nThose fools got what they deserved,\nwaiting on a witless princess to claim\nsome make-believe power for her own.\nYet I hear whispers of betrayal.\nThey call me spineless for fleeing\nat that time.\nI doubt they understand, how I saved\ntheir very lives!\n\nWhat makes matters worse are these\ndirty peasants... asking for shelter\nwithin my Keep!\nDo they think I would pity them now?\nafter they all looked down on me?\n\nI told my guards to attack anyone that\ndare get too close to my Keep, that\nshould keep things safe for now...\nI will rise from the fall of the\nfoolish king.\n\nI will raise a castle grander than his.\n\n\nI will succeed, no matter the cost..."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_01",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Don't read."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Next page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Previous page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Stop reading."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "First page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "Last page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "Read"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "Diary_00",
+  "contents": [
+   {
+    "text": "The pages of this book are covered in a\nthick layer of dust..."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      7,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "NPC_GodVoice",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "Diary_01",
+  "contents": [
+   {
+    "text": "When my Lord announced the construction of\na large structure in the Ruzodo mountains\nI was surprised.\nIt was so close to Fort Hateno and many of\nthe nearby villagers seemed to protest all\nthe extra work that would be assigned to them.\nHowever, I must remain vigilant against such\nthings my lord surely knows what he is doing\nand I can’t afford to doubt him now."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_02",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "Diary_02",
+  "contents": [
+   {
+    "text": "It seems my responsibilities around this place\nare increasing every day.\n\nI started out as a simply stablehand, cleaning\nafter the Horses and now I’m managing all the\nbooks in the library and food.\nSurely my lord must trust me to assign all\nthese tasks to me. What puzzles me is why\nthe knights look at me with such pitying eyes.\nPerhaps they envy the trust my lord\nplaces in me?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_02",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "Diary_03",
+  "contents": [
+   {
+    "text": "Today my lord shouted at me. Whilst cleaning\nI discovered a secret room filled with boxes\nof supplies and expensive goods.\nI was reprimanded for going there and told\nnever to speak of what I had found.\n\nI apologized and was thankful to have got\noff with only a half-month loss of pay."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_02",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "Diary_04",
+  "contents": [
+   {
+    "text": "As I helped the cooks with one of my lord's\nmeals I contemplated the purpose for that\nsecret room.\nThe only conclusion that I can come to is\nthat this fort and all the supplies were made\nin preparation for something important.\nMy lord seemed full of pride as he talked\nabout how he had sent his wife and newborn\nchild away on a trip to the Akkala region.\nSurely there is no man as generous as my lord."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_02",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "Diary_05",
+  "contents": [
+   {
+    "text": "I was recently assigned to the mines\nunderneath the keep. I was tasked with\norganizing all the collected materials.\nMy lord has started worrying about this\nplace a lot more as of late.\n\nIn order to relieve him of his worries\nI’ve been working extra hard!\n\nEverything would have been fine if it\nweren’t for the flood.\n\nWhen my lord first learned of it he was\nenraged.\n\nA humble servant like myself cannot fathom\nhow crucial this place was to his plans."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_02",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "Diary_06",
+  "contents": [
+   {
+    "text": "My lord went off towards Hyrule Castle.\n\n\nBefore leaving he told us that a calamity\nwas approaching and he has been requested\nto help defend the Kingdom as a champion.\nI have faith in my lord but I can’t help\nbut wonder if his family is safe, it has\nbeen quite some time since we last saw them."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_02",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "Diary_07",
+  "contents": [
+   {
+    "text": "Looking back on it all cannot believe I was\nled astray. My Lord- no Lord Kato finally\nrevealed his true colours.\nAt first I was surprised to see him return\nto the Keep so quickly.\n\nI then realised that he had abandoned the\nroyal family in their time of need. Does\nthis mean we’re all considered traitors?\nI pray that we are spared for his deeds."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_02",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "Diary_08",
+  "contents": [
+   {
+    "text": "The guards ended up revolting.\n\n\nVillagers fleeing the calamity pleaded to\nbe let into the Keep but Lord Kato refused.\n\nI overheard him telling the guards to send\nthem away, hoping they would placate the\nhordes of monsters.\nThat night I think the guards chased the\nlord away, I’ve never seen someone fear\nfor their life as he did."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_02",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_Rozudo_02.msbt",
+  "label": "Diary_09",
+  "contents": [
+   {
+    "text": "With Kato gone my work has only increased.\n\n\nTaking care of all the refugees is hard\nwork. A month has passed since then and\nwe’ve not seen any sign of help.\nLast night the tower which led to the\nmines was destroyed by a powerful beam\nof light.\nToday many complained about a squeaking\nsound that could be heard from the chasm\ncreated by the ruins.\nTomorrow I plan on exploring with a few\nknights in the hopes of easing everyone's\nworries."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Obj_Diary_Rozudo_02",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Don't read."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Next page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Previous page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Stop reading."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Obj_Diary_SWThief.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "First page."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ }
+]

@@ -1,0 +1,1231 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Hmm..."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "I am."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "I'm not."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "I have."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "I haven't."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "I can do that."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "No. Bye."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "She loved it!"
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "0008",
+  "contents": [
+   {
+    "text": "Uh..."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "She hated it."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Near00",
+  "contents": [
+   {
+    "text": "Magda..."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Hmm..."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 0
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You seem to be well travelled."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      1,
+      2
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk02a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I thought as much."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk02b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "Then how did you even get here?"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "text": "\n\n\nNevermind, I guess it doesn't\nmatter how you got here..."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "By any chance have you ever met\nsomeone named "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Magda"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk04a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "A couple of years ago she headed\nout for "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Hateno Village"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " to be a\nflorist. Big dreams, our Magda.\nI’d like to know if she made it\nthere. You should bring her\nsomething if you find her.\nOh! Like a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Silent Princess"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "! Could\nyou bring her a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Silent Princess"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?\nMake sure she knows it’s from me."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5,
+      6
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk04b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Perfect! A couple of years ago she\nheaded for "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Hateno Village"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " to be a\nflorist. Big dreams, our Magda.\nI want her to know I'm still here\nwaiting for her return. I should\nprobably give her something.\nOh! Like a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Silent Princess"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "! Could\nyou bring her a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Silent Princess"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?\nMake sure she knows it’s from me."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5,
+      6
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Great! Oh... I didn’t even tell\nyou my name. It’s Linus.\n\nIf she doesn’t remember me, tell\nher I was the one who fell down\nthe well!"
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk05b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh, you have no space for one.\n\n\nI guess you can always find one\nsomewhere. Just be sure to give\nit to Magda.\nIf she doesn’t remember me, tell\nher I was the one who fell down\nthe well! "
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh... well let me know if you're\nwilling to help me out."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh hey! Did you come back to help\nout?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5,
+      6
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Great! Once again, just deliver a\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Silent Princess"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " to Magda and make\nsure she knows it’s from me."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I'm a bit busy right now but don't\nforget to find Magda and deliver a\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Silent Princess"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " on my behalf!"
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You’re back! What did she think?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      7,
+      8
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I knew she would! Thank you so\nmuch for your help.\n\nHere’s your reward."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "What?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 9
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh. I suppose I didn’t know her\nas well as I thought I did. Here’s\nyour reward."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "Talk14",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I wonder if Magda will ever return\nwhen the roads are safer..."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard006.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Why?"
+   }
+  ],
+  "attributes": "Npc_OrdonGuard007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Okay."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Welcome to "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Ordon Village"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". If I\nwere you I wouldn't stay long."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "Talk00a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "We've been attacked relentlessly by\nmonsters. Who knows when the next\nattack will be."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "Talk00b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Good, stay safe then."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You're the new kid right? Try to\nstay out of trouble, wouldn't\nwant to have to bail you out..."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You're not bad kid, things are\nlooking safer with you around."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard007.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard008.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Hey! If you have some time go and\nsee my sister "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Carolee"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". She needs a\nhand with something.\nI'd go but I need to stay here.\n\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "Plus I'm not good with Yuu..."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_OrdonGuard008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard008.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Looking for Yuu? That one is a \ntroublemaker. I'm sure you'll\nfind him somewhere.\nI'd help out but I'm better off\nkeeping an eye on things here."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard008.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "The truth is I'm bad with goats\nbut Rakib thought staying here\nwould help my confidence.\nI don't think it's working..."
+   }
+  ],
+  "attributes": "Npc_OrdonGuard008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard008.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard008.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard008.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard008.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_OrdonGuard008.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_PotionMaster.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "What have you got?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_PotionMaster.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Look what I've got."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_PotionMaster.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Good-bye."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_PotionMaster.msbt",
+  "label": "5500",
+  "contents": [
+   {
+    "text": "OK."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_PotionMaster.msbt",
+  "label": "5501",
+  "contents": [
+   {
+    "text": "Never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_PotionMaster.msbt",
+  "label": "5502",
+  "contents": [
+   {
+    "text": "I'll buy."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ }
+]

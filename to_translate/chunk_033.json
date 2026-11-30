@@ -1,0 +1,1625 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I should’ve known."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Have you changed your mind?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      8,
+      9
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Are you up to the challenge now?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      10,
+      11
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Great! Do you remember what I\nwanted you to do?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      12,
+      13
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "The source of the furnace’s\nflame is over at the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Maritta Exchange\nRuins"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nI’d like for you to use that\nflame to light "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Ordon Tech Lab’s"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "\nfurnace. Good luck!"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "The source of the furnace’s\nflame is over at the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Maritta Exchange\nRuins"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nI’d like for you to use that\nflame to light "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Ordon Tech Lab’s"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "\nfurnace. Good luck!"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk11b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Did you forget what I asked you\nto do already?\n\nThe source of the furnace’s\nflame is over at the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Maritta Exchange\nRuins"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nI’d like for you to use that\nflame to light "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Ordon Tech Lab’s"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "\nfurnace. Good luck!"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Whoa, get over here!"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I saw that you lit the furnace.\nI’m impressed.\n\nWhile you were gone, I had\nanother idea of a way that you\ncould help.\nFor some reason, "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Beza"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", the\nblacksmith, hasn’t delivered\nany of the weapons that we need.\nI’m starting to get worried.\nCould you check up on him for me?\n\nI would do it myself, but someone\nneeds to hold down the fort."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 14
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk13b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I saw that you lit the furnace.\nI’m impressed.\n\nWhile you were gone, I had\nanother idea of a way that you\ncould help.\nFor some reason, "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Beza"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", the\nblacksmith, hasn’t delivered\nany of the weapons that we need.\nI’m starting to get worried.\nCould you check up on him for me?\n\nI would do it myself, but someone\nneeds to hold down the fort."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 17
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk13c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I saw that you lit the furnace.\nI’m impressed.\n\nWhile you were gone, I had\nanother idea of a way that you\ncould help.\nFor some reason, "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Beza"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", the\nblacksmith, hasn’t delivered\nany of the weapons that we need.\nI’m starting to get worried.\nCould you check up on him for me?\n\nI would do it myself, but someone\nneeds to hold down the fort."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 18
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk13z",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Great! Come back when you have\nfigured out what's holding up\nhis deliveries."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk14",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hey there! Thanks for lighting\nthat. This place gets cold in\nthe winter.\nThe Ordon Tech Lab is a little\nshabby, but true resistances\ndon’t need heating.\n...Or walls, I suppose."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 15
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh right, I should probably\nintroduce myself.\n\nI’m Rakib. I lead Ordon’s defense\nagainst the hordes that have been\nravaging Hyrule.\nYou may have met my mother, Pema.\nShe lives down in Lurelin Village.\n\nIf you’re ever there, you should\ntell her that I’m alive and that\nthe resistance is thriving.\n...Oh, who am I kidding?\n\n\nThe resistance is in shambles.\nI’m the only one with any faith\nleft in it.\nUnless... Will you join the fight?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 16
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "If you want to help, you should\ngo see "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Beza"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". He’s our local\nblacksmith.\nHe promised weapons in return\nfor me cleaning his forge, but\nhe still hasn’t delivered them.\nWould you check on him?\n\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "I think he may be avoiding me."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 14
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk16b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "If you want to help, you should\ngo see "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Beza"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". He’s our local\nblacksmith.\nHe promised weapons in return\nfor me cleaning his forge, but\nhe still hasn’t delivered them.\nWould you check on him?\n\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "I think he may be avoiding me."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 17
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk16c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "If you want to help, you should\ngo see "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Beza"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". He’s our local\nblacksmith.\nHe promised weapons in return\nfor me cleaning his forge, but\nhe still hasn’t delivered them.\nWould you check on him?\n\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "I think he may be avoiding me."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 18
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk17",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh, he's troubled by something\nelse? Help him and come back\nwhen he's ready."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk18",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Did you speak to Beza?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 9
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk18a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Come back when you have."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk18b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Did you speak to Beza?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 19
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk19",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Fantastic!\n\n\nYou’ve really impressed me.\nWhat makes you so passionate\nabout the cause?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      20,
+      21,
+      22
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk19a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh. You’ve already spoken to him?\n\n\nWow. You’ve really showed me how\nmuch you care about the folks\nhere in Ordon.\nWhat makes you so passionate\nabout the cause?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      20,
+      21,
+      22
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk20",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "I like this guy."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk21",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I appreciate your honesty. I\nshould try to be honest, too.\n\nI descend from a lord who lived\nin the west. He was a pathetic,\nspineless man.\nWhen the Calamity began, he fled\ninto the night rather than face\nhis destiny and defend our people.\nOur family is disgraced. Hylia\nhas turned her back on us. My\nancestor’s failure belongs to me.\nI want to be better than that.\nAnd I know now that you do, too.\nI know I’ve already asked for a\nlot, but I have one last request\nto make of you..."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk22",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Do you know anything about\nhand-to-hand combat?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      9,
+      23
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk22a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Do you know anything about\nhand-to-hand combat?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 24
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk23",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Risho"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " is the local martial\nartist. I think he could get\nyou filled in.\nGo speak with him. Come back\nwhen you’ve learned what you can."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk24",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "That’s great! You just keep\nsurprising me. I think that you\nshould be good to-"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk25",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Did you speak with Risho?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 24
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk25b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Did you speak with Risho?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 25
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk26",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Ahh..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " yes I understand. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "He\ndid the same to me, didn't\nsee it coming either.\nAnyway, I think you should be good to-"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk27",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Let me know when you have."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk28",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "No! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "We were supposed to have\ntime! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "It wasn’t supposed to\nhappen this fast!\nOkay. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "Stay calm. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "We can handle\nthis.\n\nWe can protect the village.\n\n\nThe monsters’ onslaught is only\nbeginning. Meet me by the gates\nas soon as you’re ready.\nBe prepared for the worst."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk29",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Well, the cavalry’s not coming.\n\n\nI told the others to remain at\ntheir posts so it’s just you\nand me. Are you ready?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      26,
+      27
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk30",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Don't stray too far from the\nbattlefield. I'll call you back\nif you go to far.\nHere we go..."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk31",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Let me know when you’re ready."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk32",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Regroup! Another wave is coming!"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk33",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      17,
+      10
+     ]
+    }
+   },
+   {
+    "text": "There's one last wave, regroup!"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk34",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      17,
+      10
+     ]
+    }
+   },
+   {
+    "text": "Great job! Link, come back."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk35",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      17,
+      10
+     ]
+    }
+   },
+   {
+    "text": "Link, you were amazing out there!\nFor a while I thought we wouldn't\npull through but you proved me\nwrong. I owe you so much."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 28
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk36",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      17,
+      10
+     ]
+    }
+   },
+   {
+    "text": "Team? Yeah... I like the sound of that.\n\n\nI need to double my efforts if I\nwant to reach your level. But for\nnow this is our victory!"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 29
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk37",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      17,
+      10
+     ]
+    }
+   },
+   {
+    "text": "Haha, still looking for more?\n\n\nPeace is what we strive for, but\nuntil this town is truly safe we\njust need to do our best.\nI'll head back to the base, but\nLink... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "thank you."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk38",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Focus on the battle!"
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "Talk39",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Thanks again for helping with that\nbattle. Come back to visit soon."
+   }
+  ],
+  "attributes": "Npc_Ordon001",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon001.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Me?"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Bye."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "...No?"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Do you need help?"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Bummer."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "Not yet."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "I found Yuu."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "I caught the goat."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0008",
+  "contents": [
+   {
+    "text": "Yep."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "Reward please?"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ }
+]

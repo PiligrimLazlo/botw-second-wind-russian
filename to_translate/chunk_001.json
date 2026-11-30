@@ -1,0 +1,602 @@
+[
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_235_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Bokoblin headgear. It's\nalmost charming in a cute, monstrous kind of\nway... A Great Fairy has increased its defense\nby one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_235_Head_Name",
+  "contents": [
+   {
+    "text": "Bokoblin Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_236_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Bokoblin headgear. It's\nalmost charming in a cute, monstrous kind of\nway... A Great Fairy has increased its defense\nby two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_236_Head_Name",
+  "contents": [
+   {
+    "text": "Bokoblin Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_237_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Bokoblin headgear. It's\nalmost charming in a cute, monstrous kind of\nway... A Great Fairy has increased its defense\nby three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_237_Head_Name",
+  "contents": [
+   {
+    "text": "Bokoblin Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_238_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Bokoblin headgear. It's\nalmost charming in a cute, monstrous kind of\nway... A Great Fairy has increased its defense\nto its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_238_Head_Name",
+  "contents": [
+   {
+    "text": "Bokoblin Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_247_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Moblin headgear. It's\ndesigned to replicate the Moblin's distinct\nlong nose and large horn. A Great Fairy has\nincreased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_247_Head_Name",
+  "contents": [
+   {
+    "text": "Moblin Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_248_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Moblin headgear. It's\ndesigned to replicate the Moblin's distinct\nlong nose and large horn. A Great Fairy has\nincreased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_248_Head_Name",
+  "contents": [
+   {
+    "text": "Moblin Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_249_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Moblin headgear. It's\ndesigned to replicate the Moblin's distinct\nlong nose and large horn. A Great Fairy has\nincreased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_249_Head_Name",
+  "contents": [
+   {
+    "text": "Moblin Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_250_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Moblin headgear. It's\ndesigned to replicate the Moblin's distinct\nlong nose and large horn. A Great Fairy has\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_250_Head_Name",
+  "contents": [
+   {
+    "text": "Moblin Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_251_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask worn by Gerudo women. It protects\nthe skin from the harsh sun, but don't expect\nit to protect much in combat. A Great Fairy has\nincreased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_251_Head_Name",
+  "contents": [
+   {
+    "text": "Gerudo Veil"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_252_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask worn by Gerudo women. It protects\nthe skin from the harsh sun, but don't expect\nit to protect much in combat. A Great Fairy has\nincreased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_252_Head_Name",
+  "contents": [
+   {
+    "text": "Gerudo Veil"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_253_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask worn by Gerudo women. It protects\nthe skin from the harsh sun, but don't expect\nit to protect much in combat. A Great Fairy has\nincreased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_253_Head_Name",
+  "contents": [
+   {
+    "text": "Gerudo Veil"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_254_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask worn by Gerudo women. It protects\nthe skin from the harsh sun, but don't expect\nit to protect much in combat. A Great Fairy has\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_254_Head_Name",
+  "contents": [
+   {
+    "text": "Gerudo Veil"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_255_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Lizalfos headgear. It's\ndesigned to replicate the unique tongue and\nhorn of the Lizalfos. A Great Fairy\nhas increased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_255_Head_Name",
+  "contents": [
+   {
+    "text": "Lizalfos Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_256_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Lizalfos headgear. It's\ndesigned to replicate the unique tongue and\nhorn of the Lizalfos. A Great Fairy\nhas increased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_256_Head_Name",
+  "contents": [
+   {
+    "text": "Lizalfos Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_257_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Lizalfos headgear. It's\ndesigned to replicate the unique tongue and\nhorn of the Lizalfos. A Great Fairy\nhas increased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_257_Head_Name",
+  "contents": [
+   {
+    "text": "Lizalfos Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_258_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Lizalfos headgear. It's\ndesigned to replicate the unique tongue and\nhorn of the Lizalfos. A Great Fairy\nhas increased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_258_Head_Name",
+  "contents": [
+   {
+    "text": "Lizalfos Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_259_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Lynel headgear. It's so\nwell crafted, it can deceive a real Lynel.\nDon't linger too long. A Great Fairy has\nincreased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_259_Head_Name",
+  "contents": [
+   {
+    "text": "Lynel Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_260_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Lynel headgear. It's so\nwell crafted, it can deceive a real Lynel.\nDon't linger too long. A Great Fairy has\nincreased its defense by three levels.."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_260_Head_Name",
+  "contents": [
+   {
+    "text": "Lynel Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_261_Head_Desc",
+  "contents": [
+   {
+    "text": "Kilton's handmade Lynel headgear. It's so\nwell crafted, it can deceive a real Lynel.\nDon't linger too long. A Great Fairy has\nincreased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_261_Head_Name",
+  "contents": [
+   {
+    "text": "Lynel Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_267_Head_Desc",
+  "contents": [
+   {
+    "text": "This headgear is the product of Kilton's\nmonster research. The eyes glow an eerie red in\nthe dark. A Great Fairy has increased its\ndefense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_267_Head_Name",
+  "contents": [
+   {
+    "text": "Dark Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_268_Head_Desc",
+  "contents": [
+   {
+    "text": "This headgear is the product of Kilton's\nmonster research. The eyes glow an eerie red in\nthe dark. A Great Fairy has increased its\ndefense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_268_Head_Name",
+  "contents": [
+   {
+    "text": "Dark Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_269_Head_Desc",
+  "contents": [
+   {
+    "text": "This headgear is the product of Kilton's\nmonster research. The eyes glow an eerie red in\nthe dark. A Great Fairy has increased its\ndefense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_269_Head_Name",
+  "contents": [
+   {
+    "text": "Dark Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_270_Head_Desc",
+  "contents": [
+   {
+    "text": "This headgear is the product of Kilton's\nmonster research. The eyes glow an eerie red in\nthe dark. A Great Fairy has increased its\ndefense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_270_Head_Name",
+  "contents": [
+   {
+    "text": "Dark Hood"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_275_Head_Desc",
+  "contents": [
+   {
+    "text": "Myths tell of Phantoms that terrorized brave\nHeroes of the Great Sea. This helmet resembles\nthe kind these Phantoms donned. A Great Fairy\nhas increased its defense by one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_275_Head_Name",
+  "contents": [
+   {
+    "text": "Phantom Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_276_Head_Desc",
+  "contents": [
+   {
+    "text": "Myths tell of Phantoms that terrorized brave\nHeroes of the Great Sea. This helmet resembles\nthe kind these Phantoms donned. A Great Fairy\nhas increased its defense by two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_276_Head_Name",
+  "contents": [
+   {
+    "text": "Phantom Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_277_Head_Desc",
+  "contents": [
+   {
+    "text": "Myths tell of Phantoms that terrorized brave\nHeroes of the Great Sea. This helmet resembles\nthe kind these Phantoms donned. A Great Fairy\nhas increased its defense by three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_277_Head_Name",
+  "contents": [
+   {
+    "text": "Phantom Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_278_Head_Desc",
+  "contents": [
+   {
+    "text": "Myths tell of Phantoms that terrorized brave\nHeroes of the Great Sea. This helmet resembles\nthe kind these Phantoms donned. A Great Fairy\nhas increased its defense to its maximum level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_278_Head_Name",
+  "contents": [
+   {
+    "text": "Phantom Helmet"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_279_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask passed down from ancient times. Wearing\nit makes it harder for certain enemies to spot\nyou. A Great Fairy has increased its defense\nby one level."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_279_Head_Name",
+  "contents": [
+   {
+    "text": "Majora's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_280_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask passed down from ancient times. Wearing\nit makes it harder for certain enemies to spot\nyou. A Great Fairy has increased its defense\nby two levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_280_Head_Name",
+  "contents": [
+   {
+    "text": "Majora's Mask"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_281_Head_Desc",
+  "contents": [
+   {
+    "text": "A mask passed down from ancient times. Wearing\nit makes it harder for certain enemies to spot\nyou. A Great Fairy has increased its defense\nby three levels."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/ArmorHead.msbt",
+  "label": "Armor_281_Head_Name",
+  "contents": [
+   {
+    "text": "Majora's Mask"
+   }
+  ],
+  "status": "new"
+ }
+]

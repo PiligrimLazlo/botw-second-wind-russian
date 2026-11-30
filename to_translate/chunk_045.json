@@ -1,0 +1,1376 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Don't think you can deceive these old\neyes. I know a seasoned traveller when\nI see one. My son was just like you.\nHe would pretend he wasn't interested in\nexploring the world but it was the only\nthing he ever spoke to his friends about."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Anyway, I'm sure you didn't come here\nto listen to me prattle on about myself.\n\nYou may have seen them scattered about,\nbut all the spears, oars and shields\naround here were made with my hands.\nI'm the village blacksmith, even if Rozel\nrefuses to admit it...\n\nSo, is there anything I can do for you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Welcome back, what can I do for you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk04a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Is there anything else I can do for you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh, did you come here to see me? I'm\nflattered, but I think you'd do well\nfinding someone your own age.\n...\n\n\nOh... don't give me that look, I'm just\nteasing! Come back any time if you need\nanything or just want to see me."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk05a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Come back soon!"
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh, you wanted to know something about\nme? What can I tell you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh, you mean the Fishing Resort? Did\nyou know Chessica is my sister in-law?\n\nYep, I married her brother and we all\nhelped to manage the inn. He was a good\nman with a lot of spirit.\nAfter his passing, my son and I were all\nChess had. Though there's not much I can\ndo to help anymore...\nYou should stay when you can, I'm sure\nshe'd appreciate having a new guest."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk08a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Ahh... you're interested in learning more\nabout Rakib? It's nice to know the world\nstill has considerate men like you.\nThat boy was always trying too hard. At\nnight he used to sneak out and practice \nwith a wooden stick.\nAfter I told him about his grandfather he\ncouldn't take it anymore and left. I knew\nI shouldn't have told him about that man.\nIf you see my son on your journey do let\nhim know that his mother is thinking of him.\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "text": "That boy should write home more often..."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk08b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You met my Rakib? How is he?\nIs he well?\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "text": "I hope he hasn't gone and done\nsomething outrageous again..."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      10,
+      11
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk08c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You met my son in Ordon Village? He's\nalso protecting the town? That boy\nreally does take after his father...\nThank you, it means a lot to know he's\ndoing well."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk08c0",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Please take this as a token\nof my appreciation."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk08d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I usually make these for Kinov and Zuta\nbut I think they also make for a decent\ntravel snack."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk08e",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "That Rakib always has a habit of trying\nto do too much. He'd take on an army if\nhe could.\nIf you see him again don't let him do\nanything too dangerous. I know it's a\nlot to ask but I can't help it..."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      8
+     ]
+    }
+   },
+   {
+    "text": "Aren't I the popular one? It's not\noften I get asked about myself. As\nyou may suspect I wasn't born here.\nMy mother brought me here not too long\nafter I was born. My father was the\nlord of a keep in the Rozudo Mountains.\nOf course nobody lives there anymore,\nnot after the calamity..."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "Talk10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      8
+     ]
+    }
+   },
+   {
+    "text": "Anything else you want to know?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "TalkCrafting00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "What can I make for you?"
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "TalkCrafting01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Ahh, a "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 11,
+     "name": "Shop_SelectItemName"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "TalkCrafting02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Great choice, I'll do that right now."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "TalkCrafting03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "I made that just for you, so don't lose it!"
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "TalkCrafting04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Is there anything else you need?"
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "TalkCrafting05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "I'm afraid you are missing the materials\nto craft this."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "TalkCrafting06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "You'll need a bit more space for this."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_SouthernVillage017.msbt",
+  "label": "TalkCrafting07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Okay dear, that's fine."
+   }
+  ],
+  "attributes": "Npc_SouthernVillage017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Yes."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "No."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Confirm_1",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      11,
+      0
+     ]
+    }
+   },
+   {
+    "text": "This one's quite potent.\nAre you sure?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Confirm_2",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      11,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I'm pretty sure it's safe to drink.\nDo you want it?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Confirm_3",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      11,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Potion-making is more art\nthan science.\nWhat do you think?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Confirm_No",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      11
+     ]
+    }
+   },
+   {
+    "text": "Not that one? Hurry up and\nbuy something!"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Confirm_Yes_1",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "I hope there aren't any side effects!"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Confirm_Yes_2",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Bottoms up!\nEnjoy!"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Confirm_Yes_3",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Ignore the chunks.\n If you can."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Confirm_Yes_4",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Good luck. You'll need it."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Confirm_Yes_More",
+  "contents": [
+   {
+    "text": "You're tempted to buy more, aren't you?"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Exit_1",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh. You're not going to buy anything?!\nI should turn you into a hot-footed frog!\nAt least then I'd have a use for you."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Exit_1_Good",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Smart move, pretty boy. You wouldn't\nwant to be on my bad side."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Exit_2",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Not interested? How disappointing.\nWithout my potions, I foresee you'll\nmeet a swift demise."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Exit_2_Good",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Yes! Shiny rupees for me,\nand a monster soup for you."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Exit_3",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      4
+     ]
+    }
+   },
+   {
+    "text": "No deal? Unbelievable. I hope\nsomebody shoots YOU out of the sky."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Exit_3_Good",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Come back soon.\\nAfter a bath, preferably."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Exit_4",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Just here for the company? Come\ncloser and I'll give you a Keese."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_Exit_4_Good",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Don't be a stranger. I'm starting\nto hate you less."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_NoMaterials",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Missing an ingredient could have\ndisastrous results. I can't brew a\npotion without the right materials!"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_NoRupees",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      4
+     ]
+    }
+   },
+   {
+    "text": "How am I supposed to run a\nbusiness if my only customer\ncan't afford to pay?!"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Artifact_NoSpace",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      4
+     ]
+    }
+   },
+   {
+    "text": "How are you carrying that much stuff\nalready? Come back when your pockets\nare less full of junk."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Daytime_Reminder_Night",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      7
+     ]
+    }
+   },
+   {
+    "text": "My power grows under the stars...\nVisit me at night, if you want\na taste of my best work."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Gift_Today_1",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "I need someone to test this new potion.\nLet me know if you sprout a tail."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Gift_Today_2",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "I made this last night. It smells like\na Hinox, so I thought of you."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Gift_Today_3",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "Here's something special for my favorite\ncustomer. Please, don't choke on it."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Gift_Today_4",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      9
+     ]
+    }
+   },
+   {
+    "text": "This potion's started to go bad.\nWant to take it off my hands?"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Shot_Down",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      11
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 125
+    }
+   },
+   {
+    "text": "Ouch! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "text": "Alright!\nAlright! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "I'm coming\nback to the shop!"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "Shot_Down_1",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      11,
+      0
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 90
+    }
+   },
+   {
+    "text": "*How could he have known\nI was up here?*"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "TalkAfterSpawn",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      4
+     ]
+    }
+   },
+   {
+    "text": "You're the one who knocked\nme out of the sky? Hmph. I ought to\ncurse you for being so rude!\nYou could have really hurt me\nback there! Some 'hero' you are.\n"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "TalkAfterSpawn_Buy",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      11
+     ]
+    }
+   },
+   {
+    "text": "U-Unless you're a customer! In which\ncase, buy a potion already!\nThey're not poisonous, I swear."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "TalkAfterSpawn_Buy_2nd",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      11,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hyrule's full of monsters, so living here\nis great for potion making! But, nobody\never comes by the shop...\n"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "TalkAfterSpawn_Buy_2nd_Open",
+  "contents": [
+   {
+    "text": "And after I spent so long making\nthe shop look welcoming!"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "TalkAfterSpawn_Buy_3rd_1_Open",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "text": "Back for more potions?\nThey might taste terrible, but they work\nlike a charm!"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "TalkAfterSpawn_Buy_3rd_2_Open",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "text": "Sometimes the Bokoblins fall off the\nmountain and roll right into my cauldron...\nWhat can I get you?"
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Witch.msbt",
+  "label": "TalkAfterSpawn_Buy_3rd_3_Open",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "text": "Can't keep away? I'll brew you a\nlove potion if you give me a Keese, heehee."
+   }
+  ],
+  "attributes": "Npc_Witch",
+  "status": "new_file"
+ }
+]

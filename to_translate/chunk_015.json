@@ -1,0 +1,887 @@
+[
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_120_PictureBook",
+  "contents": [
+   {
+    "text": "This darkened sword emits a destructive \naura from the runes emblazoned upon it.\nThe Sheikah Slate should be able to read\nand reveal the secrets hidden within."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_121_Desc",
+  "contents": [
+   {
+    "text": "This blade is strengthend by elegant and\nsoothing runes that radiate with light.\nThe secrets enscribed can be obtained by\nusing the Sheikah Slate."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_121_Name",
+  "contents": [
+   {
+    "text": "Dawnblade"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_121_PictureBook",
+  "contents": [
+   {
+    "text": "This blade is strengthend by elegant and\nsoothing runes that radiate with light.\nThe secrets enscribed can be obtained by\nusing the Sheikah Slate."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_133_Desc",
+  "contents": [
+   {
+    "text": "An ancient weapon once wielded by fierce\nstal creatures. This blade possess a\nfearsome edge that many fear."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_133_Name",
+  "contents": [
+   {
+    "text": "Stal Chopper"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_133_PictureBook",
+  "contents": [
+   {
+    "text": "An ancient weapon once wielded by fierce\nStal creatures. This blade possess a\nfearsome edge that many fear."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_134_Desc",
+  "contents": [
+   {
+    "text": "An ancient weapon once wielded by fierce\nStal creatures. Despite being used for\nbattle it serves as a great axe."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_134_Name",
+  "contents": [
+   {
+    "text": "Stal Axe"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_134_PictureBook",
+  "contents": [
+   {
+    "text": "An ancient weapon once wielded by fierce\nstal creatures. Despite being used for\nbattle it serves as a great axe."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_150_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_150_Name",
+  "contents": [
+   {
+    "text": "Elemental Rod"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_150_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_160_Desc",
+  "contents": [
+   {
+    "text": "A short sword favored by the Sheikah spies. \nMastery of this weapon is the true \ntestament of a Sheikah's skill as a \ncovert operative."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_160_Name",
+  "contents": [
+   {
+    "text": "Faithful Kodachi"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_160_PictureBook",
+  "contents": [
+   {
+    "text": "A short sword favored by the Sheikah spies. \nMastery of this weapon is the true \ntestament of a Sheikah's skill as a \ncovert operative."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_161_Desc",
+  "contents": [
+   {
+    "text": "A short sword passed down within the head\nfamily of the Sheikah tribe. The chiefs of\nthe tribe have served for generations, and\nthis sword is a symbol of their loyalty."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_161_Name",
+  "contents": [
+   {
+    "text": "Devoted Kodachi"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_161_PictureBook",
+  "contents": [
+   {
+    "text": "A short sword passed down within the head \nfamily of the Sheikah tribe. The chiefs of the \ntribe have served the Hyrulean royal family \nfor generations, and this sword is a symbol \nof their loyalty and dedication."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_162_Desc",
+  "contents": [
+   {
+    "text": "A short sword favored by the Sheikah of \nKakariko Village. It is said that simply \ngripping the hilt brings one to a state of \nspiritual unity, allowing the holder to \nsense anyone who feels enmity toward them."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_162_Name",
+  "contents": [
+   {
+    "text": "Kakariko Kodachi"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_162_PictureBook",
+  "contents": [
+   {
+    "text": "A short sword favored by the Sheikah of \nKakariko Village. It is said that simply \ngripping the hilt brings one to a state of \nspiritual unity, allowing the holder to \nsense anyone who feels enmity toward them."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_163_Desc",
+  "contents": [
+   {
+    "text": "A wooden practice sword used by soldiers \nof the Hyrulean army. It has a decent \nweight to it."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_163_Name",
+  "contents": [
+   {
+    "text": "Training Sword"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_163_PictureBook",
+  "contents": [
+   {
+    "text": "A wooden practice sword used by soldiers \nof the Hyrulean army. It has a decent \nweight to it. Gripping it takes you back \nto your early days of training."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_101_Desc",
+  "contents": [
+   {
+    "text": "A spear used by guards from an ancient\ntribe. Its head can bash foes as easily\nas it pierces them."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_101_Name",
+  "contents": [
+   {
+    "text": "Barbarian Long Claw"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_101_PictureBook",
+  "contents": [
+   {
+    "text": "A spear used by guards from an ancient \ntribe. Its head can bash foes as easily\nas it pierces them."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_102_Desc",
+  "contents": [
+   {
+    "text": "Make love not war."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_102_Name",
+  "contents": [
+   {
+    "text": "Martial Fist"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_102_PictureBook",
+  "contents": [
+   {
+    "text": "Make love not war."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_104_Desc",
+  "contents": [
+   {
+    "text": "This darkened spear emits a destructive\naura from the runes emblazoned upon it.\nThe Sheikah Slate should be able to read\nand reveal the secrets hidden within."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_104_Name",
+  "contents": [
+   {
+    "text": "Duskspear"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_104_PictureBook",
+  "contents": [
+   {
+    "text": "This darkened spear emits a destructive\naura from the runes emblazoned upon it.\nThe Sheikah Slate should be able to read\nand reveal the secrets hidden within."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_105_Desc",
+  "contents": [
+   {
+    "text": "This spear is strengthend by elegant and\nsoothing runes that radiate with light.\nThe secrets enscribed can be obtained by\nusing the Sheikah Slate."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_105_Name",
+  "contents": [
+   {
+    "text": "Dawnspear"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_105_PictureBook",
+  "contents": [
+   {
+    "text": "This spear is strengthend by elegant and\nsoothing runes that radiate with light.\nThe secrets enscribed can be obtained by\nusing the Sheikah Slate."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_111_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_111_Name",
+  "contents": [
+   {
+    "text": "Phantom Spear"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSpear.msbt",
+  "label": "Weapon_Spear_111_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo007_1.msbt",
+  "label": "Demo007_1_Text002",
+  "contents": [
+   {
+    "text": "Dawn of a new day."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Yahaha! You found me!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I had a pretty good spot, huh?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Trick or treat!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Nice job, Mr Hero!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "You did it!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "You can see me!?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Surprise!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Eeeep! Mr Hero, you scared me..."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "A puzzle a day keeps\nthe Hero awake!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I’ll be here if\nyou’re looking for me!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "BOO!!! Did I scare ya?"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "You can’t move me from here!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I swear I’ve seen\nyour face somewhere before..."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random14",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I bet I’ve traveled more then you!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Treasure these seeds dearly!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "Random16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I always get lost in the Lost Woods,\ndon’t tell the others!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "Yahaha! That was cool!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "At last, you have the\nvision to find me!"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "DemoMsg/Demo017_0.msbt",
+  "label": "RandomA03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      1
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "animation",
+     "name": "HiddenKorok_Appear"
+    }
+   },
+   {
+    "text": "I can stay like this forever!"
+   }
+  ],
+  "status": "new"
+ }
+]

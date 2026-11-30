@@ -1,0 +1,1466 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "Rain01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      8,
+      10
+     ]
+    }
+   },
+   {
+    "text": "Are you talking about my Tamana? I\nlet her handle all the egg-business\naround here.\nBut with the small amount of money\nwe’re making I’ve been forced to\nstart up the old forge.\nMaybe one day I’ll have enough to\nfix up this house."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5,
+      6
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_HatenoVillage034",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "Rain02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      12,
+      6
+     ]
+    }
+   },
+   {
+    "text": "Haha... don’t joke around, those eggs\nare from "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "East Wind"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", right? Tamana\nknows that we need the money."
+   }
+  ],
+  "attributes": "Npc_HatenoVillage034",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "Sleep00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      3,
+      12
+     ]
+    }
+   },
+   {
+    "text": "I'm going to bed now."
+   }
+  ],
+  "attributes": "Npc_HatenoVillage034",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "Sleep01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      33
+     ]
+    }
+   },
+   {
+    "text": "Zzz... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "Zzz..."
+   }
+  ],
+  "attributes": "Npc_HatenoVillage034",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Sorry, come back in a bit and\nI'll see to you properly."
+   }
+  ],
+  "attributes": "Npc_HatenoVillage034",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hey, how can I help ya?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_HatenoVillage034",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Thanks, come back soon."
+   }
+  ],
+  "attributes": "Npc_HatenoVillage034",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Anything else I can do for ya?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_HatenoVillage034",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HatenoVillage034.msbt",
+  "label": "Talk03b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Anything else I can do for ya?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      1,
+      2,
+      4,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_HatenoVillage034",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "label": "talk68",
+  "contents": [
+   {
+    "text": "Any time you need a bow or another\nweapon from our tribe speak to me.\n\n I'll craft one for you as long\nas you have the materials on hand."
+   }
+  ],
+  "attributes": "Npc_HighMountain009",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "label": "talk69",
+  "contents": [
+   {
+    "text": "So do you want me to make\nsomething for you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      4,
+      5
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_HighMountain009",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "label": "talk70",
+  "contents": [
+   {
+    "text": "Okay, so what will it be?"
+   }
+  ],
+  "attributes": "Npc_HighMountain009",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "label": "talk71",
+  "contents": [
+   {
+    "text": "You want a "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 11,
+     "name": "Shop_SelectItemName"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      4,
+      5
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_HighMountain009",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "label": "talk72",
+  "contents": [
+   {
+    "text": "No problem, give me a second...\n\n\nAnd here ya go, enjoy."
+   }
+  ],
+  "attributes": "Npc_HighMountain009",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "label": "talk73",
+  "contents": [
+   {
+    "text": "Is there anything else you need?"
+   }
+  ],
+  "attributes": "Npc_HighMountain009",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "label": "talk74",
+  "contents": [
+   {
+    "text": "Seems like you don't have space\nfor the "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 11,
+     "name": "Shop_SelectItemName"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "attributes": "Npc_HighMountain009",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "label": "talk75",
+  "contents": [
+   {
+    "text": "You'll need more rupees, I can't\nmake an exception even for you."
+   }
+  ],
+  "attributes": "Npc_HighMountain009",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "label": "talk76",
+  "contents": [
+   {
+    "text": "Without the right materials I\ncannot make that for you."
+   }
+  ],
+  "attributes": "Npc_HighMountain009",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "label": "talk77",
+  "contents": [
+   {
+    "text": "Take care..."
+   }
+  ],
+  "attributes": "Npc_HighMountain009",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_HighMountain009.msbt",
+  "label": "talk78",
+  "contents": [
+   {
+    "text": "Sure..."
+   }
+  ],
+  "attributes": "Npc_HighMountain009",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko001.msbt",
+  "label": "0014",
+  "contents": [
+   {
+    "text": "Ordon Village?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko001.msbt",
+  "label": "TalkOrdon00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      17
+     ]
+    }
+   },
+   {
+    "text": "During your journey you will come across\nmany towns. One such town needs your help!"
+   }
+  ],
+  "attributes": "Npc_Kakariko001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko001.msbt",
+  "label": "TalkOrdon01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "At the ruins of a research lab in "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Ordon\nVillage"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " you'll find the last knight from\na fallen noble bloodline."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      14,
+      6
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko001.msbt",
+  "label": "TalkOrdon02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "The location shining on the north west\nside of Hyrule is"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": " Ordon Village"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "\n\nIt is an important place that holds\nmany... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "secrets."
+   }
+  ],
+  "attributes": "Npc_Kakariko001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0027",
+  "contents": [
+   {
+    "text": "What happened?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0028",
+  "contents": [
+   {
+    "text": "Who took it?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0029",
+  "contents": [
+   {
+    "text": "It’s gone?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0030",
+  "contents": [
+   {
+    "text": "I can look for it."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0031",
+  "contents": [
+   {
+    "text": "I want to help you."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0032",
+  "contents": [
+   {
+    "text": "I’ll go investigate."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0033",
+  "contents": [
+   {
+    "text": "Here it is."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0034",
+  "contents": [
+   {
+    "text": "Any time."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0035",
+  "contents": [
+   {
+    "text": "Happy to help."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0036",
+  "contents": [
+   {
+    "text": "It’s not easy, at all."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0037",
+  "contents": [
+   {
+    "text": "I get scared too."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0038",
+  "contents": [
+   {
+    "text": "What about it?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0039",
+  "contents": [
+   {
+    "text": "Are you sure?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0040",
+  "contents": [
+   {
+    "text": "I’m honored, Paya."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0041",
+  "contents": [
+   {
+    "text": "Kodachi?"
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0042",
+  "contents": [
+   {
+    "text": "Yes, please."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "0043",
+  "contents": [
+   {
+    "text": "No, thank you."
+   }
+  ],
+  "attributes": "",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Near04",
+  "contents": [
+   {
+    "text": "Oh no..."
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Near05",
+  "contents": [
+   {
+    "text": "*sob*"
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Repair00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      42
+     ]
+    }
+   },
+   {
+    "text": "I sense that the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Devoted Kodachi"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " is no\nlonger with you "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Master"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " Link. I can make\na new one if you need it?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      42,
+      43
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Repair01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      6,
+      0
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "M-Master"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " Link! are you not using the\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Devoted Kodachi"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "? I can always make a new\none if it breaks..."
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Repair02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      3,
+      12
+     ]
+    }
+   },
+   {
+    "text": "Oh... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "well, alright. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "Please come see me\nif you'd like me to work on it."
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Repair03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I need some more "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "flint"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". It should be\neasy to find in the ore veins in the\nmountains around town."
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Repair04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "We’re missing a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "diamond"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". You can find\nthem in high-quality ore veins, but I’ve\nalso merchants occasionally sell them."
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Repair05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I still need a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Faithful Kodachi"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". The\ntown blacksmith sells them at the\nshop, in case you didn’t know."
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Repair06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Remember, you need a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Diamond"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ","
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": " five\nflint"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ", and a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Faithful Kodachi"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". Only\nthen can I make the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Devoted Kodachi"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Repair07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      10,
+      0
+     ]
+    }
+   },
+   {
+    "text": "S-Sure, please don't stare too hard\nwhile I'm working otherwise I might\nmake a mistake!"
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Repair08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "text": "All done!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " I think I'm getting better\nat this too! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh.. "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "that's not to say\nI broke any before myself...\n"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      5,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Anyway, please make sure to take good\ncare of it!"
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "Repair09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "The "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Devoted Kodachi"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " is normally passed\ndown within the head family of my tribe.\n\nIt's meant to serve as a symbol of our\nloyaly and dedication...\n\nI hope you're able to make use of it!"
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "RepairRepair01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Ahh... Master Link, the Kodachi my\ngranddaughter has entrusted you with\nis very special."
+   }
+  ],
+  "attributes": "Npc_Kakariko001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "RepairRepair02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "We’ve lived in relative peace since the\nCalamity, so our Devoted Kodachi hasn’t\nbeen reforged in almost 100 years."
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "RepairRepair03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Yes, which means the Kodachi that Paya\ngave you used to belong to me, "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "heh heh.\n\n"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "If anyone has to carry it, I’m glad\nit’s you, Link."
+   }
+  ],
+  "attributes": "Npc_Kakariko001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "RepairRepair04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "A replacement made in earnest carries\nthe spirit of its predecessor.\n\nThat is to say, you shouldn’t feel bad\nabout replacing the weapon if it’s lost\nor broken, Master Link."
+   }
+  ],
+  "attributes": "Npc_Kakariko001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "RepairRepair05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Yes, our homes or shrines, even our\nheirlooms are considered to be the\nsame even when remade countless times."
+   }
+  ],
+  "attributes": "Npc_Kakariko002",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "RepairRepair06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "And we’ve had to replace the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Devoted\nKodachi"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " many times over the years. I've\ngone through many blades myself.\nYou can put your faith in Paya’s skills.\n"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "Her talents as a blacksmith rival that\nof any other."
+   }
+  ],
+  "attributes": "Npc_Kakariko001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko002.msbt",
+  "label": "RepairRepair07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "So... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "Paya, you’ve given Master Link\nthe "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Devoted Kodachi"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   }
+  ],
+  "attributes": "Npc_Kakariko001",
+  "status": "new"
+ }
+]

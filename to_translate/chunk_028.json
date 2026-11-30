@@ -1,0 +1,1855 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thank you!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_11b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_11c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thank you!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " Really!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_11d",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thank you so much."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Take a good look! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "Every item is\nsuper fresh!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_13",
+  "contents": [
+   {
+    "text": "I'd love to buy that!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " How many will you\nsell me?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5508,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_14",
+  "contents": [
+   {
+    "text": "I can give you"
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " "
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nThat OK?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Oh..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " Sorry, I can't buy that!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I'm happy to buy clothes from you but...\nnot ones you're currently wearing."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_20",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "When the weather's bad, I gotta sell my\nbest goods to make up for it..."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " Like this!\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Cocoa Powder "
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "is super rare!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_30",
+  "contents": [
+   {
+    "text": "So..."
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " That'll be "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_31",
+  "contents": [
+   {
+    "text": "Great choice! How many?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5507,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_33",
+  "contents": [
+   {
+    "text": "Only one?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " How about "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_34",
+  "contents": [
+   {
+    "text": "All of them?!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " Of course!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "\nSo for "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": ", that'll be\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_35",
+  "contents": [
+   {
+    "text": "You're gonna sell all of 'em?!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\nOK, so for "
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 15,
+     "name": "Shop_TradeItemNum"
+    }
+   },
+   {
+    "text": ", that'll be\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_36",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Whoa! I'm all sold out!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\nGlad you like my ingredients!"
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_37",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      10,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Oh, sorry! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "I'm actually closed for the day."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\nIf you want, I can show you the list of\ningredients I'm looking to restock."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko010",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Com_Talk_56",
+  "contents": [
+   {
+    "text": "Only one?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " That'll be "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5502,
+      5503
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "CraftingConfirm",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Oh, you want this?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "CraftingExit",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Feel free to browse my wares any time."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "CraftingIntro",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "So what can I get ya?"
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "CraftingIntro2",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "What are you looking for?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      9,
+      10,
+      11
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "CraftingMaterials",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      14,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Sorry, without all the materials I can't\nmake that weapon for you."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "CraftingMore",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Is there anything else you need?"
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "CraftingPurchase",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks! I hope this weapon serves you\nwell on your journey."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "CraftingRupees",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      14,
+      205
+     ]
+    }
+   },
+   {
+    "text": "I'm afraid you don't have enough rupees\nto get that weapon."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "CraftingSpace",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      14,
+      205
+     ]
+    }
+   },
+   {
+    "text": "You'll need more space to carry that."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "FirstCraft",
+  "contents": [
+   {
+    "text": "These are all the weapons I can craft.\nIf you have the materials, I’ll be\nhappy to make whatever you’d like."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "FirstSell",
+  "contents": [
+   {
+    "text": "You want to sell me something so you can\nafford my fine weapons? Very well, show\nme what you have."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "ReadyNear00",
+  "contents": [
+   {
+    "text": "Advanced Techniques..."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "ReadyTalk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hello, traveler, I am Tarin, the\nblacksmith of this village. I make the\nfinest Sheikah weapons in all of Hyrule.\nThe world is overrun by monsters and even\nthe main roads are dangerous in these\ndark times.\nWould you care to view my selection?\nMy talents are second to none."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1,
+      2
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "ReadyTalk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Is there anything else I can help with?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1,
+      2
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "ReadyTalk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Farewell, traveler. You are sure to\nencounter many monsters on the road\nahead. May you be well-prepared."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "ReadyTalk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Wait, traveler, that device on your hip,\nis that not a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Sheikah Slate"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?\n\n...\n\n\nI see, then you must be the hero of legend\nwe Sheikah have long awaited.\n\nYou are sure to encounter many dangers on\nyour travels, you would do well to stock\nup on my weapons.\nWere the secrets of our ancestors not lost\nto us 10,000 years ago, I would offer to\nforge "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "greater weapons"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " for your journey.\nFarewell, traveler, may you be prepared\nfor the road ahead."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Step01c",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "placeholder 20"
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "StepOne00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hello again, traveler, have you come to\ntake a look at my fine Sheikah weapons?\n\nOr is there perhaps something else I can\nhelp you with?\n\nYou would do well to stock up on my\nweapons. The world is dangerous in these\ndark times."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4,
+      5,
+      2
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "StepOne01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Is there anything else I can do for ya?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4,
+      5,
+      2
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 10
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "StepOne02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Oh, you want to know more about the history\nof our ancient technology? 10,000 years ago,\nwe Sheikah were an advanced civilization.\nThere was a blacksmith who could forge\nweapons made of "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "pure energy"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nAccording to legend, the people of the time\ntested these weapons against "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "miniaturized\nGuardians"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nThey would give them similar weapons to test\ntheir fighting skills.\n\nSadly the secret to creating these marvelous\nweapons was lost when the Sheikah were exiled\nand forced to abandon our technology.\nThere are rumors, that some of the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "ancient\nshrines"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " scattered across Hyrule still contain\nthe miniaturized Guardians and their weapons.\nIf I could somehow get one of their weapons,\nI’m sure I’d be able to figure out how to\nforge it myself."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      7
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You say you’ll find an ancient weapon?\nGood luck with that! \n\nYou’ll need to find an ancient shrine that\ncontains a miniaturized Guardian and defeat\nit so you can claim its weapon.\nIf you can manage such a feat, bring it here\nand I will figure out how to forge it."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk00a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "You’ll need to find an ancient shrine that\ncontains a miniaturized Guardian and defeat\nit so you can claim its weapon.\nIf you can manage such a feat, bring it here\nand I will figure out how to forge it."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "*sigh* I am sorry, traveler. But I can still\nforge you my superior Sheikah weapons."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Could it be? That device you have there, may\nI see it? Yes, this is one of the ancient\nweapons from 10,000 years ago!\nObtaining this must have been an arduous\ntrial indeed. I’m sure I can figure out how to\nrecreate it for you whenever you’d like."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "*sigh* It’s no use, I can recreate the base,\nbut not the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "pure energy"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " itself.\n\nIf only I had the notes of the blacksmith\nfrom 10,000 years ago, I’m sure I could\nfigure it out.\nBut it is said when the Sheikah were exiled,\nhe chose a life of solitude in the "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "hills\noverlooking a great lake and the sea"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nIt would be impossible for me to hope to\nfind the remains of his home, if they even\nstill exist."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      8,
+      7
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "What? You say you’ll look for the ruins of\nthe ancient blacksmith’s home?\n\nEven if you could find them, there is only a\nslight chance that his notes still exist.\n\nVery well, I will tell you all I know of the\nlegendary blacksmith. His name was "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Cocorain"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\n\nIt is said that despite his exile, he wished\nto preserve his knowledge, even if he could\nnot use it.\nSo he made a record of it that he kept in\nhis home.\n\nThe rumors say that he kept this record using\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "ancient technology"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " so that his notes could not\nbe lost to time.\nI do not know where his home was, but I have\nheard rumors that he "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "named a smaller lake by\nhis home after himself"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ".\nIt is not much to go on, but perhaps your\ntravels will lead you to such a place.\n\nMay the Goddess be with you, traveler."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "*sigh* I am sorry, traveler. Without the\nnotes of that legendary blacksmith, all I\ncan do is forge you my fine Sheikah weapons."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hmm, it’s no use. These notes speak of how\nto make the pure energy of the weapon but\nnot a base to harness it.\nI am sorry, traveler, but there’s nothing\nmore I can do.\n\nIf I only had an ancient weapon to compare\nthese instructions to, I’m sure I could\nrecreate its base."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hmm, it’s not as advanced as I’d hoped. In\nfact, it seems to be just as good as what\nyou already showed me.\nI’m sorry, traveler, but without fully\ntranslating the writing on this tablet, this\nis the best I can do.\nHowever, if you bring me some ancient\nmaterials, I can forge this kind of weapon\nfor you whenever you’d like."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Hmm, it’s not as advanced as I’d hoped.\n\n\nIt’s a bit better than what you showed me,\nbut I’m sure this isn’t the limit of\nCocorain’s talent.\nI’m sorry, traveler, but without fully\ntranslating the writing on this tablet, this\nis the best I can do.\nHowever, if you bring me some ancient\nmaterials, I can forge this kind of weapon for\nyou whenever you’d like.\nI could make a simpler version, as well, if\nyou do not have enough materials to make one\nthis advanced."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "I’ve done it!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " A perfect replica!\nThank you, traveler!\n\nThanks to you, I was able to recreate the\ngreat Cocorain’s work.\n\nThis is the most advanced weapon I can\npossibly make.\n\nBring me enough ancient materials, and I will\nforge it for you whenever you’d like.\n\nIf you don’t have enough materials, I can\nforge you a simpler version instead.\n\nFor now, please take this for your troubles."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I can already offer you the strongest\nweapons I know how to make.\n\nIf you’re interested in something even\nstronger, I’m afraid that’s beyond even my\ngreat skills.\nThey say that there’s an old lighthouse in\na village to the east where someone might\nknow about creating even stronger weapons...\nBut I wouldn’t know anything about that."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "placeholder 11"
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "What’s that? You say you found this "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "strange\ntablet "
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "in some ruins by Cora Lake?\n\nThe ancient blacksmith was named Cocorain\nand is said to have named a small lake\nafter himself. Could these be his notes?\n...\n\n\nIt’s in Ancient Sheikah, but I can understand\nsome of it...\n\nYes... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "I see... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "I’ve got it!\n\n\nThese notes should help me figure out how to\nmake advanced ancient weapons!"
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "placeholder 20"
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Kakariko017.msbt",
+  "label": "Talk_01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Enchanted"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " is open for business every\nday of the year!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "\n\n...Oh, my."
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": " Look at that face!\nYou are TOTALLY my type.\nHi."
+   }
+  ],
+  "attributes": "Npc_Kakariko017",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant001.msbt",
+  "label": "Fairy01",
+  "contents": [
+   {
+    "text": "Remember to come back when you\nrun short on fairies.\n\nIt's dangerous to go venturing\nby yourself, after all."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant001.msbt",
+  "label": "Fairy02",
+  "contents": [
+   {
+    "text": "Before you go... I know this place to\nbe treacherous, even to a spry\nyoung man like yourself.\nHere, take this fairy with you.\nI hope it keeps you safe."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant003.msbt",
+  "label": "Fairy01",
+  "contents": [
+   {
+    "text": "Remember to come back when you\nrun short on fairies.\n\nIt's dangerous to go venturing\nby yourself, after all."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant003.msbt",
+  "label": "Fairy02",
+  "contents": [
+   {
+    "text": "Before you go... I know this place to\nbe treacherous, even to a spry\nyoung man like yourself.\nHere, take this fairy with you.\nI hope it keeps you safe."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant004.msbt",
+  "label": "Fairy01",
+  "contents": [
+   {
+    "text": "Remember to come back when you\nrun short on fairies.\n\nIt's dangerous to go venturing\nby yourself, after all."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new"
+ },
+ {
+  "file": "EventFlowMsg/Npc_King_Vagrant004.msbt",
+  "label": "Fairy02",
+  "contents": [
+   {
+    "text": "Before you go... I know this place to\nbe treacherous, even to a spry\nyoung man like yourself.\nHere, take this fairy with you.\nI hope it keeps you safe."
+   }
+  ],
+  "attributes": "Npc_King_Vagrant001",
+  "status": "new"
+ }
+]

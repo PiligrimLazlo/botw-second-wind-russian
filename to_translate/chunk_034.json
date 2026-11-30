@@ -1,0 +1,1422 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0010",
+  "contents": [
+   {
+    "text": "Yuu betcha!"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0011",
+  "contents": [
+   {
+    "text": "Always."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0012",
+  "contents": [
+   {
+    "text": "I'll pass."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0013",
+  "contents": [
+   {
+    "text": "Yep!"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0014",
+  "contents": [
+   {
+    "text": "Explain it again?"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0015",
+  "contents": [
+   {
+    "text": "I’m not interested."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0016",
+  "contents": [
+   {
+    "text": "Yes."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0017",
+  "contents": [
+   {
+    "text": "I'm good."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "0018",
+  "contents": [
+   {
+    "text": "Nope."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Near00",
+  "contents": [
+   {
+    "text": "Yuu..."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "New_Time_Record",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Wow! You have a new best time!\nYour best time is now "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Record_Minutes"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Record_Seconds"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Record_MilliSeconds"
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Result_Over1Min",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Nice job! I mean, not the\nbest ever. But nice!\n\nI think you should give it another\ngo. Here’s your "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "20 rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " back.\nYou’ll only get better!"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Result_Over2Min",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "That was rough. No offense, I just\nkind of expected better from you.\nBetter luck next time!\n"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Result_Under40Secs_GotMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Okay, so, I’m kind of out of stuff\nto give you, but that level of\neffort shouldn’t go unrewarded.\nOkay. Hmm. Everyone likes money.\nHow’s "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "50 rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "?\n\nI would tell you to keep up the good\nwork, but I’m not exactly made of rupees."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Result_Under40Secs_NoGotMask",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Wow! That was pretty fantastic.\nYou deserve something special\nsfor your efforts.\nI don’t really have a use for\nthis, but I think you’d like it.\nIt’s a real "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Bremen Mask"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "!\nYou’re pretty good at this. You should\njoin the Goat Herder’s Alliance. It would\ngive us two whole members!"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Retire_AfterWarp",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I thought I told you before,\nYuu won't stray from the village!"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Retire_BeforeWarp",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Hey, where are you going?!\nStay in Ordon!"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Yuu! Yuu!"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Are you a goat?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 2
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I didn’t think so. This is the\nthird time this week that Yuu\nhas escaped."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      3,
+      4
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I don’t think you’ll be able to\nfind him. But you should give it\na shot anyway! I could use a laugh."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Yup... but that's why a handsome\nguy like you is going to help me\nfind him.\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "It will be good for a laugh too."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "He should be somewhere within the\nvillage. Good luck!"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Have you found Yuu yet?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 5
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Well don't forget he probably won't\nleave the village. Just drop him\nnear me when you do find him."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "What’s up?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I know. You’re literally talking\nto me right now."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 7
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Aww, you’re adorable! There’s no\nway that you... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": "oh."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      8,
+      9
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh. Huh. Nice job. That goat is a\nnightmare to deal with. You’ve more\nthan earned your reward.\nI know it’s not much, but this "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "opal"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "\nis my most prized possession.\n\nThanks for your help."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Howdy, how can I help... Yuu! Oh,\nyou found him! "
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 10
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Would you look at that, helpful\nand funny too.\n\nYou know what, take this "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "opal"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " as\na token of my appreciation!\n\nThanks for your help."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk14",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Come back in the future for an\ninteresting challenge."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "It’s getting pretty late.\nI should head in soon."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "You’ve impressed me, but I\nbet you could do even better.\nUp for a challenge?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      11,
+      12
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk17",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Sweet. Here’s the lay of the land: your\nreward will be based on how fast you\ncan catch Yuu. Fairly simple, right?\nOh, and it’ll cost you "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "20 rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " to\ngive it a go. What? Yuu isn’t going\nto wash himself after this.\n"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk18",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Got that?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      13,
+      14,
+      15
+     ],
+     "selected_index": 0,
+     "cancel_index": 2,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk19",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I guess being an adventurer\ndoesn’t exactly pay much. Come\nback when you can pay the fee."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk20",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Sweet. Ready, set..."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk21",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Hey, you’re back. Want to try to break\nyour record? Your best time is "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Record_Minutes"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Record_Seconds"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Record_MilliSeconds"
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      13,
+      12
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk22",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Do you need me to explain\nthe rules again?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      16,
+      17
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk23",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Here’s the lay of the land: your\nreward will be based on how\nfast you can catch Yuu.\nAs your wallet knows, it\ncosts "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "20 rupees "
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "to play.\n\n"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk24",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Got that?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      8,
+      18
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Talk25",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Here we go!"
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Time_Current",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Your time was "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Current_Minutes"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Current_Seconds"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Current_MilliSeconds"
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon002.msbt",
+  "label": "Time_Record",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Your best time was "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Record_Minutes"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Record_Seconds"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 19,
+     "name": "OrdonGoat_Minigame_Record_MilliSeconds"
+    }
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "attributes": "Npc_Ordon002",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Something wrong?"
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Hey there."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "My name is Link."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Howdy. I’m Link."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "What?"
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "Pests got your crops?"
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "I can help!"
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "Sounds tough."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0008",
+  "contents": [
+   {
+    "text": "I insist."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "Sure."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ }
+]

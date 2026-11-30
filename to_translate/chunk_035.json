@@ -1,0 +1,1112 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0010",
+  "contents": [
+   {
+    "text": "I need them."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0011",
+  "contents": [
+   {
+    "text": "Not so good."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0012",
+  "contents": [
+   {
+    "text": "Got ‘em."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "0013",
+  "contents": [
+   {
+    "text": "Can't, sorry."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Near00",
+  "contents": [
+   {
+    "text": "These annoying rats..."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh... what am I going to do...?\nMy poor pumpkins..."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh, hi there. My name’s Tara.\nPleasure’s all mine."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Well, it’s lovely to make your\nacquaintance, Mr. Link.\n\nAs you see, Ordon’s going through\nsome rough times of late.\n\nMy brother, Yumbo, runs the general\nstore, and Hylia knows his shop\ncould use the money.\nDon’t suppose you know much about\nkilling pests, do you?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      4,
+      5
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Yeah, the local rats have had a sharp\nappetite for my pumpkins, going back\na whole generation of farmers.\nYumbo and I used to wake up at night\nwhen our dad would come home, cursing\nthe little critters.\nPa finally figured out the rats hate\nscarecrows. One stood in this field\nfor years.\nBut it was destroyed by monsters\nlast night. Without it, nothing much\nI can do about my pumpkins...\nI can scare the rats off every so\noften, but I can’t be out in the\nfield all hours of the night..."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      7
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Whoa. Uh... Thank you, Mr. Link, but\nit’d be impolite for me to ask\nanything of ya.\nI do sincerely appreciate the\noffer, honest. But, I-I can’t accept."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "If you see anyone selling a\nscarecrow, be a dear and let me know.\n\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 80
+    }
+   },
+   {
+    "text": "What am I going to do...?"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "...\n\n\nOkay, alright. You win, Mr. Link.\nThank you.\n\nThat’s about all I have to offer\nright now, but really, thank you.\n\nYou’re a very kind young man.\n\n\nAnyway, if I want to fix up a new\nscarecrow, I’ll need a few "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Hinox\nTeeth"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " to make it all nice and ugly.\nShould have all the other materials\nI need for it right at home.\n\nIf you can bring me "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "2 Hinox Teeth"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ",\nI’ll make it up to you tenfold. I\nknow it ain’t easy to get those things."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "I can scare the rats off every so\noften, but I can’t be out in the\nfield all hours of the night..."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      6,
+      7
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Wait, is that a couple of Hinox\nTeeth you have? If it’s fine with\nyou, could I have them?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      9,
+      10
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh... well yeah, of couse. If you\never have some to spare please see\nme."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Well would you look at that! Just\nwhat I needed. It must be my lucky\nday... Wait a moment honey."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Phew! I think the new scarecrow\nlooks much scarier’n the last one.\n\nIf you go take a look, don’t say I\ndidn’t warn ya.\n\nBut all jokes aside, Mr. Link, thank\nyou so very much for this. Pumpkin\nfarmin’ is all I know.\nSoon enough, you should be able to\nbuy my pumpkins at Yumbo’s general\nstore in town.\nAs a gift, I made this for you. Hope\nyou enjoy it."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "You’re always welcome at my home,\nMr. Link.\n\nI’d be delighted to host you for\nsupper one of these evenings. Yumbo\nmakes a delicious pumpkin pie."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Oh dear, you're packing just a bit\ntoo much there. Come back when you\nhave a bit more space."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk14",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Hey, Mr. Link! How goes the Hinox\nTeeth huntin’?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 11
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk14b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Hey, Mr. Link! How goes the Hinox\nTeeth huntin’?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 12
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Ah, shucks. Was hopin’ for better,\nto be frank.\n\nBut hey, no rush. I’d be talkin’ out of\nturn if I pressured ya to fight those\nbig, scary things faster’n you’re ready.\nJust let me know when you’ve got ‘em\nall, okay? I’ll be workin’ on something\nspecial for ya when you’re done."
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk16",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Wow! Mr. Link, this is great!\n\n\nThere’s enough here to build my\nscarecrow! Let me get right to\nwork on it!"
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk17",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Well, her, Mr. Link! Fancy hanging\naround and keeping me company while\nI work the field?"
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      9,
+      13
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk18a",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Not one for many words are ya? I\nlike that about you. Don't be a\nstranger, y'hear?"
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk18b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Looks like that rest did wonders\nfor ya. Now don't be a stanger and\ncome back any time!"
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "Talk19",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "That’s more’n alright with me. Don’t\nbe a stranger, y’hear?"
+   }
+  ],
+  "attributes": "Npc_Ordon003",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon003.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Something wrong?"
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "I'm Link."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Make something."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "I have weapons..."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Rakib sent me."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "Beza?"
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "Are you alright?"
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "Can I help?"
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0008",
+  "contents": [
+   {
+    "text": "That sounds rough."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "Consider it done!"
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0010",
+  "contents": [
+   {
+    "text": "Still searching."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0011",
+  "contents": [
+   {
+    "text": "I have it."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0012",
+  "contents": [
+   {
+    "text": "Here you go."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0013",
+  "contents": [
+   {
+    "text": "Here it is."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0014",
+  "contents": [
+   {
+    "text": "Make me something."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0015",
+  "contents": [
+   {
+    "text": "Sell."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0016",
+  "contents": [
+   {
+    "text": "How's Orrin?"
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "0017",
+  "contents": [
+   {
+    "text": "Nothing now."
+   }
+  ],
+  "attributes": "Npc_Ordon004",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "5500",
+  "contents": [
+   {
+    "text": "Yes."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "5501",
+  "contents": [
+   {
+    "text": "No."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "5502",
+  "contents": [
+   {
+    "text": "Sounds good."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "5503",
+  "contents": [
+   {
+    "text": "Never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "5507",
+  "contents": [
+   {
+    "text": "I'll take 'em all!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "5508",
+  "contents": [
+   {
+    "text": "All of 'em."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Com_Talk_00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      2,
+      205
+     ]
+    }
+   },
+   {
+    "text": "What would you like to sell me?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Com_Talk_01",
+  "contents": [
+   {
+    "text": "Hmm... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "I can offer you "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "control": {
+     "kind": "variable",
+     "variable_kind": 18,
+     "name": "ShopTradePrice"
+    }
+   },
+   {
+    "text": " rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5500,
+      5501
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Com_Talk_02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks!"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": " Got anything else?"
+   }
+  ],
+  "attributes": "Npc_Road_044",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon004.msbt",
+  "label": "Com_Talk_02b",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound2",
+     "unknown": [
+      9,
+      205
+     ]
+    }
+   },
+   {
+    "text": "Thanks! "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "If you have anything else,\nlet me know and I'll buy it."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ }
+]

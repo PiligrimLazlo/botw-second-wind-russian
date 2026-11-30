@@ -1,0 +1,823 @@
+[
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_02_00_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Fairy Sundae"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_02_BaseName",
+  "contents": [
+   {
+    "text": "Fairy Sundae"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_02_Desc",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       8,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "\nA light treat made with fairy magic."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_02_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Fairy Sundae"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_03_BaseName",
+  "contents": [
+   {
+    "text": "Chuchu Dumplings"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_03_Desc",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       8,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "A treat made with ChuChu Jelly. The bitter\ncoating and sweet filling of this unusual\nsnack is often enjoyed by the Sheikah Tribe\nduring the flower blooming seasons."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_03_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Chuchu Dumplings"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_06_BaseName",
+  "contents": [
+   {
+    "text": "Jelly Rupees"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_06_Desc",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       8,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Sweetened Chuchu Jelly shaped into miniature\nRupees. This treat used to be sold by vendors\nto the children of Hyrule. Every rupee has a\ndifferent taste."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_06_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Jelly Rupees"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_10_BaseName",
+  "contents": [
+   {
+    "text": "Rito Festive Eggs"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_10_Desc",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       8,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "During a seasonal festival the Rito will\nuse Cocoa Powder to create this sweet\nand colorful treat."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Cook_R_10_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Rito Festive Eggs"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_01_BaseName",
+  "contents": [
+   {
+    "text": "Fairy Tonic"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_01_Desc",
+  "contents": [
+   {
+    "text": "This powerful recovery elixir harnesses the\npower of fairies. It has a sweet fragrance."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_01_Name",
+  "contents": [
+   {
+    "text": "Fairy Tonic"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_02_BaseName",
+  "contents": [
+   {
+    "text": "Hearty Elixir"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_02_Desc",
+  "contents": [
+   {
+    "text": "Restores you to full health and increases\nyour maximum hearts. The additional hearts\nare lost as you take damage."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_02_Name",
+  "contents": [
+   {
+    "text": "Hearty Elixir"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_03_BaseName",
+  "contents": [
+   {
+    "text": "Energizing Elixir"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_03_Desc",
+  "contents": [
+   {
+    "text": "Restores your stamina, which is used when\nperforming physical actions such as \nclimbing walls or swimming."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_03_Name",
+  "contents": [
+   {
+    "text": "Energizing Elixir"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_04_BaseName",
+  "contents": [
+   {
+    "text": "Enduring Elixir"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_04_Desc",
+  "contents": [
+   {
+    "text": "Restores stamina and temporarily extends\nyour Stamina Wheel. The additional stamina\nwill disappear as it's used."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_04_Name",
+  "contents": [
+   {
+    "text": "Enduring Elixir"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_05_BaseName",
+  "contents": [
+   {
+    "text": "Witch's Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_05_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_PotionToken_05_Name",
+  "contents": [
+   {
+    "text": "Witch's Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_AP_BaseName",
+  "contents": [
+   {
+    "text": "Enhanced Numbing Oil"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_AP_Desc",
+  "contents": [
+   {
+    "text": "An enhanced drink made with rich spices. Its\nproperties increase the defense of those who\ndrink it for an hour."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_AP_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Enhanced Numbing Oil"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_A_BaseName",
+  "contents": [
+   {
+    "text": "Numbing Oil"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_A_Desc",
+  "contents": [
+   {
+    "text": "A drink made with rich spices. Its properties\nincrease the defense of those who drink it."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_A_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Numbing Oil"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_DP_BaseName",
+  "contents": [
+   {
+    "text": "Enhanced Protein Punch"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_DP_Desc",
+  "contents": [
+   {
+    "text": "An enhanced drink once favored by knights\nand soldiers on long campaigns. It will\nraise your attack-power for an hour."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_DP_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Enhanced Protein Punch"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_D_BaseName",
+  "contents": [
+   {
+    "text": "Protein Punch"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_D_Desc",
+  "contents": [
+   {
+    "text": "A drink once favored by the knights\nand soldiers of Hyrule. It provides a boost to\nyour attack-power."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_D_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Protein Punch"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_FP_BaseName",
+  "contents": [
+   {
+    "text": "Enhanced Caffeinated Juice"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_FP_Desc",
+  "contents": [
+   {
+    "text": "A violently fizzy drink that provides a speed\nboost for an hour. Its long-lasting effects\nmake it a popular choice for postmen.\nAbsolutely should not be given to children."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_FP_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Enhanced Caffeinated Juice"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_F_BaseName",
+  "contents": [
+   {
+    "text": "Caffeinated Juice"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_F_Desc",
+  "contents": [
+   {
+    "text": "A fizzy drink that provides a boost in speed.\nBest not to give it to children."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_F_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Caffeinated Juice"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_HM_BaseName",
+  "contents": [
+   {
+    "text": "Witch's Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_HM_Desc",
+  "contents": [
+   {
+    "text": "Brewed by the Witch of Illumeni, this potion\nsurpasses all others in its ability to heal\nand revitalise the body. It is said to be\nable to heal old injuries."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_HM_Name",
+  "contents": [
+   {
+    "text": "Witch's Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_HS_BaseName",
+  "contents": [
+   {
+    "text": "Hot Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_HS_Desc",
+  "contents": [
+   {
+    "text": "A common restorative elixir that also provides\nminor cold resistance. Travellers often pack\na few for colder nights."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_HS_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Hot Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_H_BaseName",
+  "contents": [
+   {
+    "text": "Red Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_H_Desc",
+  "contents": [
+   {
+    "text": "A common restorative medicine. Often given to\nchildren who are known to be picky, on account\nof how sweet it is."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_H_Name",
+  "contents": [
+   {
+    "control": {
+     "kind": "raw",
+     "two": {
+      "one_field": [
+       7,
+       {
+        "field_1": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "text": "Red Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_LP_BaseName",
+  "contents": [
+   {
+    "text": "Love Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_LP_Desc",
+  "contents": [
+   {
+    "text": "Love Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_LP_Name",
+  "contents": [
+   {
+    "text": "Love Potion"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_QP_BaseName",
+  "contents": [
+   {
+    "text": "Enhanced Herbal Tea"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/CookResult.msbt",
+  "label": "Item_Potion_QP_Desc",
+  "contents": [
+   {
+    "text": "A particularly potent take on a traditional\nKakariko blend. Its stealth-boosting effect\nlasts for an hour. Claimed to have been key to\nthe success of ancient Sheikah assassins."
+   }
+  ],
+  "status": "new"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_117_Desc",
+  "contents": [
+   {
+    "text": "Capable of summoning lightning, this weapon\nwas moreso built to annihilate other Lynels. The\norigin is unknown, though it eerily resembles an\nancient relic in honour of a forgotten hero."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_117_Name",
+  "contents": [
+   {
+    "text": "Lunar Testament"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_117_PictureBook",
+  "contents": [
+   {
+    "text": "Capable of summoning lightning, this weapon\nwas moreso built to annihilate other Lynels. The\norigin is unknown, though it eerily resembles an\nancient relic in honour of a forgotten hero."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_120_Desc",
+  "contents": [
+   {
+    "text": "An ancient weapon once wielded by fierce\nstal creatures. Despite its edge it uses\nblunt force to render victims powerless."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_120_Name",
+  "contents": [
+   {
+    "text": "Stal Claymore"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_120_PictureBook",
+  "contents": [
+   {
+    "text": "An ancient weapon once wielded by fierce\nstal creatures. Despite its edge it uses\nblunt force to render victims powerless."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_121_Desc",
+  "contents": [
+   {
+    "text": "An ancient weapon once wielded by fierce\nstal creatures. Despite its edge it uses\nblunt force to render victims powerless."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_121_Name",
+  "contents": [
+   {
+    "text": "Stal Mace"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_121_PictureBook",
+  "contents": [
+   {
+    "text": "An ancient weapon once wielded by fierce\nStal creatures. Despite its edge it uses\nblunt force to render victims powerless."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_Pickaxe_Desc",
+  "contents": [
+   {
+    "text": "This pickaxe was crafted by the Goron.\nRevered for their craftsmanship in mining tools\nand weapons alike, this is one of the most\ndurable tools in all of Hyrule."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponLargeSword.msbt",
+  "label": "Weapon_Lsword_Pickaxe_Name",
+  "contents": [
+   {
+    "text": "Goron Pickaxe"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Dark_Shield_Desc",
+  "contents": [
+   {
+    "text": "This shield was crafted from the shadows by\nGanon himself, to hunt the hero of legend for\nall eternity."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Dark_Shield_Name",
+  "contents": [
+   {
+    "text": "Dark Shield"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_060_Desc",
+  "contents": [
+   {
+    "text": "A shield once passed down through the \nHyrulean royal family. Now imbued with \nshards of heroic power, this shield has \nbecome indestructible."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_060_Name",
+  "contents": [
+   {
+    "text": "Legendary Hylian Shield"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_060_PictureBook",
+  "contents": [
+   {
+    "text": "A shield once passed down through the \nHyrulean royal family. Now imbued with \nshards of heroic power, this shield has \nbecome indestructible."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_064_Desc",
+  "contents": [
+   {
+    "text": "An iron shield made by Goron smiths. Its\nsimple design is popular with travellers."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_064_Name",
+  "contents": [
+   {
+    "text": "Goron Shield"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_064_PictureBook",
+  "contents": [
+   {
+    "text": "An iron shield made by Goron smiths. Its\nsimple design is popular with travellers."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_068_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_068_Name",
+  "contents": [
+   {
+    "text": "Igo Shield"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_068_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_070_Desc",
+  "contents": [
+   {
+    "text": "The horns of a goat adorn this wooden shield.\nIt is said that a hero from long ago once used\nthis shield to defend his village by order of an\nimp. Small bits of fur are somehow stuck to it."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_070_Name",
+  "contents": [
+   {
+    "text": "Ordon Shield"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_070_PictureBook",
+  "contents": [
+   {
+    "text": "The horns of a goat adorn this wooden shield.\nIt is said that a hero from long ago once used\nthis shield to defend his village by order of an\nimp. Small bits of fur are somehow stuck to it."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_078_Desc",
+  "contents": [
+   {
+    "text": "This darkened shield emits a destructive \naura from the runes emblazoned upon it.\nThe Sheikah Slate should be able to read\nand reveal the secrets hidden within."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_078_Name",
+  "contents": [
+   {
+    "text": "Dusk Shield"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_078_PictureBook",
+  "contents": [
+   {
+    "text": "This darkened shield emits a destructive \naura from the runes emblazoned upon it.\nThe Sheikah Slate should be able to read\nand reveal the secrets hidden within."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_079_Desc",
+  "contents": [
+   {
+    "text": "This shield is strengthend by elegant and\nsoothing runes that radiate with light. The\nsecrets enscribed can be obtained by\nusing the Sheikah Slate."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_079_Name",
+  "contents": [
+   {
+    "text": "Dawn Shield"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_079_PictureBook",
+  "contents": [
+   {
+    "text": "This shield is strengthend by elegant and\nsoothing runes that radiate with light. The\nsecrets enscribed can be obtained by\nusing the Sheikah Slate."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_083_Desc",
+  "contents": [
+   {
+    "text": "A steel shield made by Goron blacksmiths\nwith superior protective capabilities. A\nnecessity for warriors seeking protection\nfrom flames."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_083_Name",
+  "contents": [
+   {
+    "text": "Goron Flameguard"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponShield.msbt",
+  "label": "Weapon_Shield_083_PictureBook",
+  "contents": [
+   {
+    "text": "A steel shield made by Goron blacksmiths\nwith superior protective capabilities. A\nnecessity for warriors seeking protection\nfrom flames."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_101_Desc",
+  "contents": [
+   {
+    "text": "A product of ancient Sheikah technology,\ncorrupted by Calamity Ganon. It fires off\nexplosive malice when swung and eats\nthrough foes with harrowing ease."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_101_Name",
+  "contents": [
+   {
+    "text": "Calamity Blade"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_101_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_102_Desc",
+  "contents": [
+   {
+    "text": "Shovel"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_102_Name",
+  "contents": [
+   {
+    "text": "Shovel"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_102_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_104_Desc",
+  "contents": [
+   {
+    "text": "The main weapon used by an ancient war-like\ntribe from the Faron region. Its simple yet\nsavage design packs a powerful punch."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_104_Name",
+  "contents": [
+   {
+    "text": "Barbarian Stone Cutter"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_104_PictureBook",
+  "contents": [
+   {
+    "text": "The main weapon used by an ancient war-like\ntribe from the Faron region. It's simple yet\nsavage design packs a powerful punch."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_107_Desc",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_107_Name",
+  "contents": [
+   {
+    "text": "Igos Sword"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_107_PictureBook",
+  "contents": [
+   {
+    "text": "Placeholder"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_108_Desc",
+  "contents": [
+   {
+    "text": "A treasure of the ancient Kokiri tribe.\nIt's short blade is more suited for\nchildren than adults."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_108_Name",
+  "contents": [
+   {
+    "text": "Kokiri Sword"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_108_PictureBook",
+  "contents": [
+   {
+    "text": "A treasure of the ancient Kokiri tribe.\nIt's short blade is more suited for\nchildren than adults."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_109_Desc",
+  "contents": [
+   {
+    "text": "The upgraded form of the Kokiri Sword. It\nposeess a sharp edge that has considerable\ndurability."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_109_Name",
+  "contents": [
+   {
+    "text": "Razor Sword"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_109_PictureBook",
+  "contents": [
+   {
+    "text": "The upgraded form of the Kokiri Sword. It\nposeess a sharp edge that has considerable\ndurability."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_110_Desc",
+  "contents": [
+   {
+    "text": "A strengthened version of the Razor Sword\nforged with the use of Gold Dust. Its\ndurability surpasses most weapons."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_110_Name",
+  "contents": [
+   {
+    "text": "Gilded Sword"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_110_PictureBook",
+  "contents": [
+   {
+    "text": "A strengthened version of the Razor Sword\nforged with the use of Gold Dust. Its\ndurability surpasses most weapons."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_111_Desc",
+  "contents": [
+   {
+    "text": "The style of this sword mimics the Ordon\nSword from legend. It was forged with two\nmoblin horns instead of goat horns."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_111_Name",
+  "contents": [
+   {
+    "text": "Ordon Sword"
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_111_PictureBook",
+  "contents": [
+   {
+    "text": "The style of this sword mimics the Ordon\nSword from legend."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_120_Desc",
+  "contents": [
+   {
+    "text": "This darkened sword emits a destructive \naura from the runes emblazoned upon it.\nThe Sheikah Slate should be able to read\nand reveal the secrets hidden within."
+   }
+  ],
+  "status": "new"
+ },
+ {
+  "file": "ActorType/WeaponSmallSword.msbt",
+  "label": "Weapon_Sword_120_Name",
+  "contents": [
+   {
+    "text": "Duskblade"
+   }
+  ],
+  "status": "new"
+ }
+]

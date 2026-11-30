@@ -1,0 +1,1212 @@
+[
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "Specialities_After_PumpkinQuest",
+  "contents": [
+   {
+    "text": "Ordon is known for its Cheese\nbut you can never go wrong with\na fresh Pumpkin."
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "grey"
+    }
+   },
+   {
+    "text": "\nIf I don't say that Tara will\nhave my ear."
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon006.msbt",
+  "label": "While_PumpkinQuest",
+  "contents": [
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      0,
+      1,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 3,
+     "unknown": 6
+    }
+   },
+   {
+    "text": "Hey! What can I do for you?"
+   }
+  ],
+  "attributes": "Npc_Ordon006",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Sure."
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "How?"
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Really?"
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "With what?"
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "I see."
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "Yes sir!"
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "The fist?"
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "0007",
+  "contents": [
+   {
+    "text": "Sure, I'll help."
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "0008",
+  "contents": [
+   {
+    "text": "Sounds cool!"
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "What about me?"
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "0010",
+  "contents": [
+   {
+    "text": "Not yet."
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Near00",
+  "contents": [
+   {
+    "text": "I need tea..."
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Care to help an old man out?"
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Every month I would be blessed\nwith the quaint aroma of "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Herbal\nTea"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". A delectable drink.\nHowever, the young man which\nbrought me these drinks has not\ncome by in several months.\nI readied myself to never taste\nit again, but if you can bring\nme one more, I'd repay you well."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      2,
+      3
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I am a master of the fists. A\nwarrior who fights without the\nuse of any weapons.\nThis skill I will teach if you\naccept my request."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 4
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Good, then we are in agreement.\n\n\nFind "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Lin"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " in "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Hateno Village"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " and\nbring me one "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Herbal Tea"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "A young warrior approaches. I\nsense you wish to know about\nthe ways of the fist."
+   },
+   {
+    "control": {
+     "kind": "choice",
+     "choice_labels": [
+      5,
+      6
+     ],
+     "selected_index": 0,
+     "cancel_index": 1,
+     "unknown": 6
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I like that spirit of yours.\n\n\nJust that you'll have to help\nme out with a little problem\nI have.\nEvery month I would be blessed\nwith the quaint aroma of "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Herbal\nTea"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". A delectable drink.\nHowever, the young man which\nbrought me these drinks has not\ncome by in several months.\nIf you can get me one of those\ndrinks I'll teach you what you\nneed to know."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 7
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I am a master of the fists. A\nwarrior who fights without the\nuse of any weapons."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 8
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Wait... is that a "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Herbal Tea"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " I\nsmell on you? Quick boy, hand\nit over!"
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Ahh, that's the stuff. I am\ntruly blessed to be able to\ndrink this one more time."
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 9
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk09",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Huh... oh! Yes, you require\nmy teachings. Very well...\n\nClose your eyes and prepare\nyour mind and body."
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk10",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      64,
+      64
+     ]
+    }
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 150
+    }
+   },
+   {
+    "text": "Take this!"
+   },
+   {
+    "control": {
+     "kind": "text_size",
+     "percent": 100
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk11",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      7,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Boy. You're finally awake.\n\n\nThat was the first lesson. Be\non guard for anything, you can\nnever be too careful.\nNow... if you wish to learn\nhow to actually fight, come\nback when you're ready."
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk12",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      5,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I smell the fragrence I covet\noh so dearly. Quickly, give it\nto me."
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk13",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Have you brought me my tea yet?"
+   },
+   {
+    "control": {
+     "kind": "single_choice",
+     "label": 10
+    }
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk14",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Patience is a pupils virtue but\na Master without his tea leads\nto an unhappy disciple.\nRemember, you can find "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Lin"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " in\n"
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "blue"
+    }
+   },
+   {
+    "text": "Hateno Village"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": ". She is the one\nwho sells my "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "Herbal Tea"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "Talk15",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      0
+     ]
+    }
+   },
+   {
+    "text": "I'm afraid you'll have to wait a\nbit longer before I can teach you.\nCome back in the next update."
+   }
+  ],
+  "attributes": "Npc_Ordon007",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "TerrorArrow",
+  "contents": [
+   {
+    "text": "C-cut it out!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "TerrorBomb",
+  "contents": [
+   {
+    "text": "Ack! What?!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "TerrorExplosion",
+  "contents": [
+   {
+    "text": "Nwaaaah!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "TerrorFire",
+  "contents": [
+   {
+    "text": "S-stop it!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon007.msbt",
+  "label": "TerrorSword",
+  "contents": [
+   {
+    "text": "Calm down!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "0000",
+  "contents": [
+   {
+    "text": "Regular bed, please."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "0001",
+  "contents": [
+   {
+    "text": "Yeah...a soft bed!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "0002",
+  "contents": [
+   {
+    "text": "Never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "0003",
+  "contents": [
+   {
+    "text": "Morning."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "0004",
+  "contents": [
+   {
+    "text": "Noon."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "0005",
+  "contents": [
+   {
+    "text": "Night."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "0006",
+  "contents": [
+   {
+    "text": "Actually...never mind."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "0009",
+  "contents": [
+   {
+    "text": "This place is great!"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "0010",
+  "contents": [
+   {
+    "text": "Nothing really..."
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "0011",
+  "contents": [
+   {
+    "text": "What do you like?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "0012",
+  "contents": [
+   {
+    "text": "Your ideal partner?"
+   }
+  ],
+  "attributes": "",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "Desk00",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      4,
+      43
+     ]
+    }
+   },
+   {
+    "text": "Uhh, "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "what are you doing?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " Standing on the\nfront desk will cost you "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "20 rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": "."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "Desk01",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      4,
+      43
+     ]
+    }
+   },
+   {
+    "text": "Sigh... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "short"
+    }
+   },
+   {
+    "text": "what is your problem?"
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "longer"
+    }
+   },
+   {
+    "text": " Just for that\nI'll have to take "
+   },
+   {
+    "control": {
+     "kind": "set_colour",
+     "colour": "red"
+    }
+   },
+   {
+    "text": "20 rupees"
+   },
+   {
+    "control": {
+     "kind": "reset_colour"
+    }
+   },
+   {
+    "text": " from you."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "Desk02",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      43,
+      4
+     ]
+    }
+   },
+   {
+    "text": "You don't even have 20 rupees? That's\nkinda sad... "
+   },
+   {
+    "control": {
+     "kind": "pause",
+     "length": "long"
+    }
+   },
+   {
+    "text": "please come back when you\ndo have it."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "Desk03",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "text": "Okay, now please don't do that again."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "Desk04",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Oh! it's the poor guy who can't afford\n20 rupees! Let's see..."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "Desk05",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Oh... this is just sad. Please leave."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "Desk06",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      2,
+      1
+     ]
+    }
+   },
+   {
+    "text": "Oh... this is just sad. Please leave."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "Desk07",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      0,
+      4
+     ]
+    }
+   },
+   {
+    "text": "Thanks, now we can continue like civil\npeople. Isn't that nice?"
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ },
+ {
+  "file": "EventFlowMsg/Npc_Ordon008.msbt",
+  "label": "Desk08",
+  "contents": [
+   {
+    "control": {
+     "kind": "sound",
+     "unknown": [
+      43,
+      4
+     ]
+    }
+   },
+   {
+    "text": "And... you're still standing on the desk.\nThat's going to be another 20 rupees.\n\nI guess I'll put it on your tab..."
+   }
+  ],
+  "attributes": "Npc_Ordon008",
+  "status": "new_file"
+ }
+]
